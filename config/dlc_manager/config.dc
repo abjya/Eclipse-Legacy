@@ -10,5 +10,5 @@ isUButtomShown = true
 isSelfUpdateAutoCheckOn = true
 isPresetFuncOn = true
 ShowOnFirstRun = false
-updateGithubRepo = "https://github.com/abjya/Eclipse-Legacy"
+updateGithubRepo = "https://gitee.com/abjya/eclipse-legacy"
 modpackUrl = "https://github.com/abjya/Eclipse-Legacy"
