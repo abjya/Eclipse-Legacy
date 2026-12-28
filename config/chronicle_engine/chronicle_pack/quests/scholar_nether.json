@@ -1,0 +1,62 @@
+{
+  "id": "el:scholar_nether",
+  "category": "main",
+  "displayName": {
+    "mode": "literal",
+    "value": "前往下界"
+  },
+  "description": {
+    "mode": "literal"
+  },
+  "sortOrder": 0,
+  "repeatable": false,
+  "teamSync": false,
+  "mode": "SIMPLE",
+  "initialPhaseId": "nether",
+  "unlockConditions": [
+    {
+      "condition": "chronicle_engine:has_flag",
+      "flag": "scholar_nether_started"
+    }
+  ],
+  "flagsToSetOnComplete": [
+    "scholar_nether_finished"
+  ],
+  "phases": [
+    {
+      "phaseId": "nether",
+      "displayName": {
+        "mode": "literal",
+        "value": "与学者交谈"
+      },
+      "description": {
+        "mode": "literal"
+      },
+      "story": {
+        "mode": "literal",
+        "value": "学者说，五处封印只是暂时的。\n要去下界，击败守在那里的试炼，才能走到创世终端。"
+      },
+      "objectives": [
+        {
+          "type": "INTERACT",
+          "targetId": "kubejs:scholar",
+          "requiredCount": 1,
+          "displayText": {
+            "mode": "literal",
+            "value": "与学者对话"
+          },
+          "hidden": false,
+          "optional": false
+        }
+      ],
+      "transitions": [
+        {
+          "targetPhaseId": "",
+          "condition": {
+            "condition": "chronicle_engine:always"
+          }
+        }
+      ]
+    }
+  ]
+}

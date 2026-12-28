@@ -1,0 +1,353 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "50ED4B4FA2A9C707"
+	group: ""
+	id: "50ED4B4FA2A9C707"
+	images: [{
+		height: 1.3d
+		image: "kubejs:textures/images/title.png"
+		quest_enhance_exclude_from_box_selection: false
+		rotation: 0.0d
+		width: 11.9d
+		x: 0.0d
+		y: 1.3d
+	}]
+	order_index: 0
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&e欢迎来到《遗迹契约：蚀日重生》的世界！"
+				"&b这是我的第一个整合包，几乎所有知识都是靠向他人提问和自己一点点摸索得到的，因此，无论是剧情、设定、游戏性上，比起那些优秀的整合包还有非常大的一段距离。"
+				"我深知这一点，因此也欢迎大家加入我们的QQ群，为我们提供宝贵的建议！此外，即使你没有要提的建议，也可以来群里愉快地聊天！"
+				"&9QQ群号：1106458760"
+			]
+			id: "4FF6A2AB57D0BE74"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "789D72FAD8A6B710"
+				item: "minecraft:enchanted_golden_apple"
+				type: "item"
+			}]
+			tasks: [{
+				icon: "minecraft:clock"
+				id: "144D88DDCFB1E5D5"
+				title: "自动完成"
+				type: "custom"
+			}]
+			title: "须知"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"&3整合包的核心玩法围绕“锚点”展开，有相当一部分进度需要通过它来推进，所以不建议游牧式的生活。"
+				"&d一、二章应该可以速通，当前版本的平衡并不完全，因为有的饰品还没有加入平衡规划，因此你可能能得到一些超模而又制作简单的饰品，这些是之后规划里的内容！"
+				"&6然而，如果你发现已记录在ftb任务里的饰品有影响平衡的，欢迎反馈！"
+				"&c是的，不能睡觉。重生点用锚点设置。"
+				"&a本章可以免费领取一些纯净源质，用于快速回到锚点处。"
+			]
+			icon: "travelersbackpack:red_sleeping_bag"
+			id: "4CC9281713B6C721"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "03B5E868BCB05A79"
+					item: {
+						Count: 1
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							GunCurrentAmmoCount: 17
+							GunFireMode: "SEMI"
+							GunId: "tacz:glock_17"
+							HasBulletInBarrel: 1b
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6C23EEC6F72DD90F"
+					item: {
+						Count: 1
+						id: "tacz:ammo_box"
+						tag: {
+							AmmoCount: 540
+							AmmoId: "tacz:9mm"
+							Level: 2
+						}
+					}
+					type: "item"
+				}
+			]
+			subtitle: "是的，现在不可以睡觉了"
+			tasks: [{
+				id: "527C05D3A5345272"
+				title: "关于玩法"
+				type: "checkmark"
+			}]
+			x: -2.0d
+			y: 2.5d
+		}
+		{
+			description: [
+				"由于技术力、精力等众多原因，整合包只能在能力范围内提供创新性有限的玩法，如果你对更新有建议，欢迎加入我们的群聊，你的想法对于这个新整合包非常重要！"
+				"整合包石山可能有点多，因为作者是边学边写的所以可能有一些历史遗留问题，包括但不限于findCurio和KubeJS Curio混着用后面发现isEquipped更简洁再发现isEquipped也得判断isPresent然后留下一堆懒得改的地方......"
+			]
+			id: "7F8690DF0F855CB7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "2650960969345A89"
+					item: {
+						Count: 1
+						id: "minecraft:leather_chestplate"
+						tag: {
+							Damage: 0
+							Unbreakable: 1b
+							display: {
+								color: -2147483648
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "48B312A3DFE858FD"
+					item: {
+						Count: 1
+						id: "minecraft:leather_leggings"
+						tag: {
+							Damage: 0
+							Unbreakable: 1b
+							display: {
+								color: -2147483648
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "112978C83D0F6885"
+					item: {
+						Count: 1
+						id: "minecraft:leather_boots"
+						tag: {
+							Damage: 0
+							Unbreakable: 1b
+							display: {
+								color: -2147483648
+							}
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "07F8858525215CBB"
+				title: "关于自定义内容"
+				type: "checkmark"
+			}]
+			title: "关于整合包"
+			x: 4.0d
+			y: 2.5d
+		}
+		{
+			description: [
+				"&9本整合包中有相当多的饰品获取方式已经经过修改，强烈推荐通过查阅任务和JEI来了解修改内容和制作路线。"
+				"&1另外，如果你发现了某些小巧思/彩蛋，我们强烈建议不要公开来保证趣味性！"
+				"&c一些材料的获取也经过修改，请善用JEI。"
+				"&b所有的世界合成都是有概率失败的，需注意；此外，有的世界合成是不消耗物品的。"
+				"&2药水效果已经经过平衡，包括百分比回复和不无敌的抗性提升。"
+				"{@pagebreak}"
+				"&e有一些特殊的枪械，比如M134转管机枪，存在过热机制，其不在主手时不冷却的bug在此包已经修复，为了保证性能，不会让背包中的所有机枪同时冷却，而是选择第一把进行冷却。若发现仍有问题欢迎反馈。"
+				"{@pagebreak}"
+				"许多BOSS都在原有的技能组和设计的振奋因子上引入了新的机制，大部分机制会写在介绍里，但也有可能是bug，欢迎反馈。"
+			]
+			icon: {
+				Count: 1
+				id: "terramity:plumbers_wrench"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "069F3422C676E939"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "01ED9502D4763B3E"
+					table_id: 6485402438437413162L
+					type: "random"
+				}
+				{
+					count: 7
+					id: "58FCE97FB52C4F45"
+					item: "kubejs:pure_essence"
+					type: "item"
+				}
+			]
+			subtitle: "可翻页"
+			tasks: [{
+				id: "44E8C3ED1AF1478B"
+				title: "莫名其妙的小巧思"
+				type: "checkmark"
+			}]
+			title: "关于修改内容"
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["069F3422C676E939"]
+			description: ["不选的话一大堆饰品用不了"]
+			id: "45B453D2437BE55E"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "0A5FF680707C38AC"
+				item: "celestial_artifacts:catastrophe_scroll"
+				type: "item"
+			}]
+			subtitle: "不选也能通关，真的"
+			tasks: [{
+				id: "18E88BA765367A98"
+				title: "灾厄之册（可选）"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			description: [
+				"&6有的维度，例如灾变的维度，只要制作出传送物品就可以去了。"
+				"&3但是地狱和末地是被禁止了的，只有完成对应条件才可以去。"
+				"&b天启魔方BOSS的召唤物有恶性特性，点击完成此任务修改游戏规则以修复。"
+			]
+			id: "7C9342222169F090"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				command: "/gamerule darknessUpdate 0"
+				elevate_perms: true
+				id: "1F60686F6674FD43"
+				type: "command"
+			}]
+			tasks: [{
+				id: "5DE701EEBCDB61BB"
+				title: "关于其他维度"
+				type: "checkmark"
+			}]
+			x: -4.0d
+			y: 2.5d
+		}
+		{
+			id: "74DD0C5145852DAB"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				command: "/curios add undying @p"
+				elevate_perms: true
+				id: "4DBA88FE6202EC32"
+				type: "command"
+			}]
+			tasks: [{
+				consume_items: true
+				id: "52185715FB9BBB32"
+				item: "celestial_artifacts:life_etching"
+				type: "item"
+			}]
+			title: "获得一个新的不死之物槽位"
+			x: -2.5d
+			y: 4.0d
+		}
+		{
+			id: "402668DD0074E7D9"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				command: "/curios add undying @p"
+				elevate_perms: true
+				id: "105F92A1DAD91B02"
+				type: "command"
+			}]
+			tasks: [{
+				consume_items: true
+				id: "2E99B5A690933FA1"
+				item: "celestial_artifacts:life_etching"
+				type: "item"
+			}]
+			title: "获得一个新的不死之物槽位"
+			x: 2.5d
+			y: 4.0d
+		}
+		{
+			id: "0C3C1A87E5966778"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				command: "/curios add heart @p"
+				elevate_perms: true
+				id: "082AC45B3356E560"
+				type: "command"
+			}]
+			tasks: [{
+				consume_items: true
+				id: "2B100EE73124A48A"
+				item: "terramity:crystal_heart"
+				type: "item"
+			}]
+			title: "获得一个新的星月-心槽位"
+			x: 4.5d
+			y: 4.0d
+		}
+		{
+			description: ["很多人在击杀BOSS的时候都会使用堆命的方式来击杀，我们认为这种方法并不利于游戏体验，但是简单的回血可能导致难度过高，因此本包引入了特殊的“振奋因子”机制，当你被BOSS击杀时就会触发。每一个BOSS的介绍里都会说明其独有的振奋因子是什么，这不会完全禁止堆命，反而会为&8高操作玩家&r&r提供更多机会。"]
+			id: "041B47BA38DE1C98"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "25C336E02DB35F10"
+				type: "xp"
+				xp: 200
+			}]
+			subtitle: "逝不过三青春版"
+			tasks: [{
+				id: "338382C7F7800CAA"
+				title: "更健康的BOSS击杀"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: 2.5d
+		}
+		{
+			can_repeat: true
+			id: "75959672308F55D7"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				auto: "enabled"
+				command: "/kill @e[type=item]"
+				elevate_perms: true
+				id: "3E9EEF9D7868DD32"
+				type: "command"
+			}]
+			tasks: [{
+				consume_items: true
+				id: "0DCCE291EBE0ABE7"
+				item: {
+					Count: 1
+					id: "ftbfiltersystem:smart_filter"
+					tag: {
+						"ftbfiltersystem:filter": "or(item(moonstone:thefruit)item(moonstone:nightmare_virus))"
+					}
+				}
+				title: "噩梦之霍乱或上古果实"
+				type: "item"
+			}]
+			title: "清除掉落物"
+			x: -4.5d
+			y: 4.0d
+		}
+	]
+	title: "写在开始之前"
+}

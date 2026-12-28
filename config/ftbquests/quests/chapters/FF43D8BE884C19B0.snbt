@@ -1,0 +1,893 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "FF43D8BE884C19B0"
+	group: "5214897CCF78F7A4"
+	icon: {
+		Count: 1
+		id: "farmersdelight:cooking_pot"
+		tag: {
+			Damage: 0
+		}
+	}
+	id: "2EDF415D44F9E253"
+	order_index: 2
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["4CC9281713B6C721"]
+			description: ["庇护所能挡住影蚀，却挡不住饥饿和疲惫，所以，是时候来做饭了！"]
+			id: "47AD8170053F1B8E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "11BFC426D5E84ABC"
+				table_id: 844480601007623722L
+				type: "random"
+			}]
+			tasks: [{
+				icon: "minecraft:clock"
+				id: "308FA4216B0F75C8"
+				title: "自动完成"
+				type: "custom"
+			}]
+			title: "锚点之下"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["47AD8170053F1B8E"]
+			description: ["锅需要放在营火、火方块或熔炉这类热源上，右键放入食材后等待烹饪完成。"]
+			id: "1A85E8617573B3CD"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0330312A88C1632A"
+				table_id: 844480601007623722L
+				type: "random"
+			}]
+			tasks: [{
+				id: "626F15A6C3F071B9"
+				item: "farmersdelight:cooking_pot"
+				type: "item"
+			}]
+			title: "锅"
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1A85E8617573B3CD"]
+			description: ["把砧板放在地上，手持刀右键使用，可以切菜、取骨或片鱼。"]
+			id: "49C1DC3823458700"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "27EDB6A056EAAA1E"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "405DA40582FDF033"
+				item: "farmersdelight:cutting_board"
+				type: "item"
+			}]
+			title: "砧板"
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["49C1DC3823458700"]
+			description: ["煎蛋是最基础的早餐，有锅和营火就能做。"]
+			id: "0C25C1C25B5E0CEB"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3F7DCF77BDB1091F"
+				table_id: 844480601007623722L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1CC822C616C4805C"
+				item: "farmersdelight:fried_egg"
+				type: "item"
+			}]
+			title: "煎蛋"
+			x: 7.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["49C1DC3823458700"]
+			description: ["先下培根煎出油，再打入鸡蛋，油温足够时蛋边才会焦脆。"]
+			id: "5CDAB7D8470397BC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "0A199DE9EAD9CA0C"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "0498E6B5B9816D46"
+				item: "farmersdelight:bacon_and_eggs"
+				type: "item"
+			}]
+			title: "培根与蛋"
+			x: 10.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["49C1DC3823458700"]
+			description: ["面包夹上煎好的培根，方便带在路上吃。"]
+			id: "4CB85732BCFA0CA6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6E6F97E3B56C1F5C"
+				table_id: 844480601007623722L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1654FB8A48ED93FF"
+				item: "farmersdelight:bacon_sandwich"
+				type: "item"
+			}]
+			title: "培根三明治"
+			x: 12.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["4CB85732BCFA0CA6"]
+			description: ["鸡蛋和面包的组合简单却顶饱，适合出门前随手做一个。"]
+			id: "1390937EC775D6E2"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "791647A6E6A6D717"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "3129444A6C013EE4"
+				item: "farmersdelight:egg_sandwich"
+				type: "item"
+			}]
+			title: "蛋三明治"
+			x: 15.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["49C1DC3823458700"]
+			description: ["肉饼要煎到两面焦，面包最后再夹，否则会被肉汁泡软。"]
+			id: "2B6B51978712DC16"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "121CBFD77EAC1C04"
+				table_id: 844480601007623722L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7D9524D187E34800"
+				item: "farmersdelight:hamburger"
+				type: "item"
+			}]
+			title: "汉堡"
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["49C1DC3823458700"]
+			description: ["土豆先煮再煎，牛排不要煎老，起锅前撒一点盐。"]
+			id: "7C716B20CCCC8D9C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4608426F02DB2BFB"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "7C5C408AC5742CA9"
+				item: "farmersdelight:steak_and_potatoes"
+				type: "item"
+			}]
+			title: "牛排与土豆"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7C716B20CCCC8D9C"]
+			description: ["整鸡塞进锅里，胡萝卜和土豆垫底，烤到表皮金黄。"]
+			id: "50E6C90FF4D529DA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7893EF22373FE336"
+				table_id: 844480601007623722L
+				type: "random"
+			}]
+			tasks: [{
+				id: "10B4A8BF252A1C70"
+				item: "farmersdelight:roast_chicken"
+				type: "item"
+			}]
+			title: "烤鸡"
+			x: 12.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["50E6C90FF4D529DA"]
+			description: ["火腿刷上蜂蜜，烤到表面发亮，甜味会盖住肉腥。"]
+			id: "4A42AFCB26493709"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "422941F904B7E0D5"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "033AF1EEA822AB90"
+				item: "farmersdelight:honey_glazed_ham"
+				type: "item"
+			}]
+			title: "蜜汁火腿"
+			x: 15.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["49C1DC3823458700"]
+			description: ["番茄、卷心菜和洋葱的种子分别来自野外的野生番茄、野生卷心菜和野生洋葱，种在耕地上就能生长；番茄长高后需要搭绳，卷心菜和洋葱不用。切块丢进锅里，煮到蔬菜变软即可。"]
+			id: "1DFD012E51AE5E26"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7CA9FF35D0D8BAAA"
+				table_id: 844480601007623722L
+				type: "random"
+			}]
+			tasks: [{
+				id: "54B84A57635BA204"
+				item: "farmersdelight:vegetable_soup"
+				type: "item"
+			}]
+			title: "蔬菜汤"
+			x: 7.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["49C1DC3823458700"]
+			description: ["牛肉炖得越久越软，急不得。"]
+			id: "0064D0095D5DE52F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1225201EDBA49137"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "66E23CC113B3B44D"
+				item: "farmersdelight:beef_stew"
+				type: "item"
+			}]
+			title: "炖牛肉"
+			x: 10.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["49C1DC3823458700"]
+			description: ["面条最后下锅，煮久了会烂。"]
+			id: "0EDF432516D75563"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4338778EBD0570A1"
+				table_id: 844480601007623722L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4D9DA28742E44033"
+				item: "farmersdelight:noodle_soup"
+				type: "item"
+			}]
+			title: "面汤"
+			x: 12.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["0EDF432516D75563"]
+			description: ["肉丸先煎定型，再和酱一起炖，才不会散。"]
+			id: "21EE39F794E27DAB"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "40B5C3749E0D1AB4"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "24E8F6493F088280"
+				item: "farmersdelight:pasta_with_meatballs"
+				type: "item"
+			}]
+			title: "肉丸意面"
+			x: 15.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["49C1DC3823458700"]
+			description: ["糖、蛋、奶拌匀烤好，放凉后再切。"]
+			id: "11A93D8351A4C898"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "26E212D9BBD680EB"
+				table_id: 844480601007623722L
+				type: "random"
+			}]
+			tasks: [{
+				id: "60CBF1CFE73097A0"
+				item: "farmersdelight:cake_slice"
+				type: "item"
+			}]
+			title: "蛋糕切片"
+			x: 7.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["49C1DC3823458700"]
+			description: ["派皮要冷，苹果要甜，烤到边缘上色。"]
+			id: "5591B2F2F2619CA4"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "430F285422837FC9"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "0D120934BB526A8A"
+				item: "farmersdelight:apple_pie_slice"
+				type: "item"
+			}]
+			title: "苹果派"
+			x: 10.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["49C1DC3823458700"]
+			description: ["巧克力化开后再倒进派皮，铺平冷却。"]
+			id: "5CD03CCC5125E51E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0873A8ABDE78DC50"
+				table_id: 844480601007623722L
+				type: "random"
+			}]
+			tasks: [{
+				id: "52064B3BDCFCBE89"
+				item: "farmersdelight:chocolate_pie_slice"
+				type: "item"
+			}]
+			title: "巧克力派"
+			x: 12.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["5CD03CCC5125E51E"]
+			description: ["甜莓最后铺面，烤过头会酸。"]
+			id: "312DECA82CB72215"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4A459152B27CADC1"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "2C235ED29B1B94EA"
+				item: "farmersdelight:sweet_berry_cheesecake_slice"
+				type: "item"
+			}]
+			title: "甜莓芝士蛋糕"
+			x: 15.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["47AD8170053F1B8E"]
+			description: ["料理台是厨房的中心，相邻放冰箱和水槽就能共享库存。"]
+			id: "61B8C4574666961E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1BC70FC6546166FF"
+				table_id: 844480601007623722L
+				type: "random"
+			}]
+			tasks: [{
+				id: "38AD8FDF0162F978"
+				item: "cookingforblockheads:cooking_table"
+				type: "item"
+			}]
+			title: "料理台"
+			x: 2.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["61B8C4574666961E"]
+			description: ["冰箱挨着料理台放，食材会自动收进去。"]
+			id: "3A3808480545B30A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2564265EAD14A055"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "11A4090AFAC992D0"
+				item: "cookingforblockheads:fridge"
+				type: "item"
+			}]
+			title: "冰箱"
+			x: 5.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3A3808480545B30A"]
+			description: ["水槽提供水，做饭时不用来回跑。"]
+			id: "4D619348B6F40BF4"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "77577A4E838F8C18"
+				table_id: 844480601007623722L
+				type: "random"
+			}]
+			tasks: [{
+				id: "683A5CFFEC8A77F6"
+				item: "cookingforblockheads:sink"
+				type: "item"
+			}]
+			title: "水槽"
+			x: 7.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["47AD8170053F1B8E"]
+			description: ["茶壶放在热源上，加水后等水开。"]
+			id: "6D9B536B1D9BF0E1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "59F857E8734D8073"
+				table_id: 844480601007623722L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6FBEF8267951D2FC"
+				item: "farmersrespite:kettle"
+				type: "item"
+			}]
+			title: "茶壶"
+			x: 2.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["6D9B536B1D9BF0E1"]
+			description: ["茶丛可以采叶子，野外的茶丛也能找到；把茶丛种在耕地上，它会慢慢长回来。"]
+			id: "7168C7902148C097"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6E884856992A26D4"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "1A69720D499E0A46"
+				item: "farmersrespite:green_tea_leaves"
+				type: "item"
+			}]
+			title: "茶叶"
+			x: 5.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["7168C7902148C097"]
+			description: ["泡好的绿茶能恢复饱食度，也能暖身子。"]
+			id: "7CE5446349569585"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7322925B8EDF2603"
+				table_id: 844480601007623722L
+				type: "random"
+			}]
+			tasks: [{
+				id: "42AA9A8F923585AC"
+				item: "farmersrespite:green_tea"
+				type: "item"
+			}]
+			title: "绿茶"
+			x: 7.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["7CE5446349569585"]
+			description: ["红茶经过发酵，味道更重，提神也更久。"]
+			id: "486E6E534BA8EEA3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "3E0A454D9CFBE58B"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "2C10C832E957385E"
+				item: "farmersrespite:black_tea"
+				type: "item"
+			}]
+			title: "红茶"
+			x: 10.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["47AD8170053F1B8E"]
+			description: ["用于切开戈伯果。"]
+			id: "05139CB96C9A1D4F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1AFF9D97E0E87137"
+				table_id: 844480601007623722L
+				type: "random"
+			}]
+			tasks: [{
+				id: "68E40079298EEA41"
+				item: {
+					Count: 1
+					id: "gobberdelight:gobber_knife"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "戈伯刀"
+			x: 2.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["05139CB96C9A1D4F"]
+			description: ["戈伯果并不长在普通树上。戈伯种子由甜菜种子、小麦种子和戈伯团无序合成，种在湿润耕地上成熟后收获戈伯球；戈伯球加蛋、糖和史莱姆球做成戈伯团，再和苹果一起合成黏糊苹果。戈伯肉饼就是用它做的，咬下去有点弹。"]
+			id: "1BABF1685B5A37EB"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "3A94812710CDC705"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "124137F0E4E3679B"
+				item: "gobberdelight:gobburger"
+				type: "item"
+			}]
+			title: "戈伯汉堡"
+			x: 5.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["05139CB96C9A1D4F"]
+			description: ["下界风味更辣，也更顶饱。"]
+			id: "511F0459CA0C88FF"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "350DA34A96D9A5BF"
+				table_id: 844480601007623722L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4BB1873B32A7D44C"
+				item: "gobberdelight:nether_gobburger"
+				type: "item"
+			}]
+			title: "下界戈伯汉堡"
+			x: 7.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["05139CB96C9A1D4F"]
+			description: ["末地风味吃完舌头会发麻。"]
+			id: "07790362759D280F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "16D5DCE1E96E81D1"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "74BA0AD1D1F4BA19"
+				item: "gobberdelight:ender_gobburger"
+				type: "item"
+			}]
+			title: "末地戈伯汉堡"
+			x: 10.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["07790362759D280F"]
+			description: ["黏糊苹果由戈伯团和苹果合成，戈伯团则来自耕地上种出的戈伯球。拌上水果，甜得发腻。"]
+			id: "26651783DBA1C152"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "34F36CB63DDBCCBF"
+				table_id: 844480601007623722L
+				type: "random"
+			}]
+			tasks: [{
+				id: "19C2265C5B26F640"
+				item: "gobberdelight:gooey_fruit_salad"
+				type: "item"
+			}]
+			title: "黏糊水果沙拉"
+			x: 12.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["47AD8170053F1B8E"]
+			description: ["发酵桶要放在温度合适的地方，放入原料后等时间。"]
+			id: "7BD974B5E37F76A4"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "35D548BC347654E6"
+				table_id: 844480601007623722L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7E04F08C465FFCC5"
+				item: "brewinandchewin:keg"
+				type: "item"
+			}]
+			title: "发酵桶"
+			x: 2.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["47AD8170053F1B8E"]
+			description: ["发酵好的奶酪能存很久。"]
+			id: "288A65A8FEE71DBF"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2DC733D1AE8E9EF5"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "5581EE44A49EE174"
+				item: "brewinandchewin:flaxen_cheese_wedge"
+				type: "item"
+			}]
+			title: "奶酪"
+			x: 5.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["47AD8170053F1B8E"]
+			description: ["颜色吓人，味道意外地不错。"]
+			id: "08847EE550280B48"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2AE1A6F1C838C69E"
+				table_id: 844480601007623722L
+				type: "random"
+			}]
+			tasks: [{
+				id: "11B61B054159ED12"
+				item: "brewinandchewin:scarlet_cheese_wedge"
+				type: "item"
+			}]
+			title: "绯红奶酪"
+			x: 7.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["47AD8170053F1B8E"]
+			description: ["铁鱼竿比木鱼竿耐用，不同水域会出不同的鱼。"]
+			id: "79D1E4939829289B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5B929D4E525D8EF4"
+				table_id: 844480601007623722L
+				type: "random"
+			}]
+			tasks: [{
+				id: "29B80F97FE6CC6F8"
+				item: {
+					Count: 1
+					id: "aquaculture:iron_fishing_rod"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "铁鱼竿"
+			x: 2.5d
+			y: -9.0d
+		}
+		{
+			dependencies: ["47AD8170053F1B8E"]
+			description: ["鲶鱼在淡水里，蚀日之后水里的东西越来越怪。"]
+			id: "439DD77226C04F28"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7456B8E89AA26CCB"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "5F1498A5AE87D409"
+				item: "aquaculture:catfish"
+				type: "item"
+			}]
+			title: "鲶鱼"
+			x: 5.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["47AD8170053F1B8E"]
+			description: ["黑鲈喜欢干净的水。"]
+			id: "13E4831ED425525C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "029D7984021C84E1"
+				table_id: 844480601007623722L
+				type: "random"
+			}]
+			tasks: [{
+				id: "73BD8428A74DCCAE"
+				item: "aquaculture:smallmouth_bass"
+				type: "item"
+			}]
+			title: "小口黑鲈"
+			x: 7.5d
+			y: -9.0d
+		}
+		{
+			dependencies: ["47AD8170053F1B8E"]
+			description: ["鳟鱼在冷水里，急流边上更多。"]
+			id: "5D58E7F8057EAA8B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "40AD4397759037BE"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "1155DD8612CEFB9E"
+				item: "aquaculture:brown_trout"
+				type: "item"
+			}]
+			title: "褐鳟"
+			x: 10.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["47AD8170053F1B8E"]
+			description: ["悬赏板放在据点，可以接下幸存者的委托。"]
+			id: "79FCC11FA366F6C9"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "015712E1702E8DAC"
+				table_id: 844480601007623722L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2E9ABDE66C4DF022"
+				item: "bountiful:bountyboard"
+				type: "item"
+			}]
+			title: "悬赏板"
+			x: 2.5d
+			y: -11.0d
+		}
+		{
+			dependencies: ["79FCC11FA366F6C9"]
+			description: ["跑一趟换点补给，幸存者之间就是这么过日子的。"]
+			id: "6D4FD0817AE9A335"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "07CD4737CC7CDA74"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "77DA739AF2361154"
+				type: "checkmark"
+			}]
+			title: "完成一次委托"
+			x: 5.0d
+			y: -11.0d
+		}
+		{
+			dependencies: ["47AD8170053F1B8E"]
+			description: ["没人觉得没有椅子的房子是没有灵魂的吗。"]
+			id: "0317BD8E29C83814"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "575EA77F1F13D035"
+				table_id: 844480601007623722L
+				type: "random"
+			}]
+			tasks: [{
+				id: "13BF7E437037AB8C"
+				item: "handcrafted:oak_chair"
+				type: "item"
+			}]
+			title: "椅子"
+			x: 2.5d
+			y: -13.0d
+		}
+		{
+			dependencies: ["0317BD8E29C83814"]
+			description: ["一张桌子，几个人围着，才像个住处。"]
+			id: "44B57FFB4621D200"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1ED9B928530067D3"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "298FD3940F6112B6"
+				item: "handcrafted:oak_table"
+				type: "item"
+			}]
+			title: "桌子"
+			x: 5.0d
+			y: -13.0d
+		}
+		{
+			description: [
+				"把锚点旁边收拾干净。"
+				"我只是找个理由给你发奖励）"
+			]
+			id: "78A1B82A2CD942E8"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0F38FEB572C1C76F"
+				table_id: 844480601007623722L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4FB9B26F46686F1C"
+				type: "checkmark"
+			}]
+			title: "收拾一下"
+			x: 7.5d
+			y: -13.0d
+		}
+		{
+			dependencies: ["47AD8170053F1B8E"]
+			description: ["蚀日之后季节还在走，作物生长会随季节变慢，冬天几乎停下。"]
+			id: "7686D5D8F3D364EE"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "299CC99A6975DB5A"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "0ADF33FF64F536D1"
+				type: "checkmark"
+			}]
+			title: "第一场雪"
+			x: 2.5d
+			y: -15.0d
+		}
+	]
+	title: "锚点之下"
+}

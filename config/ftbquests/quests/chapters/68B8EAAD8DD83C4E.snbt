@@ -1,0 +1,387 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "68B8EAAD8DD83C4E"
+	group: "48568ACADA143223"
+	icon: {
+		Count: 1
+		id: "alexscaves:cave_codex"
+		tag: {
+			CaveBiome: "alexscaves:magnetic_caves"
+		}
+	}
+	id: "68B8EAAD8DD83C4E"
+	images: [{
+		height: 16.0d
+		image: "alexscaves:textures/misc/advancement/icon/toxic_caves.png"
+		quest_enhance_exclude_from_box_selection: false
+		rotation: 0.0d
+		width: 16.0d
+		x: 4.5d
+		y: -1.5d
+	}]
+	order_index: 2
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [
+		{
+			id: "76F14A6503693255"
+			linked_quest: "60F73A9E61A8E2B1"
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			id: "79A9CF1256277CBA"
+			linked_quest: "38F4932ECAD30DB9"
+			x: -1.0d
+			y: 5.5d
+		}
+		{
+			id: "6A52BA76FB55A55F"
+			linked_quest: "2FAE8A99A42FD171"
+			x: 1.5d
+			y: 5.5d
+		}
+		{
+			id: "68768C4E9A84C6FE"
+			linked_quest: "143452092B194D5E"
+			x: 11.0d
+			y: 2.5d
+		}
+		{
+			id: "74D1F8A4F40E38F6"
+			linked_quest: "3CA609059A3146C1"
+			x: 8.5d
+			y: -2.5d
+		}
+	]
+	quests: [
+		{
+			dependencies: [
+				"31823D2F8DAAF2C6"
+				"0D686DD22D3279BD"
+			]
+			id: "6B4FE25AAEC00101"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "36CC2D6268B6A741"
+				type: "xp"
+				xp: 200
+			}]
+			subtitle: "不要穿铁盔甲"
+			tasks: [{
+				id: "1D817F406B9B0080"
+				item: "alex_caves_dimensions:magnetic_caves_key"
+				type: "item"
+			}]
+			title: "磁场洞穴"
+			x: -0.5d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"31823D2F8DAAF2C6"
+				"0D686DD22D3279BD"
+			]
+			id: "72E07C4C7C72F99D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5DEB7F2088BE3737"
+				type: "xp"
+				xp: 200
+			}]
+			subtitle: "蓝色是忧郁"
+			tasks: [{
+				id: "1744759929217AA9"
+				item: "alex_caves_dimensions:forlorn_hollows_key"
+				type: "item"
+			}]
+			title: "异寂空谷"
+			x: 0.5d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"31823D2F8DAAF2C6"
+				"0D686DD22D3279BD"
+			]
+			id: "385B3307D50D3231"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6EE22DDD8441D640"
+				type: "xp"
+				xp: 200
+			}]
+			subtitle: "我好像忘记给你打麻药了"
+			tasks: [{
+				id: "4D451D21AC3C9C6C"
+				item: "alex_caves_dimensions:candy_cavity_key"
+				type: "item"
+			}]
+			title: "糖果龋洞"
+			x: 8.5d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"31823D2F8DAAF2C6"
+				"0D686DD22D3279BD"
+			]
+			id: "1254C27D6D947F49"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "73DB6B327F8A930C"
+				type: "xp"
+				xp: 200
+			}]
+			subtitle: "你只是怕了"
+			tasks: [{
+				id: "4FD5F3966763C0AB"
+				item: "alex_caves_dimensions:primordial_caves_key"
+				type: "item"
+			}]
+			title: "原始洞穴"
+			x: 9.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["6B4FE25AAEC00101"]
+			description: ["生成于磁场洞穴。"]
+			id: "739F6F415240BAA9"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4847019EC1594D6B"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				entity: "alexscaves:boundroid"
+				id: "240B021E9D6DA714"
+				type: "kill"
+				value: 1L
+			}]
+			title: "弹跳机兵"
+			x: -2.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6B4FE25AAEC00101"]
+			description: ["能够标记玩家的位置，被它盯上可不太安全。"]
+			id: "10AF73C7227ED0A9"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "769D3C06AF924D94"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				entity: "alexscaves:notor"
+				id: "38CFA5C96175025F"
+				type: "kill"
+				value: 1L
+			}]
+			title: "扫描机兵"
+			x: -0.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["6B4FE25AAEC00101"]
+			description: ["只在磁场最浓的地方出现，打碎它会掉碎片。"]
+			id: "24DC9492939E2718"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4C3FC7D8886D4AD6"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				entity: "alexscaves:ferrouslime"
+				id: "6C37F7BAFEDFC3B9"
+				type: "kill"
+				value: 1L
+			}]
+			title: "富铁史莱姆"
+			x: 1.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["72E07C4C7C72F99D"]
+			description: [
+				"怕光的生物，畏惧光源。"
+				"但是移动光源显然是不能赶走它的。"
+			]
+			id: "73133A2CB8324A34"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "58BE83493D25D34B"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				entity: "alexscaves:gloomoth"
+				id: "761F99B3017696B3"
+				type: "kill"
+				value: 1L
+			}]
+			title: "幽暗蛾"
+			x: -2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["72E07C4C7C72F99D"]
+			description: ["作用详见&4窥心者&r、&4遗弃者&r。"]
+			id: "20AF27D5F70FC260"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7D7805C3099843D5"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				entity: "alexscaves:underzealot"
+				id: "018E1BD1FC0CC286"
+				type: "kill"
+				value: 1L
+			}]
+			title: "地底异教徒"
+			x: -2.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["385B3307D50D3231"]
+			description: ["根本就没有这种苦力怕。"]
+			id: "166B3AC5CA5BAED8"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4F53B4D3352EB9DC"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				entity: "alexscaves:gumbeeper"
+				id: "659F3B06762581CF"
+				type: "kill"
+				value: 1L
+			}]
+			title: "糖球苦力怕"
+			x: 10.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["385B3307D50D3231"]
+			description: ["很喜欢吃糖。"]
+			id: "4270C35538512C2D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7CBC1589158E5A04"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				entity: "alexscaves:caniac"
+				id: "4E8AB5541DE9CBBC"
+				type: "kill"
+				value: 1L
+			}]
+			title: "嗜糖魔"
+			x: 9.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["385B3307D50D3231"]
+			description: ["非常黏糊。"]
+			id: "26FDFF753FD46E42"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2469C378C0755024"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				entity: "alexscaves:caramel_cube"
+				id: "02AE50A109F392F7"
+				type: "kill"
+				value: 1L
+			}]
+			title: "焦糖怪"
+			x: 7.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["1254C27D6D947F49"]
+			description: [
+				"可驯服。"
+				"使用原始大棒击晕它，在撼地龙眩晕时对它喂食幽静沙拉，每次都有一定概率驯服。"
+			]
+			id: "4BBB4686A3BC4722"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2CCDF2491CD73713"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				entity: "alexscaves:tremorsaurus"
+				id: "60E89D40F042F46B"
+				type: "kill"
+				value: 1L
+			}]
+			title: "撼地龙"
+			x: 10.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["1254C27D6D947F49"]
+			description: ["真正的群居动物。"]
+			id: "6658F34709EE6E38"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "3E620DB1C9D6C0AD"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				entity: "alexscaves:vallumraptor"
+				id: "622A745A6621EB7C"
+				type: "kill"
+				value: 1L
+			}]
+			title: "阔鼻迅猛龙"
+			x: 12.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["1254C27D6D947F49"]
+			description: ["地底翼龙会把你叼起来扔下去。"]
+			id: "4A6005DB155CBB9D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "35E90BAEBA345D5B"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				entity: "alexscaves:subterranodon"
+				id: "71895EE0439C756B"
+				type: "kill"
+				value: 1L
+			}]
+			title: "地底翼龙"
+			x: 12.0d
+			y: 1.0d
+		}
+		{
+			description: ["尽可能简化了一些流程，希望能让你感受到新的乐趣。"]
+			id: "0D686DD22D3279BD"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3CF421B45FC10E0B"
+				title: "alex的洞穴"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 1.0d
+		}
+	]
+	title: "洞中万象"
+}

@@ -1,0 +1,41 @@
+
+[effects]
+	#总开关。关闭后仍会移除动态控制码，但不绘制视觉效果。
+	enabled = true
+	#是否启用 &p 快速流动彩虹渐变。
+	rainbowEnabled = true
+	#&p 以及渐变类效果每秒流动的色相循环数。
+	#Range: 0.05 ~ 8.0
+	rainbowSpeed = 1.35
+	#是否启用 &g 闪烁与破碎残影；主文字不会抖动。
+	glitchEnabled = true
+	#&g、&h、&u 与 &m 每秒尝试改变故障状态的次数。
+	#Range: 1 ~ 60
+	glitchFrequency = 16
+	#是否启用 &h 赛博故障、红青色差与像素残影。
+	cyberEnabled = true
+	#是否启用 &q 暗黑魔法紫青霓虹与光晕。
+	magicEnabled = true
+	#是否启用 &y 全息镭射、幻彩金属高光。
+	holographicEnabled = true
+	#是否启用 &s 半透明青色高亮能量条。
+	energyBarEnabled = true
+	#是否启用 &t 熔岩等离子发光文字。
+	lavaEnabled = true
+	#是否启用 &v 羊皮纸法术书渐变与局部青色高亮。
+	parchmentEnabled = true
+	#是否启用 &u 强红霓虹外发光、左右速度线、红黑条纹与动态故障。
+	redSpeedNeonEnabled = true
+	#是否启用 &m 青蓝至品红紫 3D 霓虹、像素边缘、柔光与 VHS 故障。
+	synthwaveNeonEnabled = true
+
+[performance]
+	#动画刷新间隔（毫秒）。数值越小越流畅，性能开销越高。
+	#Range: 16 ~ 1000
+	refreshIntervalMs = 40
+	#每段文本最多播放动态效果的可见字符数；超出部分保持静态但不会被截断。
+	#Range: 16 ~ 8192
+	maxTextLength = 512
+	#允许动态效果的界面类名片段。* 代表全部，hud 代表无界面的 HUD 文本。
+	compatibleScreens = ["*"]
+

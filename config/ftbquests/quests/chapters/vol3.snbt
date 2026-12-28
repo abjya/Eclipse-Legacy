@@ -1,0 +1,954 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "vol3"
+	group: "5131743F3E98F5BB"
+	icon: "kubejs:void_core"
+	id: "71C99F8947BDDB4B"
+	order_index: 2
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"74057E61112A4812"
+				"406383F0E1B0D0A3"
+				"150983CB789565E3"
+				"2AE19BD113683204"
+			]
+			description: [
+				"&e经过连日征战，你解除了一个又一个封印。"
+				"&9然而学者的不安却并未消失。经过问询，封印虽然已被解决，但那些敌人的死去反倒令此前潜伏在黑暗中的可怖之物伺机而动......"
+				"&b新的世界与此界之间的封锁已被打破，更可怕的敌人正在前方等待。"
+				"当心，它们来了。"
+				"{@pagebreak}"
+				"本章节（第三章）部分内容已隐藏，完成特定条件会显示。"
+				"必须将本章节（第三章）刚开始就显示的中间所有BOSS全部击杀才可进入下一步。"
+				"最终BOSS未完成。"
+			]
+			icon: "kubejs:archmage_eye"
+			id: "31823D2F8DAAF2C6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "42C56D239FE77E98"
+				type: "xp"
+				xp: 200
+			}]
+			subtitle: "“末日慢慢逼近......”"
+			tasks: [{
+				dimension: "minecraft:the_nether"
+				id: "62F0604103C06656"
+				title: "前往下界"
+				type: "dimension"
+			}]
+			title: "终末的壁垒已被击溃"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["31823D2F8DAAF2C6"]
+			description: [
+				"&9在试炼尖塔的地下使用&b尖塔钥匙&9右键守护者挂锁召唤。"
+				"生命值：3900"
+				"&e拥有&66000&r&e的限伤。"
+				"再生能力&6较弱&r。"
+				"从第一次受到伤害起，每两秒提高&62%&r最终伤害，最大提高&6140%&r，每次造成伤害都会降低&66%&r此效果。"
+				"持有&6进攻&r效果时会拥有额外的&699%&r伤害减免。"
+				"&5terramity的boss会在击杀玩家后消失，因此没有振奋因子。"
+			]
+			icon: "terramity:guardians_padlock"
+			id: "12C5208428858AEA"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "此生物拥有回忆：&e不熄"
+			tasks: [{
+				entity: "terramity:trial_guardian"
+				id: "0C67023DA93C42DD"
+				type: "kill"
+				value: 1L
+			}]
+			title: "不息的引擎"
+			x: 2.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["31823D2F8DAAF2C6"]
+			description: [
+				"&9使用红色地精帽子右键金制地精雕像即可召唤。"
+				"生命值：2000"
+				"战斗中，每次受击都有&65%&r概率掉落地精硬币。"
+				"&e此BOSS拥有&690%&r&e闪避率。"
+				"&5terramity的boss会在击杀玩家后消失，因此没有振奋因子。"
+				"{@pagebreak}"
+				"&7&m废物东西什么都改不了&r"
+			]
+			icon: "terramity:golden_gnome_statue"
+			id: "14E9651D9CC5B3EC"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "此生物拥有回忆：&e镀金"
+			tasks: [{
+				entity: "terramity:gob"
+				id: "659697B893016144"
+				type: "kill"
+				value: 1L
+			}]
+			title: "镀金的来使"
+			x: -5.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["31823D2F8DAAF2C6"]
+			description: [
+				"&9此boss实际上在第二章就可召唤，但难度较高。"
+				"&9嗅探兽&e受到雷击&9后变为超级嗅探兽。"
+				"生命值：8000"
+				"所有属性都&6较高&r。"
+				"在发动攻击时，会依据当前的损失生命值决定暴击率，损失生命越多暴击率越高，损失了&680%&r生命值时暴击率达到最高。此暴击是独立的，每次尝试判定暴击后都会进入3秒的冷却。"
+				"暴击伤害为原伤害的&6150%&r，计算优先级较高。"
+				"terramity的boss会在击杀玩家后消失，因此没有振奋因子。"
+			]
+			icon: "terramity:super_sniffers_pelt"
+			id: "33DFDC1BCC12B560"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "此生物拥有回忆：&e嗅猎"
+			tasks: [{
+				entity: "terramity:super_sniffer"
+				id: "3A9D566CC4F0768F"
+				type: "kill"
+				value: 1L
+			}]
+			title: "蚀影的猎手"
+			x: 5.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["31823D2F8DAAF2C6"]
+			description: [
+				"&9将&4渎圣长矛&9投入空中以召唤。"
+				"生命值：5000"
+				"对玩家造成虚空伤害时，会同时附加大量负面效果并且附加缓慢X，以上效果持续时间均为&61.5&r秒。"
+				"&5terramity的boss会在击杀玩家后消失，因此没有振奋因子。"
+			]
+			icon: {
+				Count: 1
+				id: "terramity:unholy_lance"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "4C1DDA9D0BDE3CC9"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "此生物拥有回忆：&e旧判"
+			tasks: [{
+				entity: "terramity:virtue"
+				id: "669118E18512C066"
+				type: "kill"
+				value: 1L
+			}]
+			title: "来自旧日的审判"
+			x: -5.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["31823D2F8DAAF2C6"]
+			description: [
+				"&9梅林、喀尔刻、甘道夫均属于terramity的“影法师团”。"
+				"&9使用&1神秘面纱&9右键&0幽冥教堂&9中的供奉祭坛即可召唤出梅林与喀尔刻，全部击败后进入第二阶段生成大法师·甘道夫。"
+				"&0幽冥教堂&9自然生成于下界基岩层上方。"
+				"梅林生命值：3000"
+				"喀尔刻生命值：2000"
+				"具有较高的魔法伤害，对玩家造成伤害时有&650%&r概率使玩家陷入1秒虚弱X和缓慢II。"
+				"&5terramity的boss会在击杀玩家后消失，因此没有振奋因子。"
+			]
+			icon: "terramity:occult_fabric"
+			id: "5829DE3348E56404"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "此生物拥有回忆：&e秘仪、惑咒"
+			tasks: [
+				{
+					entity: "terramity:enchanter_merlin"
+					id: "3C00A6717736FD40"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "terramity:sorceress_circe"
+					id: "3BD1ACF180861303"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "秘法双杰"
+			x: -6.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["31823D2F8DAAF2C6"]
+			description: [
+				"&9梅林、喀尔刻、甘道夫均属于terramity的“影法师团”。"
+				"&9使用&1神秘面纱&9右键&0幽冥教堂&9中的供奉祭坛即可召唤出梅林与喀尔刻，全部击败后进入第二阶段生成大法师·甘道夫。"
+				"&0幽冥教堂&9自然生成于下界基岩层上方。"
+				"生命值：9000"
+				"&5terramity的boss会在击杀玩家后消失，因此没有振奋因子。"
+			]
+			icon: "terramity:offering_pedestal"
+			id: "3E6B1C6A466D37FD"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "此生物拥有回忆：&e终巫"
+			tasks: [{
+				entity: "terramity:gundalf"
+				id: "47C1CF2DF0CC8554"
+				type: "kill"
+				value: 1L
+			}]
+			title: "巫术终结"
+			x: -5.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["31823D2F8DAAF2C6"]
+			description: [
+				"&9将&c狱火残响&9丢到&c诡将祭坛&9上方召唤。"
+				"&c诡将祭坛&9生成于下界，搜索“幽焰竞技场”即可找到。"
+				"生命值：5600"
+				"在使用火焰作战的同时，冥焰诡将受到的其他伤害也会提高&620%&r。"
+				"拥有&6较为强力&r的作战技巧。"
+				"每次受到攻击都会叠加计数，每个计数提高造成伤害的&60.5%&r并提高受到伤害的&60.5%&r。"
+				"&5振奋因子："
+				"&5每次击杀玩家，此后的火焰伤害提高20%，回复20%最大生命值。"
+			]
+			icon: "hadean_breathe:haderite_ingot"
+			id: "455D227790B012CF"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "此生物拥有回忆：&e冥焰"
+			tasks: [{
+				entity: "hadean_breathe:hadean_enforcer"
+				id: "58C439E40023A2C7"
+				type: "kill"
+				value: 1L
+			}]
+			title: "暴君"
+			x: 5.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["0AF7FE94F74F8C09"]
+			description: [
+				"生命值：10000"
+				"-末影龙&4免疫所有非虚空伤害&r，具有&6极高&r的护甲值和&6极高&r的再生速度（每秒至少&66000&r）。"
+				"-一阶段生命值降低到最大生命值的&650%&r以下时，会突然消失转换为二阶段然后进入&620&r秒无敌。"
+				"-任何被末影龙造成伤害或对末影龙造成伤害的玩家都有&610%&r概率被施加&62&r秒&4虚空灼烧&r。"
+				"-拥有&4虚空灼烧&r的玩家对末影龙造成的伤害提高&6200%&r。"
+				"-无敌期间，距离末影龙最近的玩家会不断获得&4程序错误&r。"
+				"-二阶段期间，以末影龙为中心的半径&6200&r格内，所有弹射物均会被&6反转&r，反转后的速度取决于与末影龙的距离，距离越近速度越快。（虚空吐息和子弹除外）"
+				"-二阶段每次受到伤害都有&65%&r概率降低&699%&r。"
+				"-末影龙不再发射龙息，而是效果增强的&6虚空吐息&r。"
+				"-被&6虚空吐息&r击中者，立刻陷入&610&r秒的&4虚空灼烧&r。"
+				"-受到任意来自末影龙的伤害都有&62%&r概率被&6蚀日之眼&r锁定，此时屏幕上会有明显迹象，持续&650&r秒。在此50秒内若玩家没能对末影龙造成至少&610000&r点伤害，则状态结束，强制施加&69&r秒的&4终有一死&r。"
+				"-末影龙第二阶段时若受到致命伤害，末影龙会进入无敌状态，此状态下不具有攻击性，也不会受到伤害。然后立刻锁定距离最近的玩家。"
+				"-对于被锁定的玩家，造成&620&r点虚空伤害/秒，并每间隔10秒尝试一次对这些玩家造成等同于玩家生命上限的&62&r倍的常规伤害（至多两次）。若在此效果结束后玩家死亡或已经不在末地（无论是否被末影龙击杀），判定为挑战失败，否则成功。"
+				"-亡语结束后，生成战利品箱。"
+				"被&6蚀日之眼&r锁定时，会存在如下的药水效果以及屏幕左下角的特殊显示："
+				"{image:kubejs:textures/images/eclipse_effect_show.png width:40 height:40 align:center}"
+				"{image:kubejs:textures/images/eclipse_eye_show.png width:40 height:40 align:center}"
+				"{@pagebreak}"
+				"在击败了如此之多的敌人后，你终于触碰到了末日的门扉。"
+				"&7&o“龙翼之下，并非只有虚空。"
+				"&7&o它的每一次吐息，都在掩盖另一个呼吸——"
+				"&7&o更古老。更沉重。更耐心。"
+				"&7&o你离它越来越近了。”"
+			]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			icon: "gobber2:dragon_star"
+			id: "09FF40098292F99D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "338567CE862AF52A"
+				type: "xp"
+				xp: 200
+			}]
+			size: 1.2d
+			subtitle: "结束了？"
+			tasks: [{
+				id: "7910ED549FE405A7"
+				structure: "betterstrongholds:stronghold"
+				title: "找到要塞"
+				type: "structure"
+			}]
+			title: "往昔的伤痕"
+			x: 1.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["3B80216CC98B99D9"]
+			description: [
+				"使用&5共鸣钥匙&r与创世终端交互。"
+				"然后做好与影蚀之源战斗的准备。"
+				"虚空之眼只允许单人挑战，不允许离开末地。"
+			]
+			id: "10098A6193CC8DD2"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2810D32D01792DEA"
+				type: "xp"
+				xp: 200
+			}]
+			size: 2.0d
+			subtitle: "“与罗摩相会”"
+			tasks: [{
+				id: "5C9C046D456D990F"
+				observe_type: 0
+				timer: 0L
+				title: "找到创世祭坛"
+				to_observe: "kubejs:genesis_terminal"
+				type: "observation"
+			}]
+			title: "新世界的开端"
+			x: 1.5d
+			y: 19.0d
+		}
+		{
+			dependencies: ["09FF40098292F99D"]
+			description: [
+				"这漆黑的巨龙经历过无数岁月。"
+				"混沌的时代，神秘的时代，巫术的时代，科学的时代。"
+				"巧合的是，每个纪元，人们都为它安排了不同的使命。"
+				"如今你杀死了它，为它寻得了解脱，也为自己夺得了前往最终试炼的权利。"
+				"空中的巨龙渐渐消散。"
+				"就在此时，脑海里多出了一段记忆：坐标（32767，200，64）"
+				"这是什么的坐标呢？是哪个维度的坐标呢？"
+			]
+			hide_text_until_complete: true
+			icon: "minecraft:dragon_egg"
+			id: "3B80216CC98B99D9"
+			quest_enhance_disable_scroll_paging: false
+			size: 1.5d
+			subtitle: "此生物拥有回忆：&e虚寂"
+			tasks: [{
+				entity: "minecraft:ender_dragon"
+				id: "2F587F1B0D993CAC"
+				type: "kill"
+				value: 1L
+			}]
+			title: "远古遗存"
+			x: -2.0d
+			y: 17.5d
+		}
+		{
+			dependencies: ["10098A6193CC8DD2"]
+			description: [
+				"&5虚空之眼&r是最后的boss，使用共鸣钥匙与创世终端交互即可召唤。\\n击杀后掉落虚空核心。"
+				"生命值：600000"
+				"&5虚空之眼有50点碰撞伤害。"
+				"&a极高的护甲值和全伤害，每秒至少回复1000点生命值，玩家生命值越低，虚空之眼回复生命值越快；虚空之眼身上的负面效果每多1个会使虚空之眼最终伤害提高2%。"
+				"&6受到的虚空伤害降低10%，受到的深渊伤害降低20%，受到的其他伤害降低90%，免疫窒息。"
+				"&c被召唤时在50格内寻找目标并锁定，此后除非此玩家离开末地否则虚空之眼会一直追踪该玩家。"
+				"&e只有来自被锁定玩家的伤害有效，因此不可多人挑战。"
+				"&9虚空之眼拥有七种刻蚀板概念对应的特性，详见第二页，佩戴对应的刻蚀板可以抑制对应的特性。至少佩戴4个刻蚀板时，可以在抑制的同时对对应特性进行“反转”。"
+				"&b受到大于10000点的伤害时降低2000点，受到小于2000的伤害时令攻击者陷入2秒缓慢X并使自身获得一次骨盾。"
+				"&3虚空之眼会使用冲撞、召唤其他怪物等方式来攻击被锁定者，直到该玩家死亡或虚空之眼死亡。"
+				"&4战斗中可能在场上召唤蚀影之球，触碰蚀影之球会无视无敌帧被不断扣除1点生命值。蚀影之球存在寿命为20秒，可以对虚空之眼造成伤害。"
+				"{@pagebreak}"
+				"以下效果在锁定玩家有对应刻蚀板时会失效，刻蚀板数量在4个以上时会被反转，——后的内容为反转效果。可以自行权衡要反转哪些效果。"
+				"以下用“眼”和“玩家”来简称。"
+				"&4混沌：眼每损失1%生命，减免0.5%伤害——玩家每损失1%生命，减免0.2%伤害。&r"
+				"&b始源：蚀影之球召唤概率提高——蚀影之球召唤概率降低。"
+				"&2生命：眼每秒回血量提高至1500——眼每秒回血量降低至700。"
+				"&e真理：眼获得3000的限伤——玩家受到来自虚空之眼的伤害不超过40。"
+				"&c欲望：眼的撞击频率提高——眼的撞击频率降低。"
+				"&1虚无：额外降低眼受到的25%虚空伤害——玩家免疫蚀影之球。"
+				"&5终焉：眼攻击时恢复1%已损失生命——玩家受到来自虚空之眼的伤害时恢复1%已损失生命。"
+			]
+			hide_until_deps_visible: true
+			id: "661A4AD14C032CD9"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "28F6E19DA7B51E39"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "diamond"
+			size: 4.0d
+			subtitle: "此生物拥有回忆：&e蚀日"
+			tasks: [{
+				id: "2FCA7EBB4C8EFB02"
+				item: "kubejs:void_core"
+				type: "item"
+			}]
+			title: "蚀日之心·虚空之眼"
+			x: 0.0d
+			y: 22.5d
+		}
+		{
+			dependencies: ["31823D2F8DAAF2C6"]
+			description: [
+				"&9实际上第二章就可召唤，但难度极高。"
+				"生命值：9200"
+				"凋灵每隔3秒就有&650%&r概率在愤怒状态与常规状态之间切换，愤怒状态下凋灵会持续散发橙色粒子，其造成的伤害提高&615%&r，且会有&65%&r概率使玩家获得&63&r秒&4终有一死&r效果。"
+				"凋灵的伤害有类似于&6命定之触&r的效果。"
+				"凋灵拥有&6极高&r的全伤害和&6较高&r的再生速度。"
+				"&5振奋因子："
+				"&5凋灵杀死玩家时会使其自己受到10点来自玩家的虚空伤害，如果振奋因子触发过一次，凋灵受到的所有非普通伤害均会按5%的比例产生凋零伤害并返还给攻击者。"
+			]
+			id: "5660160DD6B777E4"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "此生物拥有回忆：&e凋零"
+			tasks: [{
+				entity: "minecraft:wither"
+				id: "62A61E7C6185ABBB"
+				type: "kill"
+				value: 1L
+			}]
+			title: "万物凋零"
+			x: -2.5d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"399EDC265A726089"
+				"31823D2F8DAAF2C6"
+			]
+			description: [
+				"&9使用&4机械之眼&9前往远古工厂，然后用&f下界之星&9右键走廊尽头的先驱者以激活。"
+				"生命值：5000"
+				"拥有较高的&6暴击伤害&r。"
+				"先驱者在攻击时会回复伤害值&62%&r的生命值，受伤时会在3秒后回复等同于此次伤害&630%&r的生命值并为玩家附加&61&r层持续&620&r秒的不会以此方式叠加的魔力增强。"
+				"&5振奋因子："
+				"&5每次击杀玩家，先驱者都会回复1%当前生命值。"
+				"&5若通过此方式回复的生命值不足60，将立刻再回复2000生命值。"
+			]
+			icon: "cataclysm:mech_eye"
+			id: "604DBB5A68BD1BFD"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "此生物拥有回忆：&e先驱"
+			tasks: [{
+				entity: "cataclysm:the_harbinger"
+				id: "52B7D7C4D9173B6E"
+				type: "kill"
+				value: 1L
+			}]
+			title: "恐惧的原型机"
+			x: 0.0d
+			y: 13.0d
+		}
+		{
+			dependencies: [
+				"31823D2F8DAAF2C6"
+				"6BC6F561AE57D0E2"
+			]
+			description: [
+				"&9使用&5深渊之眼&9前往沉没之城，然后用&5深渊祭品&9右键深处的祭坛召唤利维坦。"
+				"生命值：10000"
+				"拥有较高的&6全伤害&r。"
+				"当利维坦进入二阶段时会立刻获得&63&r级抗性提升和&618&r级生命恢复。"
+				"&5振奋因子："
+				"&5击杀玩家后立刻恢复20点生命值。"
+				"&5击杀过一次玩家后，利维坦对于拥有深渊烧灼的生物拥有额外35%的造成伤害提高，并会吸取等同于伤害提高前20%的伤害以恢复生命值。"
+			]
+			icon: "cataclysm:abyss_eye"
+			id: "055FA8D7EA78C99A"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "此生物拥有回忆：&e渊窥"
+			tasks: [{
+				entity: "cataclysm:the_leviathan"
+				id: "7EA8158C66026A60"
+				type: "kill"
+				value: 1L
+			}]
+			title: "深渊凝视"
+			x: -2.5d
+			y: 12.5d
+		}
+		{
+			dependencies: [
+				"31823D2F8DAAF2C6"
+				"2E261DFCF90706F3"
+			]
+			description: [
+				"&9使用&e沙漠之眼&9前往诅咒金字塔，然后用&e沙漠项链&9右键为骸骨斗士所守护的远古遗魂以激活。"
+				"生命值：3700"
+				"本身带有&690%&r的子弹抗性。"
+				"每秒至少回复&6800&r生命值。"
+				"每受到5次攻击进入特殊状态，&6免疫&r所有除子弹外的弹射物，受到子弹伤害降低&645%&r，其他伤害提高&650%&r，受到&610&r次攻击后（无论是否成功造成伤害）退出该状态。"
+				"受到的魔法伤害提高&635%&r。"
+				"&5振奋因子："
+				"&5每次击杀玩家获得一次抵御致命伤害的机会，可无限叠加。"
+			]
+			icon: "cataclysm:desert_eye"
+			id: "4079A3022CCDF7EB"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "此生物拥有回忆：&e骨契"
+			tasks: [{
+				entity: "cataclysm:ancient_remnant"
+				id: "6E3EF70FCA8DDCED"
+				type: "kill"
+				value: 1L
+			}]
+			title: "不休骸骨"
+			x: 5.0d
+			y: 10.0d
+		}
+		{
+			dependencies: [
+				"6B4FE25AAEC00101"
+				"31823D2F8DAAF2C6"
+			]
+			description: [
+				"&9自然生成于磁场洞穴。"
+				"生命值：1000"
+				"磁控机兵处于成型的机器人状态时，会获得&620%&r伤害减免，处于多部件状态时，会获得&660%&r造成伤害提高。"
+				"攻击命中玩家时拥有&630%&r的吸血。"
+				"&5振奋因子："
+				"&5击杀玩家时若处于成型状态则获得一层抗性提升；"
+				"&5若处于多部件状态则获得一层黑暗之力。"
+			]
+			icon: "moonstone:rage_magnet"
+			id: "60F73A9E61A8E2B1"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "此生物拥有回忆：&e磁核"
+			tasks: [{
+				entity: "alexscaves:magnetron"
+				id: "169FAF150DFA6DD4"
+				type: "kill"
+				value: 1L
+			}]
+			title: "锈蚀的采矿机器"
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"72E07C4C7C72F99D"
+				"31823D2F8DAAF2C6"
+			]
+			description: [
+				"&9在异寂空谷中找到随处可见的&4地底邪教徒&9，邪教徒会尝试抓住&4幽暗蛾&9，此时邪教徒会聚集起来。当除去抓捕者之外的邪教徒数量达到3及以上时，幽暗蛾会被献祭并转化为窥心者。"
+				"生命值：2500"
+				"拥有&6较高&r的全伤害和&6极高&r的恢复速度。"
+				"&5振奋因子："
+				"&5每次击杀玩家叠加一层迅捷和黑暗之力。"
+			]
+			icon: "alexscaves:occult_gem"
+			id: "38F4932ECAD30DB9"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "此生物拥有回忆：&e窥心"
+			tasks: [{
+				entity: "alexscaves:watcher"
+				id: "6AC32888A0CE74D7"
+				type: "kill"
+				value: 1L
+			}]
+			title: "编制恐惧之物"
+			x: 3.0d
+			y: 5.5d
+		}
+		{
+			dependencies: [
+				"31823D2F8DAAF2C6"
+				"72E07C4C7C72F99D"
+			]
+			description: [
+				"&9在异寂空谷中找到随处可见的&4地底邪教徒&9，邪教徒会尝试抓住&4幽暗蛾&9，但它们有可能抓住的是&4夜行蝠&9，此时邪教徒会聚集起来。当除去抓捕者之外的邪教徒数量达到4及以上时，夜行蝠会被献祭并转化为遗弃者。"
+				"生命值：2300"
+				"处于音波蓄力状态时，受到的伤害提高&610%&r，其他时候会降低&660&r。"
+				"处于黑暗状态时，被遗弃者攻击到的任何生物都有&610%&r概率进入&4程序错误&r状态2秒，此状态下将失去无敌帧。"
+				"&5振奋因子："
+				"&5每次击杀玩家就有20%概率叠加一层黑暗之力。"
+				"&5击杀过一次玩家后，将进入无限时间的黑暗状态。"
+			]
+			icon: "kubejs:resonance_fuel"
+			id: "2FAE8A99A42FD171"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "此生物拥有回忆：&e弃音"
+			tasks: [{
+				entity: "alexscaves:forsaken"
+				id: "400295FFFDA09F9E"
+				type: "kill"
+				value: 1L
+			}]
+			title: "谐振毁灭之音"
+			x: 3.5d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"31823D2F8DAAF2C6"
+				"385B3307D50D3231"
+			]
+			description: [
+				"&9自然生成于糖果龋洞中的甘草女巫塔中。"
+				"生命值：9999"
+				"生命恢复速度&6极高&r，魔法伤害&6极高&r。"
+				"受到甘草女巫的伤害后，有&660%&r概率在2~5秒后随机受到以下伤害中的一种："
+				"&c200点火焰伤害&r（40%），&9100点魔法伤害&r（50%），&550点深渊伤害&r（10%）"
+			]
+			icon: "alexscaves:caramel_apple"
+			id: "143452092B194D5E"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "此生物拥有回忆：&e糖咒"
+			tasks: [{
+				entity: "alexscaves:licowitch"
+				id: "781AF8DFA71EF073"
+				type: "kill"
+				value: 1L
+			}]
+			title: "糖霜天灾"
+			x: 2.5d
+			y: 10.0d
+		}
+		{
+			dependencies: [
+				"31823D2F8DAAF2C6"
+				"1254C27D6D947F49"
+			]
+			description: [
+				"&9将&4灾厄触媒&9投入原始洞穴的火山中即可召唤。"
+				"生命值：1500"
+				"现在的它十分&6虚弱&r。"
+				"&5振奋因子："
+				"&5每次击杀玩家，固定恢复5000生命值。"
+				"&5若击杀的玩家神化暴击率大于0.5，则立即获得无限的生命恢复12，不可叠加。"
+			]
+			icon: "alexscaves:cooked_dinosaur_chop"
+			id: "3CA609059A3146C1"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "此生物拥有回忆：&e暝煌"
+			tasks: [{
+				entity: "alexscaves:luxtructosaurus"
+				id: "644BE2ADB6AFF4C7"
+				type: "kill"
+				value: 1L
+			}]
+			title: "熔岩深处"
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"160BA4B247AD0366"
+				"31823D2F8DAAF2C6"
+			]
+			description: [
+				"&9击败&f雪怪首领&9后到达中央的极光城堡顶端房间以与之战斗。"
+				"生命值：1200"
+				"冰雪女王在下坠攻击时，会使最近的玩家获得&63&r秒缓慢X，若玩家身上已有缓慢效果，则每秒对玩家造成&630&r点冰冻伤害。"
+				"&5振奋因子："
+				"&5每次杀死玩家，冰雪女王获得一层黑暗之力。"
+				"&5受到攻击时，冰雪女王会尝试一次性消耗所有黑暗之力，每层对攻击者造成50点伤害。"
+				"&7以上伤害均为常规伤害（generic）"
+			]
+			icon: "twilightforest:snow_queen_trophy"
+			icon_scale: 1.5d
+			id: "1D142B6CD6D4A3D8"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "此生物拥有回忆：&e霜冠"
+			tasks: [{
+				entity: "twilightforest:snow_queen"
+				id: "0AFBAEAFC46D1E21"
+				type: "kill"
+				value: 1L
+			}]
+			title: "执掌霜冰"
+			x: -3.5d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"160BC8847D781067"
+				"31823D2F8DAAF2C6"
+			]
+			description: [
+				"&9击败幻影骑士后到达黑森林中央城堡的顶端即可激活。"
+				"生命值：1111"
+				"暮初恶魂回复生命值的速度较慢，且护甲值为0。"
+				"然而，其拥有&6150%&r的全伤害。"
+				"除去暮初恶魂原有的机制外，暮初恶魂每次受到20+伤害时都会对其攻击者造成&6等量&r的伤害，在愤怒模式下不生效。"
+				"&5振奋因子："
+				"&5每次击杀玩家，暮初恶魂会立刻回满血并叠加一层抗性提升，以及获得一个骨盾（能够抵消一次伤害）"
+			]
+			icon: "twilightforest:ur_ghast_trophy"
+			icon_scale: 1.5d
+			id: "6CFB8F14BC90E0DE"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "此生物拥有回忆：&e暮痕"
+			tasks: [{
+				entity: "twilightforest:ur_ghast"
+				id: "72B45A50B8BDE411"
+				type: "kill"
+				value: 1L
+			}]
+			title: "炽热的伤痕"
+			x: -3.0d
+			y: 5.5d
+		}
+		{
+			dependencies: [
+				"42797F77168C8D58"
+				"31823D2F8DAAF2C6"
+			]
+			description: [
+				"&9在迷宫中击杀米诺菇并吃下它的肉后，前往九头蛇所在的洞穴。"
+				"生命值：1100"
+				"受到九头蛇攻击时&6必定&r着火&624&r秒。"
+				"因为未知原因而十分脆弱，其受到的伤害会提高&620%&r。"
+				"然而，其造成的火焰伤害比往常提高了&680%&r。"
+				"&5振奋因子："
+				"&5每次击杀玩家叠加一层黑暗之力，每层黑暗之力会让其造成的火焰伤害中的5%在造成伤害的3秒后额外造成一次虚空伤害。"
+			]
+			icon: "twilightforest:hydra_trophy"
+			icon_scale: 1.5d
+			id: "772606F7AC5B1313"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "068245F7D7281F39"
+				type: "xp"
+				xp: 200
+			}]
+			subtitle: "此生物拥有回忆：&e九首"
+			tasks: [{
+				id: "41FD5D1103B3C68C"
+				item: "twilightforest:hydra_chop"
+				type: "item"
+			}]
+			title: "剧毒之根"
+			x: -2.5d
+			y: 10.0d
+		}
+		{
+			dependencies: [
+				"31823D2F8DAAF2C6"
+				"6CFB8F14BC90E0DE"
+				"1D142B6CD6D4A3D8"
+				"772606F7AC5B1313"
+			]
+			description: [
+				"&9自然生成于终焉城堡顶端的力场内。"
+				"生命值：12000"
+				"自带的机制已经很神了。"
+				"&5振奋因子：无"
+			]
+			hide_dependency_lines: true
+			icon: "twilightfinalexpansion:solidified_rune"
+			icon_scale: 1.5d
+			id: "24365E5A90C0CB86"
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			subtitle: "此生物拥有回忆：&e纯力"
+			tasks: [{
+				entity: "twilightfinalexpansion:lord_of_plateau"
+				id: "5FA98AEB10A810BA"
+				type: "kill"
+				value: 1L
+			}]
+			title: "追寻纯粹之力量"
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"31823D2F8DAAF2C6"
+				"24365E5A90C0CB86"
+			]
+			description: [
+				"&9在终焉城堡底部放置&f力场解除器&9，并给予红石充能即可召唤。"
+				"生命值：16000"
+				"每次发生位移都会恢复&61%&r最大生命值"
+				"&5振奋因子："
+				"&5每次杀死玩家获得一层黑暗之力和魔力增强。"
+			]
+			icon: "kubejs:revelation_core"
+			icon_scale: 1.5d
+			id: "15934B8AE787F4C8"
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			subtitle: "此生物拥有回忆：&e天启"
+			tasks: [{
+				entity: "twilightfinalexpansion:cube_of_the_apocalypse"
+				id: "4890FE6DFBE76BD6"
+				type: "kill"
+				value: 1L
+			}]
+			title: "空间之锚·天启魔方"
+			x: 0.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"31823D2F8DAAF2C6"
+				"15934B8AE787F4C8"
+			]
+			description: [
+				"&9在终焉城堡如图所示的位置放置&f力场解除器&9并用红石激活以召唤。"
+				"{image:kubejs:textures/images/castle.png width:99 height:80 align:center}"
+				"生命值：21000"
+				"拥有&6极高&r的伤害，但每多佩戴一个刻蚀板就会对其获得&610%&r的减伤。"
+				"日升月落造成的任何火焰伤害都将产生&620%&r用于治疗其自身。"
+				"&5振奋因子："
+				"&5击杀玩家时，若玩家身上有熔化效果则会在玩家复活后对玩家造成20点火焰伤害。"
+			]
+			icon: "twilightfinalexpansion:moon_block"
+			id: "26415D023BA48012"
+			quest_enhance_disable_scroll_paging: false
+			size: 2.5d
+			subtitle: "此生物拥有回忆：&e破时"
+			tasks: [{
+				entity: "twilightfinalexpansion:the_sunrise_and_moonset_of_twilight_forest"
+				id: "475543909AD3BA39"
+				type: "kill"
+				value: 1L
+			}]
+			title: "破时者·暮色森林的日升月落"
+			x: 0.0d
+			y: 10.5d
+		}
+		{
+			description: ["把用来击杀末影守卫的武器丢到下界戈伯玻璃上就会生成一个传送门。"]
+			hide_text_until_complete: true
+			id: "1F356E68150A63C2"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "04C134B90A5F5B79"
+				type: "xp"
+				xp: 200
+			}]
+			subtitle: "此任务仅用于逃课，提交戈伯块以获得提示"
+			tasks: [{
+				consume_items: true
+				id: "17F15DF2F8500FCC"
+				item: "gobber2:gobber2_block"
+				type: "item"
+			}]
+			title: "我想去地狱！但是我看不懂谜语！"
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"31823D2F8DAAF2C6"
+				"1274B392A01327F7"
+			]
+			description: [
+				"&9使用&b风暴之眼&9前往卫城，于最高处的场地内右键中央的巨锚召唤。"
+				"生命值：4200"
+				"受到的子弹伤害降低&660%&r。"
+				"造成伤害时，会使本次伤害提高等同于当前生命值&61%&r的值。"
+				"手持锚且使用其攻击时，拥有&650%&r的伤害减免。"
+				"斯库拉拥有招架能力，每点计数会提高其&67%&r抗性，至多提高至&642%&r。"
+				"&5振奋因子："
+				"&5击杀玩家后回复9%最大生命值。"
+				"&5只要击杀过一次玩家，此后每次攻击玩家都有20%概率清除玩家身上所有的效果。"
+				"&5只要击杀过一次玩家，此后造成的伤害提高50%。"
+			]
+			icon: "cataclysm:storm_eye"
+			id: "29D83B5792AB7C86"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "此生物拥有回忆：&e风暴"
+			tasks: [{
+				entity: "cataclysm:scylla"
+				id: "425B9071ADBF6E5C"
+				type: "kill"
+				value: 1L
+			}]
+			title: "风暴之母"
+			x: 6.0d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"31823D2F8DAAF2C6"
+				"347720DFBC703BB7"
+			]
+			description: [
+				"&9使用&3诅咒之眼&9前往苦寒监牢，在最底下找到封印之门。"
+				"&9使用&3怪奇之钥&9打开它，右键道路尽头的被诅咒的墓碑以召唤。"
+				"生命值：1200"
+				"拥有&6很高&r的魔法伤害和&6较高&r的冰冻伤害。"
+				"对受到的伤害有&670%&r的抗性。"
+				"每次受到伤害都会在1秒后再造成一次等同于本次伤害值&65%&r的冰冻伤害并恢复等量生命值。"
+				"对于有黑暗之力的生物，每级黑暗之力会使此生物受到来自咒翼灵骸的伤害提高&610%&r。"
+				"&5振奋因子："
+				"&5击杀玩家后，玩家会被施加特殊的印记，此印记不会叠加。"
+				"&5此印记存在时，会持续为玩家提供黑暗之力，除非该玩家亲手击杀咒翼灵骸。"
+			]
+			icon: "cataclysm:cursed_eye"
+			id: "2BC5288F02777FC5"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "此生物拥有回忆：&e寒咒"
+			tasks: [{
+				entity: "cataclysm:maledictus"
+				id: "7CB021AB95FFB9C0"
+				type: "kill"
+				value: 1L
+			}]
+			title: "霜寒暴君"
+			x: 2.5d
+			y: 12.5d
+		}
+		{
+			dependencies: ["33DFDC1BCC12B560"]
+			hide_until_deps_complete: true
+			id: "69287FC8AA8AB149"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6B0815136121547A"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "448054EB5A504469"
+				item: "terramity:ultra_sniffer_fur"
+				type: "item"
+			}]
+			title: "究极嗅探兽"
+			x: 7.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"6CFB8F14BC90E0DE"
+				"29D83B5792AB7C86"
+				"2FAE8A99A42FD171"
+				"055FA8D7EA78C99A"
+				"24365E5A90C0CB86"
+				"12C5208428858AEA"
+				"60F73A9E61A8E2B1"
+				"38F4932ECAD30DB9"
+				"3E6B1C6A466D37FD"
+				"3CA609059A3146C1"
+				"1D142B6CD6D4A3D8"
+				"26415D023BA48012"
+				"455D227790B012CF"
+				"15934B8AE787F4C8"
+				"33DFDC1BCC12B560"
+				"4C1DDA9D0BDE3CC9"
+				"604DBB5A68BD1BFD"
+				"2BC5288F02777FC5"
+				"772606F7AC5B1313"
+				"143452092B194D5E"
+				"5829DE3348E56404"
+				"14E9651D9CC5B3EC"
+				"4079A3022CCDF7EB"
+				"5660160DD6B777E4"
+			]
+			hide_until_deps_complete: true
+			id: "0AF7FE94F74F8C09"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "0BDCFFE29D3FBE95"
+				item: "kubejs:ancient_fragment"
+				type: "item"
+			}]
+			tasks: [{
+				id: "5DAB4CE6777790CD"
+				title: "前往末地"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 14.5d
+		}
+	]
+	subtitle: ["本章大部分BOSS无严格击杀顺序"]
+	title: "vol.3 终章"
+}

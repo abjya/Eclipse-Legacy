@@ -1,0 +1,12 @@
+{
+  "currencyId": "kubejs:goblin_coin",
+  "itemId": "kubejs:goblin_coin",
+  "itemIds": [
+    "kubejs:goblin_coin"
+  ],
+  "displayName": {
+    "mode": "literal",
+    "value": "地精硬币"
+  },
+  "sortOrder": 0
+}

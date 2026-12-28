@@ -1,0 +1,15 @@
+{
+  "blocks": [
+    {
+      "block": "gobber2:gobber2_ore",
+      "weight": 3
+    },
+    {
+      "block": "gobber2:gobber2_ore_deepslate",
+      "weight": 1
+    }
+  ],
+  "max_length": 7,
+  "size_variation": 0.4,
+  "weight": 5
+}

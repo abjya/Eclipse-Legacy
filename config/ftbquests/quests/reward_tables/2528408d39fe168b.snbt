@@ -1,0 +1,13 @@
+{
+	id: "2528408D39FE168B"
+	loot_size: 1
+	order_index: 3
+	rewards: [
+		{ item: "mekanism:raw_lead" }
+		{ item: "mekanism:raw_tin" }
+		{ item: "mekanism:raw_osmium" }
+		{ item: "mekanism:raw_uranium" }
+		{ item: "kubejs:goblin_coin", weight: 6.0f }
+	]
+	title: "锭抽取"
+}

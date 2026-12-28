@@ -1,0 +1,12 @@
+{
+  "enabledStructures": [
+    "kubejs:shelter_1",
+    "eclipse_legacy:shelter_1",
+    "eclipse_legacy:shelter_2",
+    "eclipse_legacy:shelter_3"
+  ],
+  "enabledTags": [
+    "minecraft:village"
+  ],
+  "useTagMode": true
+}

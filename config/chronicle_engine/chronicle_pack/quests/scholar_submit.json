@@ -1,0 +1,57 @@
+{
+  "id": "el:scholar_submit",
+  "category": "main",
+  "displayName": {
+    "mode": "literal",
+    "value": "来历不明的学者"
+  },
+  "description": {
+    "mode": "literal"
+  },
+  "sortOrder": 0,
+  "repeatable": false,
+  "teamSync": false,
+  "mode": "SIMPLE",
+  "initialPhaseId": "submit",
+  "flagsToSetOnComplete": [
+    "scholar_submit_finish"
+  ],
+  "phases": [
+    {
+      "phaseId": "submit",
+      "displayName": {
+        "mode": "literal",
+        "value": "提交物品"
+      },
+      "description": {
+        "mode": "literal",
+        "value": "提交你的U盘"
+      },
+      "story": {
+        "mode": "literal",
+        "value": "你遇到了来历不明的学者......\n他看起来很可疑，还提出想看看你找到的东西。\n给他看看吧，反正你也不会用。"
+      },
+      "objectives": [
+        {
+          "type": "OFFER",
+          "targetId": "kubejs:old_disk",
+          "requiredCount": 1,
+          "displayText": {
+            "mode": "literal",
+            "value": "1 个 前文明的U盘"
+          },
+          "hidden": false,
+          "optional": false
+        }
+      ],
+      "transitions": [
+        {
+          "targetPhaseId": "",
+          "condition": {
+            "condition": "chronicle_engine:always"
+          }
+        }
+      ]
+    }
+  ]
+}

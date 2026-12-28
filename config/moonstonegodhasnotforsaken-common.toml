@@ -1,0 +1,153 @@
+
+[stack]
+	#开启后，强制 Moonstone(月之石) 模组的大部分饰品和物品堆叠数量修改至 64
+	all_items_64 = false
+
+[nightmare]
+	#禁用噩梦之章系列相关掉落
+	#开启后，以下掉落将全部被禁用：
+	#
+	#  - 7大罪孽系列物品掉落
+	#  - 需罪孽前置的物品掉落（包括倾斜异果这类成品饰品以及合成材料）
+	#
+	#注意：此选项优先级高于概率掉落配置。如果设为 true，所有噩梦掉落直接禁用，不再走概率判定
+	disable_all_drops = true
+	#噩梦系列物品默认掉落概率
+	#当 disable_all_drops 为 false 时生效
+	#范围: 0.0 ~ 1.0
+	#  1.0 = 必定掉落（原版行为）
+	#  0.5 = 50% 概率
+	#  0.1 = 10% 概率
+	#  0.0 = 完全不掉落
+	#Range: 0.0 ~ 1.0
+	default_probability = 0
+	#单独为指定噩梦物品配置掉落概率
+	#当 disable_all_drops 为 false 时生效
+	#格式: item_id=概率
+	#概率值范围: 0.0 ~ 1.0
+	#
+	#示例条目:
+	#  seeking_immortals:wolf=0.5                    - 孤狼 50%
+	#  seeking_immortals:apple=0.25                  - 倾斜异果 25%
+	#  seeking_immortals:nightmare_base_fool_bone=0.1 - 愚者之危 10%
+	#  seeking_immortals:end_bone=1.0                - 末世脊骨保持必爆
+	#
+	#注意：未单独配置的物品使用 default_probability
+	specific_probabilities = []
+
+[loot]
+	#在此列表中的物品ID将不会出现在战利品表中
+	#格式: modid:item_name
+	#
+	#示例条目:
+	#  moonstone:soul_apple        - 灵魂之果
+	#  moonstone:the_heart         - 心脏之石
+	#  moonstone:nightmareanchor   - 噩梦锚
+	blacklist = ["moonstone:soul_apple", "moonstone:nightmareanchor", "moonstone:nightmarecharm", "moonstone:nightmarestone", "moonstone:nightmaretreasure", "moonstone:nightmaremoai", "moonstone:nightmarewater", "moonstone:nightmare_orb", "moonstone:nightmare_heart", "moonstone:nightmare_head", "moonstone:nightmare_cube"]
+
+[probability_drops]
+	#将战利品表中的必爆物品改为概率掉落
+	#开启后，原本必定掉落的物品将按配置概率出现
+	enabled = false
+	#默认掉落概率，适用于所有未单独配置的物品
+	#范围: 0.0 ~ 1.0
+	#  1.0 = 必定掉落（相当于没改喵）
+	#  0.5 = 50% 概率
+	#  0.1 = 10% 概率
+	#Range: 0.0 ~ 1.0
+	default_probability = 0.5
+	#单独为指定物品配置掉落概率，格式: modid:item_name=概率
+	#概率值范围: 0.0 ~ 1.0
+	#
+	#示例条目:
+	#  moonstone:the_heart=0.25         - 心脏之石 25% 概率
+	#  moonstone:nightmareanchor=0.1    - 噩梦锚 10% 概率
+	#  moonstone:ectoplasmball=0.75     - 灵质球 75% 概率
+	#  moonstone:soul_apple=1.0         - 灵魂之果保持必爆
+	specific = []
+
+[ectoplasm_drops]
+	#开启后，所有生物死亡时都有概率掉落灵质球或灵质云
+	#亡灵生物（僵尸、骷髅等）的掉落概率和数量均为普通生物的 2 倍
+	enabled = false
+	#普通生物掉落灵质的基础概率
+	#范围: 0.0 ~ 1.0
+	#  0.05 = 5%（默认）
+	#  0.1  = 10%
+	#  0.2  = 20%
+	#
+	#亡灵生物概率 = 此值 x 2
+	#Range: 0.0 ~ 1.0
+	chance = 0.05
+	#单次掉落的最小数量
+	#亡灵生物最小数量 = 此值 x 2
+	#Range: 1 ~ 64
+	min_amount = 1
+	#单次掉落的最大数量
+	#亡灵生物最大数量 = 此值 x 2
+	#
+	#示例:
+	#  min=1, max=3 时:
+	#    普通生物: 每次掉 1~3 个
+	#    亡灵生物: 每次掉 2~6 个
+	#Range: 1 ~ 64
+	max_amount = 3
+
+[villager_trades]
+	#控制指定职业村民的交易价格倍率
+	#格式: profession_name=倍率
+	#
+	#职业名称对照:
+	#  cleric       - 牧师
+	#  weaponsmith  - 武器匠
+	#  toolsmith    - 工具匠
+	#  farmer       - 农民
+	#  librarian    - 图书管理员
+	#  armorer      - 盔甲匠
+	#  butcher      - 屠夫
+	#  fletcher     - 制箭师
+	#  fisherman    - 渔夫
+	#  shepherd     - 牧羊人
+	#  mason        - 石匠
+	#  cartographer - 制图师
+	#  leatherworker- 皮匠
+	#  nitwit       - 傻子
+	#
+	#倍率说明:
+	#  1.0 = 原价不变
+	#  0.5 = 半价
+	#  2.0 = 双倍价格
+	#  1.5 = 涨价 50%
+	#
+	#示例条目:
+	#  cleric=0.8        - 牧师所有交易打 8 折
+	#  weaponsmith=2.0   - 武器匠所有交易涨价一倍
+	#  farmer=1.0        - 农民保持原价
+	price_multipliers = ["cleric=1.0", "weaponsmith=1.0", "toolsmith=1.0"]
+	#向指定职业村民添加新交易
+	#格式: profession_name=等级|输入物品|输入数量|输出物品|输出数量|最大交易次数|经验值
+	#
+	#字段说明:
+	#  profession_name - 职业名称（见上方对照表）
+	#  等级             - 村民交易等级 1~5
+	#  输入物品         - 玩家给村民的，格式 modid:item_name
+	#  输入数量         - 玩家需要给的数量
+	#  输出物品         - 村民给玩家的，格式 modid:item_name
+	#  输出数量         - 村民给的数量
+	#  最大交易次数     - 该交易可重复次数
+	#  经验值           - 完成交易给村民的经验
+	#
+	#示例条目:
+	#  cleric=1|minecraft:emerald|2|moonstone:ectoplasmball|1|16|2
+	#    - 牧师 1级: 2绿宝石 -> 1灵质球，可交易16次，给2经验
+	#
+	#  weaponsmith=3|minecraft:emerald|48|moonstone:mayhemcrystal|1|1|4
+	#    - 武器匠 3级: 48绿宝石 -> 1混乱水晶，可交易1次，给4经验
+	#
+	#  farmer=1|minecraft:wheat|20|moonstone:ectoplasmcloub|1|12|1
+	#    - 农民 1级: 20小麦 -> 1灵质云，可交易12次，给1经验
+	#
+	#  librarian=2|minecraft:book|5|moonstone:nightmarestone|1|4|5
+	#    - 图书管理员 2级: 5书 -> 1噩梦石，可交易4次，给5经验
+	add = ["cleric=1|minecraft:emerald|2|moonstone:ectoplasmball|1|16|2"]
+

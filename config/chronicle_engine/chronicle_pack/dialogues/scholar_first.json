@@ -1,0 +1,67 @@
+{
+  "id": "el:scholar_first",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "不知名的学者"
+  },
+  "startNodeId": "root",
+  "allowEscClose": true,
+  "nodes": [
+    {
+      "nodeId": "root",
+      "text": {
+        "mode": "literal",
+        "value": "你好，你是幸存者吗？"
+      },
+      "choices": [
+        {
+          "choiceId": "who",
+          "text": {
+            "mode": "literal",
+            "value": "你是谁？"
+          },
+          "nextNodeId": "identity"
+        }
+      ]
+    },
+    {
+      "nodeId": "identity",
+      "text": {
+        "mode": "literal",
+        "value": "我？我是曾经在首都生物实验室工作的研究员，如你所见，我现在暂时生活在这群奇怪但有自保能力的生物之中。"
+      },
+      "choices": [
+        {
+          "choiceId": "continueeee",
+          "text": {
+            "mode": "literal",
+            "value": "你找我有什么事吗？"
+          },
+          "nextNodeId": "disk"
+        }
+      ]
+    },
+    {
+      "nodeId": "disk",
+      "text": {
+        "mode": "literal",
+        "value": "我从其他流浪者那里听说了，你从废墟里找到了无法解析的U盘，我没说错吧？\n拿来给我看看吧。"
+      },
+      "choices": [
+        {
+          "choiceId": "agree",
+          "text": {
+            "mode": "literal",
+            "value": "那就给你看看吧"
+          },
+          "actions": [
+            {
+              "type": "start_quest",
+              "questId": "el:scholar_submit"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

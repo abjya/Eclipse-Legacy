@@ -1,0 +1,25 @@
+#Whether to log the dirt block on common setup
+logDirtBlock = true
+#A magic number
+#Range: > 0
+magicNumber = 42
+#What you want the introduction message to be for the magic number
+magicNumberIntroduction = "The magic number is... "
+#A list of items to log on common setup.
+items = ["minecraft:iron_ingot"]
+
+[deposit_list]
+	#要扫描的 FTB 任务章节 ID 列表（16 进制字符串，例如 0123456789ABCDEF）。
+	#章节 ID 就是 data/<命名空间>/ftbquests/quests/chapters/<ID>.snbt 里的文件名。
+	#留空表示扫描全部章节。
+	chapters = ["16CD1144398CD1F3"]
+	#当 chapters 配置的章节一个都找不到时，是否退回扫描全部章节。
+	scanAllWhenChapterMissing = true
+	#单个物品最多显示多少种原材料，多余的会被省略。
+	#Range: 4 ~ 256
+	maxMaterialTypes = 64
+	#用于「需要击杀」提示的章节 ID 列表，默认是 vol.2 和 vol.3。
+	#这些章节里的击杀任务会读取对应实体的战利品表，
+	#材料命中掉落物时，条目下方显示需要击杀谁。
+	killChapters = ["74057E61112A4812", "71C99F8947BDDB4B"]
+

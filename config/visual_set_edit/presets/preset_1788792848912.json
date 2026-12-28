@@ -1,0 +1,134 @@
+{
+  "id": "preset_1788792848912",
+  "fallbackName": "纷飞的战火",
+  "tooltipColor": 16755200,
+  "phases": [
+    {
+      "fallbackName": "四件套",
+      "requiredCount": 4,
+      "slotConditions": [
+        {
+          "slot": "HEAD",
+          "itemId": "hadean_breathe:enforcer_hood",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "CHEST",
+          "itemId": "hadean_breathe:enforcer_chestplate",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "LEGS",
+          "itemId": "hadean_breathe:enforcer_leggings",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "FEET",
+          "itemId": "hadean_breathe:enforcer_boots",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        }
+      ],
+      "effects": [
+        {
+          "target": "SELF",
+          "mobEffectId": "hadean_breathe:demonize",
+          "amplifier": 1,
+          "durationSeconds": -1,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "22a1f348-c969-4e0d-b09f-319c9db0af41",
+          "type": "potion",
+          "customDisplayText": "",
+          "customColor": "white",
+          "showPointer": true
+        },
+        {
+          "target": "SELF",
+          "mobEffectId": "born_in_chaos_v1:strong_rampage",
+          "amplifier": 0,
+          "durationSeconds": -1,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "83324ba4-7891-4a87-bbc2-0b8a32cfa205",
+          "type": "potion",
+          "customDisplayText": "",
+          "customColor": "white",
+          "showPointer": true
+        },
+        {
+          "target": "ATTACK_TARGET",
+          "mobEffectId": "attributeslib:bleeding",
+          "amplifier": 4,
+          "durationSeconds": 7,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "9d3d9d08-0f48-41e5-8727-61b863a593d9",
+          "type": "potion",
+          "customDisplayText": "",
+          "customColor": "white",
+          "showPointer": true
+        },
+        {
+          "target": "IMMUNE",
+          "mobEffectId": "born_in_chaos_v1:myiasis",
+          "amplifier": 0,
+          "durationSeconds": -1,
+          "showParticles": true,
+          "cooldownSeconds": 0,
+          "uniqueId": "a0d79795-81f0-48dd-81d3-f529c86e9405",
+          "type": "potion",
+          "customDisplayText": "",
+          "customColor": "white",
+          "showPointer": true
+        },
+        {
+          "target": "ATTACK_TARGET",
+          "mobEffectId": "cataclysm:bone_fracture",
+          "amplifier": 0,
+          "durationSeconds": -1,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "d1dc75a4-de90-4091-9ba9-5671457d187e",
+          "type": "potion",
+          "customDisplayText": "",
+          "customColor": "white",
+          "showPointer": true
+        },
+        {
+          "target": "IMMUNE",
+          "mobEffectId": "born_in_chaos_v1:rotten_smell",
+          "amplifier": 0,
+          "durationSeconds": -1,
+          "showParticles": true,
+          "cooldownSeconds": 0,
+          "uniqueId": "f702d51d-a482-47e5-961a-c47e50c3ea30",
+          "type": "potion",
+          "customDisplayText": "",
+          "customColor": "white",
+          "showPointer": true
+        }
+      ],
+      "additionalConditions": [],
+      "showTooltip": true
+    }
+  ],
+  "showTooltip": true,
+  "customTooltipLines": [],
+  "backgroundStoryLines": []
+}

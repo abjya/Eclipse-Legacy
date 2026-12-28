@@ -1,0 +1,17 @@
+{
+  "entityType": "kubejs:anvil_smith",
+  "bindings": [
+    {
+      "bindingId": "anvil_smith",
+      "dialogueId": "el:anvil_smith",
+      "condition": {
+        "condition": "chronicle_engine:always"
+      },
+      "priority": 90
+    }
+  ],
+  "cancelVanillaInteract": true,
+  "dialogueDistance": 4,
+  "shouldLookAtPlayer": true,
+  "shouldStopMoving": true
+}

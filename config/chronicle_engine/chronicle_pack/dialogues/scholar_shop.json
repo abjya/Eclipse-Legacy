@@ -1,0 +1,93 @@
+{
+  "id": "el:scholar_shop",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "学者商店"
+  },
+  "startNodeId": "root",
+  "allowEscClose": true,
+  "nodes": [
+    {
+      "nodeId": "root",
+      "text": {
+        "mode": "literal",
+        "value": "看起来，你需要在我这里买点什么？"
+      },
+      "choices": [
+        {
+          "choiceId": "shop",
+          "text": {
+            "mode": "literal",
+            "value": "嗯"
+          },
+          "actions": [
+            {
+              "type": "open_shop",
+              "shopId": "el:scholar_shop"
+            }
+          ]
+        },
+        {
+          "choiceId": "gauntlet",
+          "text": {
+            "mode": "literal",
+            "value": "我带来了守卫的护手。"
+          },
+          "conditions": [
+            {
+              "condition": "chronicle_engine:has_flag",
+              "flag": "scholar_all_finished"
+            }
+          ],
+          "actions": [
+            {
+              "type": "start_quest",
+              "questId": "el:scholar_gauntlet"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        },
+        {
+          "choiceId": "nether",
+          "text": {
+            "mode": "literal",
+            "value": "关于下界……"
+          },
+          "conditions": [
+            {
+              "condition": "chronicle_engine:has_flag",
+              "flag": "scholar_gauntlet_done"
+            }
+          ],
+          "actions": [
+            {
+              "type": "set_flag",
+              "flagName": "scholar_nether_started"
+            },
+            {
+              "type": "start_quest",
+              "questId": "el:scholar_nether"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        },
+        {
+          "choiceId": "close",
+          "text": {
+            "mode": "literal",
+            "value": "不，只是路过"
+          },
+          "actions": [
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

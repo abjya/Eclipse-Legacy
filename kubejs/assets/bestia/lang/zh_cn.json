@@ -1,0 +1,26 @@
+{
+  "key.categories.bestiary": "Bestia",
+
+  "key.bestiary.open": "打开Bestia图鉴",
+
+  "buff.special.bestia.reroll": "重掷",
+  "buff.special.bestia.execute": "处决",
+  "buff.special.bestia.lifesteal": "生命窃取",
+  "buff.special.bestia.reflex": "反冲",
+  "buff.special.bestia.daze": "眩晕",
+  "buff.special.bestia.hold": "抗击退",
+
+  "buff.special.bestia.reroll.info": "重掷此生物的掉落表 %s 次。",
+  "buff.special.bestia.execute.info": "若此生物生命值低于 %s%% 则将其击杀。",
+  "buff.special.bestia.lifesteal.info": "治疗玩家相当于对此生物造成伤害 %s%% 的生命值。",
+  "buff.special.bestia.reflex.info": "受到攻击时对此生物造成 %s 击退。",
+  "buff.special.bestia.daze.info": "攻击此生物时，使其目标选择 AI 失效 %s 刻。",
+  "buff.special.bestia.hold.info": "使此生物对你的击退失效。",
+
+  "buff.special.bestia.reroll.info.unleveled": "重掷此生物的掉落表多次。",
+  "buff.special.bestia.execute.info.unleveled": "若此生物生命值低于一定百分比则将其击杀。",
+  "buff.special.bestia.lifesteal.info.unleveled": "伤害此生物时治疗玩家。",
+  "buff.special.bestia.reflex.info.unleveled": "当此生物攻击你时将其击退。",
+  "buff.special.bestia.daze.info.unleveled": "攻击此生物时，暂时使其目标选择 AI 失效。",
+  "buff.special.bestia.hold.info.unleveled": "使对此生物的击退失效。"
+}

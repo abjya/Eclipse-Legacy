@@ -1,0 +1,15 @@
+{
+	id: "0BB832A1E2C48E2A"
+	loot_size: 1
+	order_index: 4
+	rewards: [
+		{ item: "farmersdelight:cooked_bacon", weight: 6.0f }
+		{ item: "farmersdelight:roast_chicken", weight: 3.0f }
+		{ item: "farmersdelight:tomato", weight: 5.0f }
+		{ item: "farmersdelight:cabbage", weight: 5.0f }
+		{ item: "minecraft:bread", weight: 8.0f }
+		{ item: "minecraft:wheat_seeds", weight: 6.0f }
+		{ item: "kubejs:goblin_coin", weight: 4.0f }
+	]
+	title: "庇护所补给"
+}

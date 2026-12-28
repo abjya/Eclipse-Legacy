@@ -1,0 +1,780 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "52065DFC9252EF66"
+	group: "5214897CCF78F7A4"
+	id: "52065DFC9252EF66"
+	images: [{
+		height: 16.875d
+		image: "kubejs:textures/images/treasure.png"
+		quest_enhance_exclude_from_box_selection: false
+		rotation: 0.0d
+		width: 13.5d
+		x: -0.5d
+		y: 0.0d
+	}]
+	order_index: 0
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1876F6553D093C71"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "57635540B34FDA6A"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "1191B3293C0E298D"
+				item: "minecraft:coal_block"
+				type: "item"
+			}]
+			x: -4.5d
+			y: -5.5d
+		}
+		{
+			id: "26A4B2137CBDB361"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5A8ACBF8595E29E8"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "0C12833A7F912900"
+				item: "minecraft:iron_block"
+				type: "item"
+			}]
+			x: -3.0d
+			y: -5.5d
+		}
+		{
+			id: "703F878E9111D93C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7784B7394AC68213"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "33AF10475BF308C4"
+				item: "minecraft:gold_block"
+				type: "item"
+			}]
+			x: -1.5d
+			y: -5.5d
+		}
+		{
+			id: "62D3CDD75C7CF3CC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "14CDC9DA2E468784"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "5E44C5E63AB2136E"
+				item: "minecraft:lapis_block"
+				type: "item"
+			}]
+			x: 0.5d
+			y: -5.5d
+		}
+		{
+			id: "4AE8DC4585C172A1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5A74E176D50C551A"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "0F68975777A6B5BE"
+				item: "minecraft:diamond_block"
+				type: "item"
+			}]
+			x: 2.0d
+			y: -5.5d
+		}
+		{
+			id: "65FC03BED94F2480"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "6B6F27CFAE032988"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "0D0E80BE32B998AC"
+				item: "minecraft:netherite_block"
+				type: "item"
+			}]
+			x: 3.5d
+			y: -5.5d
+		}
+		{
+			id: "1BAC821EB3CEFE65"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "21C3B0E43D7043CC"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "2CE5DCD24CFD2428"
+				item: "minecraft:emerald_block"
+				type: "item"
+			}]
+			x: -4.5d
+			y: -4.0d
+		}
+		{
+			id: "4F4DAE8B8EC58648"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "407E832CF55F8987"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "0095C3217486E6A0"
+				item: "minecraft:copper_block"
+				type: "item"
+			}]
+			x: -3.0d
+			y: -4.0d
+		}
+		{
+			id: "44EF97B57699CFFC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "21604AFCC8E61CE7"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "29F8BA721E83CABA"
+				item: "mekanism:block_bronze"
+				type: "item"
+			}]
+			x: -1.5d
+			y: -4.0d
+		}
+		{
+			id: "38FB697743D32BE1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "0A3B81D6865334C3"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "38072D9B34997A05"
+				item: "mekanism:block_steel"
+				type: "item"
+			}]
+			x: 0.5d
+			y: -4.0d
+		}
+		{
+			id: "4F60ED226D9E2340"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "289530A71D38904B"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "4D3EBBC52FA15F02"
+				item: "mekanism:block_osmium"
+				type: "item"
+			}]
+			x: 2.0d
+			y: -4.0d
+		}
+		{
+			id: "5143998892E5002D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1211F436C0A99EAC"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "3D94D07E3E7944E2"
+				item: "mekanism:block_tin"
+				type: "item"
+			}]
+			x: 3.5d
+			y: -4.0d
+		}
+		{
+			id: "37483C0BAA1D6802"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "03FCE803C1208A1E"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "5A8CDA5102A56C48"
+				item: "mekanism:block_lead"
+				type: "item"
+			}]
+			x: -4.5d
+			y: -2.5d
+		}
+		{
+			id: "6226654DA25B6EF4"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7779A4295F57E9F8"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "7755FB535F09E36F"
+				item: "mekanism:block_uranium"
+				type: "item"
+			}]
+			x: -3.0d
+			y: -2.5d
+		}
+		{
+			id: "54E7171C28FA1D4B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2BCA946D114D8CCD"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "1B3C4CAA586419AC"
+				item: "celestial_core:sakura_steel_block"
+				type: "item"
+			}]
+			x: -1.5d
+			y: -2.5d
+		}
+		{
+			id: "3C90CBFB1E29ED54"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1AB68C589FCAD181"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "725C7D60F7C474E5"
+				item: "celestial_core:reinforced_ocean_block"
+				type: "item"
+			}]
+			x: 0.5d
+			y: -2.5d
+		}
+		{
+			id: "380B4C0F87B5A89B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6782A2FAFDBF1E71"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "316407B12F19749F"
+				item: "celestial_core:virtual_gold_block"
+				type: "item"
+			}]
+			x: 2.0d
+			y: -2.5d
+		}
+		{
+			id: "698DE19EDD4DB8DD"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7D84E0C53F37D2FD"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "1CB41EADFA70BC33"
+				item: "mekanism:block_fluorite"
+				type: "item"
+			}]
+			x: 3.5d
+			y: -2.5d
+		}
+		{
+			id: "5B0325427B7D07E4"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 3
+				id: "51F5E721C1A67BC2"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "539CE4E1A981FEFA"
+				item: "terramity:ruby_block"
+				type: "item"
+			}]
+			x: -4.5d
+			y: -1.0d
+		}
+		{
+			id: "3FAF7E89232BAD84"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 3
+				id: "182892F66E13E0B5"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "3B231E0F391D6055"
+				item: "terramity:sapphire_block"
+				type: "item"
+			}]
+			x: -3.0d
+			y: -1.0d
+		}
+		{
+			id: "3B57B7DA7BFF0B3D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 3
+				id: "56AD0A3153D9C842"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "2DA1D07B68AE2FA3"
+				item: "terramity:topaz_block"
+				type: "item"
+			}]
+			x: -1.5d
+			y: -1.0d
+		}
+		{
+			id: "1A7D5032E3A8D4D3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 5
+				id: "093B11DBB66CB27C"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "7444D9FF8E291004"
+				item: "terramity:iridescent_shard_block"
+				type: "item"
+			}]
+			x: 0.5d
+			y: -1.0d
+		}
+		{
+			id: "571D92FADE1B8488"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 5
+				id: "25F3C0AE42ED43C7"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "7C8D4C2DAEC3921D"
+				item: "terramity:daemonium_block"
+				type: "item"
+			}]
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			id: "18614F70153BB1E0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "237741F4B17F9B27"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "725E3C85EEAB0172"
+				item: "terramity:dimlite_block"
+				type: "item"
+			}]
+			x: 3.5d
+			y: -1.0d
+		}
+		{
+			id: "5B4F6609C72A5527"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 5
+				id: "4368FE4C8D572F1D"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "4EF4595DEE546914"
+				item: "terramity:virentium_alloy_block"
+				type: "item"
+			}]
+			x: -4.5d
+			y: 0.5d
+		}
+		{
+			id: "0B5A146E3245942C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 5
+				id: "2C13137DA0C134B0"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "26932EB5CABF3EB4"
+				item: "terramity:cosmilite_block"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 0.5d
+		}
+		{
+			id: "63689F0B890AE84F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "1CF1FA804D75B714"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "711A658C9324D6D2"
+				item: "terramity:iridium_block"
+				type: "item"
+			}]
+			x: -1.5d
+			y: 0.5d
+		}
+		{
+			id: "1C4B1019BD25172A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "30B07D9783ED6CE8"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "42A3BA14F1429149"
+				item: "terramity:void_alloy_block"
+				type: "item"
+			}]
+			x: 0.5d
+			y: 0.5d
+		}
+		{
+			id: "410C561976490086"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "435650D2BE84303A"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "4CBEFA658393B6B8"
+				item: "terramity:conductite_block"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.5d
+		}
+		{
+			id: "13E40E22A09DF96D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 5
+				id: "32A12BF41AD6BDF1"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "13E9845FAB84BC57"
+				item: "terramity:hellspec_alloy_block"
+				type: "item"
+			}]
+			x: 3.5d
+			y: 0.5d
+		}
+		{
+			id: "772A0DB215BEC143"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 5
+				id: "73398F059D053899"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "40FA01B7E475F1E2"
+				item: "terramity:nyxium_block"
+				type: "item"
+			}]
+			x: -4.5d
+			y: 2.0d
+		}
+		{
+			id: "2E799E9F84F3E6A3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "7C0759636793EEAC"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "554352A88B912B57"
+				item: "terramity:exodium_block"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 2.0d
+		}
+		{
+			id: "75F2E2696CF5D643"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 5
+				id: "2FF8AD5B66D57504"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "4ABCD82624C92DC8"
+				item: "terramity:reverium_block"
+				type: "item"
+			}]
+			x: -1.5d
+			y: 2.0d
+		}
+		{
+			id: "511FAA475598E6ED"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 3
+				id: "519F2661032773DD"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "35188674AEDBC15E"
+				item: "terramity:chthonic_crystal_block"
+				type: "item"
+			}]
+			x: 0.5d
+			y: 2.0d
+		}
+		{
+			id: "26E688E1A83F0576"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "0FB3DEE6447D8F15"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "63E6DE5B8353865D"
+				item: "twilightforest:ironwood_block"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			id: "2DA0EDB3BFDF4233"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2B878361BF3F0A4A"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "31322F7505524FB5"
+				item: "twilightforest:steeleaf_block"
+				type: "item"
+			}]
+			x: 3.5d
+			y: 2.0d
+		}
+		{
+			id: "767312D4C874DE55"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 3
+				id: "1A57AD806C77428B"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "09324C5EEA454170"
+				item: "twilightforest:fiery_block"
+				type: "item"
+			}]
+			x: -4.5d
+			y: 3.5d
+		}
+		{
+			id: "032B9662863A75CD"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "41734C540B3A0CA9"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "455B6AB1BAB32321"
+				item: "twilightforest:knightmetal_block"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 3.5d
+		}
+		{
+			id: "1C8C64D2E3E70055"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "77C5A104A609114B"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "1AE9A902A7577675"
+				item: "hadean_breathe:flame_copper_block"
+				type: "item"
+			}]
+			x: -1.5d
+			y: 3.5d
+		}
+		{
+			id: "39A42BE97C717859"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 5
+				id: "5EF4D0AF919F47A1"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "4766D521D33F3D85"
+				item: "hadean_breathe:haderite_block"
+				type: "item"
+			}]
+			x: 0.5d
+			y: 3.5d
+		}
+		{
+			id: "61F1F72FF8FFDE7A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6B86F4852FB2EF21"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "319973D597D6EDA6"
+				item: "hadean_breathe:platinum_block"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 3.5d
+		}
+		{
+			id: "47CF00832D77B9D9"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "024AF13A17B1A0CD"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "4775982933D8E94E"
+				item: "born_in_chaos_v1:dark_metal_block"
+				type: "item"
+			}]
+			x: 3.5d
+			y: 3.5d
+		}
+		{
+			id: "54C117F823324941"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "092AFC53295C1F48"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "1C2980C346681346"
+				item: "gobber2:gobber2_block"
+				type: "item"
+			}]
+			x: -4.5d
+			y: 5.0d
+		}
+		{
+			id: "2CB40A27C9D09CD0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "71B3A02C10138979"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "0A8D6BDBB8240D94"
+				item: "gobber2:gobber2_block_nether"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 5.0d
+		}
+		{
+			id: "7304699EA14AD2AB"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "44BDFC73EC8A29DC"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				count: 9L
+				id: "264A3FBE5FF96392"
+				item: "gobber2:gobber2_block_end"
+				type: "item"
+			}]
+			x: -1.5d
+			y: 5.0d
+		}
+		{
+			id: "0B141481C01AA4C1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 3
+				id: "35B4946182C36EF3"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "0A196264E7D0E362"
+				item: "legendary_monsters:enderitium_block"
+				type: "item"
+			}]
+			x: 0.5d
+			y: 5.0d
+		}
+	]
+	title: "*成就感使你的决心增加了"
+}

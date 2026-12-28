@@ -1,0 +1,258 @@
+{
+  "id": "preset_1788703672080",
+  "fallbackName": "侵蚀",
+  "tooltipColor": 16755200,
+  "phases": [
+    {
+      "fallbackName": "蚀刻伤痕",
+      "requiredCount": 4,
+      "slotConditions": [
+        {
+          "slot": "HEAD",
+          "itemId": "born_in_chaos_v1:nightmare_mantleofthe_night_helmet",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "CHEST",
+          "itemId": "born_in_chaos_v1:nightmare_mantleofthe_night_chestplate",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "LEGS",
+          "itemId": "born_in_chaos_v1:nightmare_mantleofthe_night_leggings",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "FEET",
+          "itemId": "born_in_chaos_v1:nightmare_mantleofthe_night_boots",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        }
+      ],
+      "effects": [
+        {
+          "target": "ATTACK_TARGET",
+          "mobEffectId": "minecraft:wither",
+          "amplifier": 2,
+          "durationSeconds": 5,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "2bdaaed1-1d73-4602-a22e-685ff20966f7",
+          "type": "potion",
+          "customDisplayText": "",
+          "customColor": "white",
+          "showPointer": true
+        },
+        {
+          "target": "SELF",
+          "mobEffectId": "attributeslib:sundering",
+          "amplifier": 0,
+          "durationSeconds": -1,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "9e93aa9d-ccaf-46b2-b631-4d56e7de3e0c",
+          "type": "potion",
+          "customDisplayText": "",
+          "customColor": "white",
+          "showPointer": true
+        },
+        {
+          "target": "SELF",
+          "mobEffectId": "celestial_artifacts:enfeebled_laceration",
+          "amplifier": 0,
+          "durationSeconds": -1,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "c4c8fd06-5c41-4f9c-8362-d568777481ff",
+          "type": "potion",
+          "customDisplayText": "",
+          "customColor": "white",
+          "showPointer": true
+        }
+      ],
+      "additionalConditions": [],
+      "showTooltip": true
+    },
+    {
+      "fallbackName": "暗蚀扩散",
+      "requiredCount": 4,
+      "slotConditions": [
+        {
+          "slot": "HEAD",
+          "itemId": "born_in_chaos_v1:dark_metal_armor_helmet",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "CHEST",
+          "itemId": "born_in_chaos_v1:dark_metal_armor_chestplate",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "LEGS",
+          "itemId": "born_in_chaos_v1:dark_metal_armor_leggings",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "FEET",
+          "itemId": "born_in_chaos_v1:dark_metal_armor_boots",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        }
+      ],
+      "effects": [
+        {
+          "target": "ATTACK_TARGET",
+          "mobEffectId": "minecraft:weakness",
+          "amplifier": 3,
+          "durationSeconds": -6,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "16272abe-11de-40c2-bed2-eea26b68ae4b",
+          "type": "potion",
+          "customDisplayText": "",
+          "customColor": "white",
+          "showPointer": true
+        },
+        {
+          "target": "ATTACK_TARGET",
+          "mobEffectId": "minecraft:slowness",
+          "amplifier": 2,
+          "durationSeconds": 4,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "f9efb07e-139e-4adc-a640-391d2e07039e",
+          "type": "potion",
+          "customDisplayText": "",
+          "customColor": "white",
+          "showPointer": true
+        },
+        {
+          "target": "ATTACK_TARGET",
+          "mobEffectId": "attributeslib:sundering",
+          "amplifier": 3,
+          "durationSeconds": 6,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "e9966fc5-1ddf-4665-9b26-bc39e1330af4",
+          "type": "potion",
+          "customDisplayText": "",
+          "customColor": "white",
+          "showPointer": true
+        },
+        {
+          "target": "ATTACK_TARGET",
+          "mobEffectId": "celestial_artifacts:enfeebled_laceration",
+          "amplifier": 0,
+          "durationSeconds": 6,
+          "showParticles": true,
+          "cooldownSeconds": 0,
+          "uniqueId": "de2d4ce6-2f9b-495b-9af5-7304bb174006",
+          "type": "potion",
+          "customDisplayText": "",
+          "customColor": "white",
+          "showPointer": true
+        },
+        {
+          "target": "SELF",
+          "mobEffectId": "terramity:vulnerable",
+          "amplifier": 0,
+          "durationSeconds": -1,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "93930e37-79e2-4a6b-8da7-738ea247de35",
+          "type": "potion",
+          "customDisplayText": "",
+          "customColor": "white",
+          "showPointer": true
+        },
+        {
+          "target": "SELF",
+          "mobEffectId": "mowziesmobs:fragility",
+          "amplifier": 0,
+          "durationSeconds": -1,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "73733894-707b-4ace-b50b-edf623c0d2b3",
+          "type": "potion",
+          "customDisplayText": "",
+          "customColor": "white",
+          "showPointer": true
+        },
+        {
+          "target": "SELF",
+          "mobEffectId": "minecraft:resistance",
+          "amplifier": 1,
+          "durationSeconds": -1,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "c7034aec-81d7-41ee-8593-666e0cace486",
+          "type": "potion",
+          "customDisplayText": "",
+          "customColor": "white",
+          "showPointer": true
+        },
+        {
+          "target": "SELF",
+          "mobEffectId": "attributeslib:grievous",
+          "amplifier": 0,
+          "durationSeconds": -1,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "a40cb121-6126-4971-80cd-be896860a4d4",
+          "type": "potion",
+          "customDisplayText": "",
+          "customColor": "white",
+          "showPointer": true
+        },
+        {
+          "target": "SELF",
+          "mobEffectId": "celestial_core:violent",
+          "amplifier": 0,
+          "durationSeconds": -1,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "1c0ef67c-b12d-449d-ac23-afad36c89b0c",
+          "type": "potion",
+          "customDisplayText": "",
+          "customColor": "white",
+          "showPointer": true
+        }
+      ],
+      "additionalConditions": [],
+      "showTooltip": true
+    }
+  ],
+  "showTooltip": true,
+  "customTooltipLines": [],
+  "backgroundStoryLines": []
+}

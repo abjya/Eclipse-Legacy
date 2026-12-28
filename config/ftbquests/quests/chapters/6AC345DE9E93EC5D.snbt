@@ -1,0 +1,357 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "6AC345DE9E93EC5D"
+	group: "48568ACADA143223"
+	icon: "cataclysm:the_incinerator"
+	id: "6AC345DE9E93EC5D"
+	images: [
+		{
+			height: 14.0d
+			image: "kubejs:textures/images/catabackground.png"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 14.0d
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			height: 3.0d
+			image: "kubejs:textures/images/sword.png"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 45.0d
+			width: 3.0d
+			x: 5.0d
+			y: -5.0d
+		}
+		{
+			height: 3.0d
+			image: "kubejs:textures/images/sword.png"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 3.0d
+			x: 0.0d
+			y: -7.0d
+		}
+		{
+			height: 3.0d
+			image: "kubejs:textures/images/sword.png"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 90.0d
+			width: 3.0d
+			x: 7.0d
+			y: 0.0d
+		}
+		{
+			height: 3.0d
+			image: "kubejs:textures/images/sword.png"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 135.0d
+			width: 3.0d
+			x: 5.0d
+			y: 5.0d
+		}
+		{
+			height: 3.0d
+			image: "kubejs:textures/images/sword.png"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 180.0d
+			width: 3.0d
+			x: 0.0d
+			y: 7.0d
+		}
+		{
+			height: 3.0d
+			image: "kubejs:textures/images/sword.png"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: -135.0d
+			width: 3.0d
+			x: -5.0d
+			y: 5.0d
+		}
+		{
+			height: 3.0d
+			image: "kubejs:textures/images/sword.png"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: -45.0d
+			width: 3.0d
+			x: -5.0d
+			y: -5.0d
+		}
+		{
+			height: 3.0d
+			image: "kubejs:textures/images/sword.png"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: -90.0d
+			width: 3.0d
+			x: -7.0d
+			y: 0.0d
+		}
+	]
+	order_index: 1
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [
+		{
+			id: "53ADA8A621BB7B7C"
+			linked_quest: "150983CB789565E3"
+			x: 0.0d
+			y: -7.0d
+		}
+		{
+			id: "353FDEDC9B367EA5"
+			linked_quest: "2AE19BD113683204"
+			x: 5.0d
+			y: -5.0d
+		}
+		{
+			id: "3AA3F3419B270A93"
+			linked_quest: "406383F0E1B0D0A3"
+			x: 0.0d
+			y: 7.0d
+		}
+		{
+			id: "349F0C53E5A56979"
+			linked_quest: "604DBB5A68BD1BFD"
+			x: -7.0d
+			y: 0.0d
+		}
+		{
+			id: "51F3B3D08B2EF1A1"
+			linked_quest: "055FA8D7EA78C99A"
+			x: -5.0d
+			y: 5.0d
+		}
+		{
+			id: "4728AD3B8F1FC0A2"
+			linked_quest: "4079A3022CCDF7EB"
+			x: 5.0d
+			y: 5.0d
+		}
+		{
+			id: "4CAB39FDADD60E8E"
+			linked_quest: "29D83B5792AB7C86"
+			x: 7.0d
+			y: 0.0d
+		}
+		{
+			id: "05E1F770482942C1"
+			linked_quest: "2BC5288F02777FC5"
+			x: -5.0d
+			y: -5.0d
+		}
+	]
+	quests: [
+		{
+			dependencies: ["50ED4B4FA2A9C707"]
+			description: ["这八位可怖的存在，或是战争机器，或是旧日守卫，如今留于异界，等待众星销蚀之日。"]
+			icon: {
+				Count: 1
+				id: "moonstone:the_pain_stone"
+				tag: { }
+			}
+			id: "6D4CD71E2FD7ADE6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "768FF8520B552415"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6E67B8C944C70BE8"
+				title: "来自异界的八大灾变"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"触碰烈焰之眼，它将你带到了这个恒常燃烧的世界 。"
+				"望向那座竞技场，你逐渐明白名为焰魔之物所坚持的事情。"
+				"现在该去击败它，让它解脱了。"
+				"{@pagebreak}"
+				"哲学之源：巫妖奖杯"
+				"附加物品：烈焰粉，灵质球，花火汤"
+			]
+			id: "03AA4F9AF17A6EDF"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0CA5415763D7D5CF"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			subtitle: "&5进入此维度需要影蚀叩问，详见第二页"
+			tasks: [{
+				dimension: "cataclysm_dimension:cataclysm_infernos_maw"
+				id: "2C84A66C6663FF72"
+				type: "dimension"
+			}]
+			title: "燃烧的竞技场"
+			x: 0.0d
+			y: -4.5d
+		}
+		{
+			description: [
+				"当你碰到巨兽之眼，生物的某种本能涌了上来。"
+				"面对这由至刚之物和灵魂锻造而成的巨兽，你开始怀疑它是否也和你一样有生物的本能。"
+				"现在，它冲上来了。"
+				"{@pagebreak}"
+				"哲学之源：深红色花窗玻璃"
+				"附加物品：深板岩，灵质球，雕纹荒古滴水石碎片"
+			]
+			id: "6036BA3EE6E6558F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "19C967A9575E05E9"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			subtitle: "&5进入此维度需要影蚀叩问，详见第二页"
+			tasks: [{
+				dimension: "cataclysm_dimension:cataclysm_souls_anvil"
+				id: "6C3B5F398AC9625E"
+				type: "dimension"
+			}]
+			title: "灵魂的铁匠"
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			description: [
+				"虚空之眼的力量将你带到了这里。"
+				"荒凉，死寂，空余未知的声响，和一座并不复杂的迷宫。"
+			]
+			id: "5930A65FDB477E6E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "045BCB57E108E67F"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			subtitle: "&5进入此维度需要影蚀叩问，详见第二页"
+			tasks: [{
+				dimension: "cataclysm_dimension:cataclysm_bastion_lost"
+				id: "73D6B92E13BE282D"
+				type: "dimension"
+			}]
+			title: "末路迷宫"
+			x: 3.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["31823D2F8DAAF2C6"]
+			description: [
+				"机械之眼，富有科技感的名字。"
+				"然而，它更是一份证据——也许影蚀的诞生，正是现代人类对古老力量的染指所致。"
+			]
+			id: "399EDC265A726089"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1046A1C23BCB52F0"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				dimension: "cataclysm_dimension:cataclysm_forge_of_aeons"
+				id: "20907B0BEB5ACCB6"
+				type: "dimension"
+			}]
+			title: "先驱科技"
+			x: -4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["31823D2F8DAAF2C6"]
+			description: [
+				"风暴之眼是八颗灾变之眼中较为强大的一颗。"
+				"尽管同样是现代科技与巫术调和而成的结果，这一颗却结合了旧时代对大气的研究。"
+				"或许和暮初恶魂有些关联吧。"
+			]
+			id: "1274B392A01327F7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4870B244DB8D0A97"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				dimension: "cataclysm_dimension:cataclysm_sanctum_fallen"
+				id: "219BEF2E51887BE2"
+				type: "dimension"
+			}]
+			title: "湍流不息"
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["31823D2F8DAAF2C6"]
+			description: [
+				"深渊之眼。"
+				"大概是最特殊的一颗了，当人们欣喜若狂地宣布可以撕开维度之间的空隙（下界和末地除外），涌入的不是有趣的异界生物，而是影蚀。"
+			]
+			id: "6BC6F561AE57D0E2"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5630269C7CA9CC18"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				dimension: "cataclysm_dimension:cataclysm_abyssal_depths"
+				id: "76E8D1433DB26195"
+				type: "dimension"
+			}]
+			title: "沉没之城"
+			x: -3.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["31823D2F8DAAF2C6"]
+			description: ["沙漠之眼最初在沙漠神殿中被发现，它记载了真正的金字塔所在之处。"]
+			id: "2E261DFCF90706F3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4C1B1CD95C951BB1"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				dimension: "cataclysm_dimension:cataclysm_pharaohs_bane"
+				id: "4DA06A97BA5FBC35"
+				type: "dimension"
+			}]
+			title: "沙漠神殿"
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["31823D2F8DAAF2C6"]
+			description: [
+				"诅咒之眼，比起现代科技，巫术在它的诞生中占了相当大的分量。"
+				"人们将此地称为苦寒监牢，古老的囚犯们在这里日复一日哀嚎，旧文明不知名的英雄在其中被诅咒活生生地腐化，堕落为如今的丑态。"
+				"终结这场悲剧吧。"
+			]
+			id: "347720DFBC703BB7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7FB4F02574D084E3"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				dimension: "cataclysm_dimension:cataclysm_eternal_frosthold"
+				id: "11937BB8ECC99503"
+				type: "dimension"
+			}]
+			title: "冰冷的地狱"
+			x: -3.0d
+			y: -3.0d
+		}
+	]
+	title: "灾祸异变之地"
+}

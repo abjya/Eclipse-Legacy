@@ -1,0 +1,70 @@
+{
+  "id": "el:scholar_third",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "不知名的学者"
+  },
+  "startNodeId": "answer",
+  "allowEscClose": true,
+  "nodes": [
+    {
+      "nodeId": "answer",
+      "text": {
+        "mode": "literal",
+        "value": "你回来了。\n我的猜想是正确的，蚀日灾难是人为引发的。\n它源于我们这一代人对古代城市的研究，是分布于各个世界的六处“源点封印”同时崩溃的结果。\n恰好，我对这件事有参与。"
+      },
+      "choices": [
+        {
+          "choiceId": "continue",
+          "text": {
+            "mode": "literal",
+            "value": "你希望我......？"
+          },
+          "nextNodeId": "answer2"
+        }
+      ]
+    },
+    {
+      "nodeId": "answer2",
+      "text": {
+        "mode": "literal",
+        "value": "以下要说的事情你有权利选择拒绝，但我是希望你能去做的。\n我希望你能修复那些封印，当然不止是为了你自己，还有你生活过的那个世界。"
+      },
+      "choices": [
+        {
+          "choiceId": "close",
+          "text": {
+            "mode": "literal",
+            "value": "我知道了，我会尽力"
+          },
+          "nextNodeId": "answer3"
+        }
+      ]
+    },
+    {
+      "nodeId": "answer3",
+      "text": {
+        "mode": "literal",
+        "value": "有一处封印的相关信息已经损坏，我会为你解析另外五处封印的信息，它们分别由娜迦，巫妖，下界合金巨兽，焰魔，以及末影守卫镇守，寻找它们的方式我已经标在了你的任务清单当中，只需要恢复它们，便有办法探究下一步真相。\n请务必小心。\n（学者商店已解锁）"
+      },
+      "choices": [
+        {
+          "choiceId": "close",
+          "text": {
+            "mode": "literal",
+            "value": "离开"
+          },
+          "actions": [
+            {
+              "type": "close"
+            },
+            {
+              "type": "notify_interact",
+              "targetId": "kubejs:scholar"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

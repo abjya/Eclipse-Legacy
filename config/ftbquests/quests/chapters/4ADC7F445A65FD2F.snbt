@@ -1,0 +1,1890 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "4ADC7F445A65FD2F"
+	group: "5131743F3E98F5BB"
+	icon: "gobber2:gobber2_ingot"
+	id: "4ADC7F445A65FD2F"
+	order_index: 6
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [
+		{
+			id: "0403C63F7ECE8F67"
+			linked_quest: "1DA2E19F5B33A37B"
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			id: "1D7B565E7056588A"
+			linked_quest: "16AFACFFB1CEAA9E"
+			x: -2.0d
+			y: -2.0d
+		}
+	]
+	quests: [
+		{
+			dependencies: [
+				"50ED4B4FA2A9C707"
+				"0B1BCA70183307FC"
+			]
+			description: [
+				"人类自历史之初就认识了这种材料，命名为戈伯以纪念发现者。"
+				"尽管它的强度等属性完全不适合工业，但戈伯材料在巫术学中有着不可或缺的作用，可惜的是古代的熔炼技术已经失传了，我们不得不使用现代机器来烧制这种材料。"
+				"作为巫术学的结晶的遗物和有不少与戈伯有关系。"
+			]
+			id: "6F09058286126FA5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6DB7FA6DEE87AD00"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "3633F085B32CF283"
+				item: "gobber2:gobber2_globette"
+				type: "item"
+			}]
+			title: "构成巫术的基本"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3F94676B197A69D6"]
+			id: "32DED857E4B8A2DB"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2736BE7A7B1E7FB2"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "451A9617F77C0A25"
+				item: "gobber2:gobber2_medallion"
+				type: "item"
+			}]
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"32DED857E4B8A2DB"
+				"07BFAED4072DFFED"
+			]
+			id: "0937651415107776"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "65FEF1C500021AD4"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "79A847F9081DC4F6"
+				item: "gobber2:gobber2_medallion_nether"
+				type: "item"
+			}]
+			x: 2.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["6F09058286126FA5"]
+			id: "3F94676B197A69D6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "3A02727EB38EDD7C"
+				type: "xp"
+				xp: 200
+			}]
+			subtitle: "需要使用机器制造"
+			tasks: [{
+				id: "6D8D1F1AACC0010C"
+				item: "gobber2:gobber2_ingot"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3F94676B197A69D6"]
+			id: "2BD83CDACE23BE8F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "085D4BA379914845"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "450CD95DDEAD0813"
+				item: "gobber2:gobber2_glob_nether"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["2BD83CDACE23BE8F"]
+			id: "07BFAED4072DFFED"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "06D4AEC7C03F42F7"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "663B50305C9CBBCC"
+				item: "gobber2:gobber2_ingot_nether"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["07BFAED4072DFFED"]
+			id: "217994A34AED801B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1E0E104AB5056C3B"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "57E871DABDFC93C4"
+				item: "gobber2:gobber2_ring_nether"
+				type: "item"
+			}]
+			x: -2.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["217994A34AED801B"]
+			id: "26203990FCF3FE4F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4DA09C7E1441263C"
+				type: "xp"
+				xp: 200
+			}]
+			subtitle: "对暮色特攻"
+			tasks: [{
+				id: "1985010596FA4BE3"
+				item: "celestial_artifacts:netherite_ring"
+				type: "item"
+			}]
+			x: -4.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["07BFAED4072DFFED"]
+			id: "00313D5E5EFC9ECF"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4AF4C7E64C391000"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "48D4E4712F5A8CC3"
+				item: "gobber2:gobber2_glob_end"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["00313D5E5EFC9ECF"]
+			id: "61D9CE5C38CB6AE0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "01E11DC7C5A10531"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "4EC86F8AE214FE92"
+				item: "gobber2:gobber2_ingot_end"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["6F09058286126FA5"]
+			description: ["每一种都有独特的效果，可能成为你冒险的重要助力。"]
+			id: "42FF858A727C0F6F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "0EC035DFB2B3178B"
+				type: "xp"
+				xp: 200
+			}]
+			subtitle: "切制的背包宠物、涂蜡的背包宠物......"
+			tasks: [{
+				icon: "minecraft:clock"
+				id: "046942E3D09602A3"
+				title: "自动完成"
+				type: "custom"
+			}]
+			title: "背包宠物"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["42FF858A727C0F6F"]
+			id: "14C48132D18E565D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "16F2CED6D90EF363"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "58022FFEC625A82D"
+				item: {
+					Count: 1
+					id: "inventorypets:pet_april_fool"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 7.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["42FF858A727C0F6F"]
+			id: "25E83CD17DB6188F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6D7F60283690E556"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "4E08CBB35E9E07C4"
+				item: {
+					Count: 1
+					id: "inventorypets:pet_saddle"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["42FF858A727C0F6F"]
+			id: "2B9B47D3FF6082DA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "25C2C8E3684AE82A"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "2799374011A79391"
+				item: {
+					Count: 1
+					id: "inventorypets:pet_ender_chest"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["42FF858A727C0F6F"]
+			id: "36A24DB430747862"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4E1F451E4DC91DC1"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "498CF56A2A8139FC"
+				item: {
+					Count: 1
+					id: "inventorypets:pet_wither"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 6.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["42FF858A727C0F6F"]
+			id: "0944E77A07AC70B7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5DD8409B886D18E1"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "623938B024441BA9"
+				item: {
+					Count: 1
+					id: "inventorypets:pet_cheetah"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["42FF858A727C0F6F"]
+			id: "5D8DE2103AFA0BB0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "61B6E85076045A94"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "766D44BFF5E8B653"
+				item: {
+					Count: 1
+					id: "inventorypets:pet_chicken"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 6.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["42FF858A727C0F6F"]
+			id: "1695B45CAB0A946E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6EAE75EB3B62E76E"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "3E6C02170D5BB4E9"
+				item: {
+					Count: 1
+					id: "inventorypets:pet_purplicious_cow"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 6.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["42FF858A727C0F6F"]
+			id: "6055BEB844D9EDE7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4F308C2594EA3E8E"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "4C09FA766FD6595F"
+				item: {
+					Count: 1
+					id: "inventorypets:pet_spider"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 8.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["42FF858A727C0F6F"]
+			id: "17C6A7F8D1CC5A08"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "471EE3E1EB23C331"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "0BA768D2E5D36330"
+				item: {
+					Count: 1
+					id: "inventorypets:pet_sun"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 8.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["42FF858A727C0F6F"]
+			id: "34677B67F0D5B70B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7E497D736E3F8BF0"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "42C1194101CA3FCD"
+				item: {
+					Count: 1
+					id: "inventorypets:pet_brewing_stand"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 8.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["42FF858A727C0F6F"]
+			id: "23873D1D964AB9D0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "46938F47AB10A661"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "7DE317A197563E39"
+				item: {
+					Count: 1
+					id: "inventorypets:pet_snow_golem"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 10.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["42FF858A727C0F6F"]
+			id: "24503D6939F89D76"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6E77D9DB2AFEF93E"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "1B71DE616CC89C35"
+				item: {
+					Count: 1
+					id: "inventorypets:pet_magma_cube"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 12.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["42FF858A727C0F6F"]
+			id: "398B9BE55489FAD2"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "69CFDB49BF187E4E"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "55C585EDB5944114"
+				item: {
+					Count: 1
+					id: "inventorypets:pet_iron_golem"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 14.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["42FF858A727C0F6F"]
+			id: "79A462979AE75F9F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "504BBB0E716123BF"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "44187997CD0B6F2C"
+				item: {
+					Count: 1
+					id: "inventorypets:pet_ghast"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 16.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["42FF858A727C0F6F"]
+			id: "6743A1E13BBAFC3A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "69FC8B19F7E6F935"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "24E2CC0DC457A4BC"
+				item: {
+					Count: 1
+					id: "inventorypets:pet_enderman"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 18.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["42FF858A727C0F6F"]
+			id: "5A393DAD213491B2"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "73B409E98B8DEC02"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "0FC15AC6D36BC2F3"
+				item: {
+					Count: 1
+					id: "inventorypets:pet_creeper"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 20.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["42FF858A727C0F6F"]
+			id: "011C6163ECA63DB8"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "640ADA6D36B98742"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "28B3682D11DA02DA"
+				item: {
+					Count: 1
+					id: "inventorypets:pet_blaze"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 22.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["42FF858A727C0F6F"]
+			id: "3A2BEE3B24C79DE2"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6ADDA056A51366CB"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "05C7701E5978EA3C"
+				item: {
+					Count: 1
+					id: "inventorypets:pet_christmas_tree"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 20.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["42FF858A727C0F6F"]
+			id: "74B3EA0E230133A9"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4F42EC23F6CC7189"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "35BE8E6B265936F2"
+				item: {
+					Count: 1
+					id: "inventorypets:pet_slime"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 10.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["42FF858A727C0F6F"]
+			id: "166176ABB055E6B0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "42BCFE9B850D8053"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "7325C6302B6C24B8"
+				item: {
+					Count: 1
+					id: "inventorypets:pet_shield"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 11.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["42FF858A727C0F6F"]
+			id: "5E8B1A6A44C7E174"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "47ADB576E00E47B4"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "0986BD3FB252BD35"
+				item: {
+					Count: 1
+					id: "inventorypets:pet_enchanting_table"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 8.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["42FF858A727C0F6F"]
+			id: "2F7FA1CAF0B89C87"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "07A99A4A47C18323"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "5290F63C90320FC7"
+				item: {
+					Count: 1
+					id: "inventorypets:pet_house"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["42FF858A727C0F6F"]
+			id: "7837433610469A52"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "275815537ABC8319"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "3378FDB3A978C97A"
+				item: {
+					Count: 1
+					id: "inventorypets:pet_qcm"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 8.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["42FF858A727C0F6F"]
+			id: "6BDF1911A9D53D50"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1620464D6B48C7F9"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "3B55EE6781380BB0"
+				item: {
+					Count: 1
+					id: "inventorypets:pet_bed"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 10.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["42FF858A727C0F6F"]
+			id: "4027772C5B7096D8"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6B6D2B6C32A9558F"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "4ECBF04F40E12B7C"
+				item: {
+					Count: 1
+					id: "inventorypets:pet_pufferfish"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 12.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["42FF858A727C0F6F"]
+			id: "673B32E5BB8175C9"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "05BD66012950751D"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "511083CB82F43C4C"
+				item: {
+					Count: 1
+					id: "inventorypets:pet_anvil"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 12.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["42FF858A727C0F6F"]
+			id: "099554BE0370FF0B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "79DAFF8846C73ED7"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "64993AB0A6BB58BA"
+				item: {
+					Count: 1
+					id: "inventorypets:pet_moon"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 14.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["42FF858A727C0F6F"]
+			id: "105DE3D4E7F5EF9E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4CF67EA99D339E20"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "4B7D4AFF50887ED9"
+				item: {
+					Count: 1
+					id: "inventorypets:pet_wolf"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 17.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["42FF858A727C0F6F"]
+			id: "73BB8CC957BFF027"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2DC11AA4D3EAA20E"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "40C47CB95D016FF1"
+				item: {
+					Count: 1
+					id: "inventorypets:pet_double_chest"
+					tag: {
+						Damage: 0
+						display: {
+							Name: "{\"translate\":\"item.inventorypets.pet_double_chest\"}"
+						}
+					}
+				}
+				type: "item"
+			}]
+			x: 10.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["42FF858A727C0F6F"]
+			id: "391712373847F8BC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5A8BD49570375E7E"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "459C3233EFDC1D98"
+				item: {
+					Count: 1
+					id: "inventorypets:pet_pacman"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 10.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["42FF858A727C0F6F"]
+			id: "03AB13699E8EF9CA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5BFD0071B437F112"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "7DC29E31AFA97697"
+				item: {
+					Count: 1
+					id: "inventorypets:pet_quiver"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 10.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["42FF858A727C0F6F"]
+			id: "6AE966E2A278DB6C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5D2997CBA911A42F"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "7F7A2BD6659E343E"
+				item: {
+					Count: 1
+					id: "inventorypets:pet_crafting_table"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 12.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["42FF858A727C0F6F"]
+			id: "170F491F384D05DE"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "3B95DB02CDE24DF5"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "11054F99A2FC2257"
+				item: {
+					Count: 1
+					id: "inventorypets:pet_cloud"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 14.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["42FF858A727C0F6F"]
+			id: "1DCAE192F0F2C7ED"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "62027B474E2B5871"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "65D5A2A9A04242FE"
+				item: {
+					Count: 1
+					id: "inventorypets:pet_black_hole"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 16.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["42FF858A727C0F6F"]
+			id: "75013B856DAC1DD9"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "223C59C03492562E"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "7C44FA298B26A1B8"
+				item: {
+					Count: 1
+					id: "inventorypets:pet_politically_correct"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 18.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["42FF858A727C0F6F"]
+			id: "7635079EBA7D00AB"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2A4FEA3B9B7B2F22"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "15561CDEAB9EEC33"
+				item: {
+					Count: 1
+					id: "inventorypets:pet_mishumaa_saba"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 20.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["42FF858A727C0F6F"]
+			id: "221AEFB027E3E9ED"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "085816A762A5AA07"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "24E15F57E2DF22AD"
+				item: {
+					Count: 1
+					id: "inventorypets:pet_jukebox"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 22.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["42FF858A727C0F6F"]
+			id: "5ADBB23029F65A23"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "18F632078FE6789C"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "0E72BE3D5EDAA31E"
+				item: {
+					Count: 1
+					id: "inventorypets:pet_lead"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 24.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["42FF858A727C0F6F"]
+			id: "3D8C01C0397A5754"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5F0B73FAB814693E"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "362AE6C67217CEC8"
+				item: {
+					Count: 1
+					id: "inventorypets:pet_squid"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 14.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["42FF858A727C0F6F"]
+			id: "3A6518970620ADD2"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "0EADE3D68FDD1636"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "205D28A18FDC5E24"
+				item: {
+					Count: 1
+					id: "inventorypets:pet_dubstep"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 20.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["42FF858A727C0F6F"]
+			id: "18359EAFDB0C7F51"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1DACDA5C2B28BF7C"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "6BE513731FFEA52C"
+				item: {
+					Count: 1
+					id: "inventorypets:pet_chest"
+					tag: {
+						Damage: 0
+						display: {
+							Name: "{\"translate\":\"item.inventorypets.pet_chest\"}"
+						}
+					}
+				}
+				type: "item"
+			}]
+			x: 14.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["42FF858A727C0F6F"]
+			id: "236876F57CA361A8"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7C1A4790B4485501"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "60FC3EA6B560B4E1"
+				item: {
+					Count: 1
+					id: "inventorypets:pet_pixie"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 12.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["42FF858A727C0F6F"]
+			id: "4B0DA4FDFC0CD53A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "3E2594D2ACE7482C"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "2CB18860F999CC5B"
+				item: {
+					Count: 1
+					id: "inventorypets:pet_torch"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 14.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["42FF858A727C0F6F"]
+			id: "2401FA6EFE9CB85A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7176E73E704B79C0"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "5803EEBBE20A6082"
+				item: "inventorypets:temp_sated_chest"
+				type: "item"
+			}]
+			x: 14.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["42FF858A727C0F6F"]
+			id: "5E2977EE93C7EBAE"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2B0BA3F6674954ED"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "178501CDC8B3B08B"
+				item: {
+					Count: 1
+					id: "inventorypets:pet_sheep"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 16.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["42FF858A727C0F6F"]
+			id: "0B7ADCFF67C33DD0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "0D4316044F4BAB60"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "059560F1D6525432"
+				item: {
+					Count: 1
+					id: "inventorypets:pet_heart"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 23.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["42FF858A727C0F6F"]
+			id: "1B630083B16B2864"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2F049B33AE4AE043"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "68C792478B9241AE"
+				item: {
+					Count: 1
+					id: "inventorypets:pet_silverfish"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 16.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["42FF858A727C0F6F"]
+			id: "591564AE861025B0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "39751117A42597AA"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "28CA91ECBDF69168"
+				item: {
+					Count: 1
+					id: "inventorypets:pet_dirt"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 16.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["42FF858A727C0F6F"]
+			id: "5D42B5B0363CAF36"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "03FCC53C20B1230B"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "52A40E30672B4D3F"
+				item: "inventorypets:temp_sated_double_chest"
+				type: "item"
+			}]
+			x: 16.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["42FF858A727C0F6F"]
+			id: "514C8FFE3733026F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "259A174559644514"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "5503809BBD8128FB"
+				item: {
+					Count: 1
+					id: "inventorypets:pet_pig"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 18.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["42FF858A727C0F6F"]
+			id: "2F30D59E1276EADA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4CD6695D4CC7E345"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "680E0E40AD079CE5"
+				item: {
+					Count: 1
+					id: "inventorypets:pet_cobblestone"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 25.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["42FF858A727C0F6F"]
+			id: "34AE4C78E408F569"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "291B4850B9EADE5D"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "6F68E8B96B9D4F31"
+				item: {
+					Count: 1
+					id: "inventorypets:pet_loot"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 18.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["42FF858A727C0F6F"]
+			id: "76FBFF4D3CC059AC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "36E53FDDDFCD446E"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "75EACA1EA81A6500"
+				item: {
+					Count: 1
+					id: "inventorypets:pet_banana"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 18.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["42FF858A727C0F6F"]
+			id: "504A5255DD12321B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "652B5558317FDE6D"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "7DA2B535E0CCE11D"
+				item: {
+					Count: 1
+					id: "inventorypets:pet_ocelot"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 20.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["42FF858A727C0F6F"]
+			id: "76E4B53B31608FCB"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7CA0D9FE4515A3ED"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "73F67E70920B71F6"
+				item: {
+					Count: 1
+					id: "inventorypets:pet_grave"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 20.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["42FF858A727C0F6F"]
+			id: "03E843950FAEFF26"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "31CC29416C64F71D"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "5ECF493967D2B678"
+				item: {
+					Count: 1
+					id: "inventorypets:pet_biome"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 20.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["42FF858A727C0F6F"]
+			id: "76AC4309627C19AF"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4685562248C593E5"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "79BAC4BD8385666B"
+				item: {
+					Count: 1
+					id: "inventorypets:pet_mooshroom"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 22.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["42FF858A727C0F6F"]
+			id: "76B224B9744C22A3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7AA74D33B1F0BE06"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "35E0800FDBB70697"
+				item: {
+					Count: 1
+					id: "inventorypets:pet_dingot"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 18.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["42FF858A727C0F6F"]
+			id: "4D6019E27192562F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "361F8303DB485F48"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "4220203014375D25"
+				item: {
+					Count: 1
+					id: "inventorypets:pet_cow"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 24.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["42FF858A727C0F6F"]
+			id: "4AB5C73F6FCB609F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6D66616444B036E6"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "13C26E46D606EFAF"
+				item: {
+					Count: 1
+					id: "inventorypets:pet_furnace"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 24.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["42FF858A727C0F6F"]
+			id: "00C7FF5AEC375AD4"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "158E274A6A04735A"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "7E8AE3A65702A20D"
+				item: {
+					Count: 1
+					id: "inventorypets:pet_apple"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 24.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["42FF858A727C0F6F"]
+			id: "513277EA7F63DE8F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "27E8338AF411CBF7"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "4A3BABE2DC86A2DF"
+				item: {
+					Count: 1
+					id: "inventorypets:pet_siamese"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 22.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["42FF858A727C0F6F"]
+			id: "40483F4AFF68C2F8"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2C7AF043539822BB"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "54822F9AE4942C0F"
+				item: {
+					Count: 1
+					id: "inventorypets:pet_mickerson"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 22.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["42FF858A727C0F6F"]
+			id: "0A502457FCFFE845"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "67C721437FF67288"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "1297F3F2BD478D94"
+				item: {
+					Count: 1
+					id: "inventorypets:pet_pingot"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 12.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["42FF858A727C0F6F"]
+			id: "4D158CFD997DA7F7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4B38BB746B4728DF"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "69DA35983618F5CB"
+				item: {
+					Count: 1
+					id: "inventorypets:pet_flying_saddle"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 22.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["6F09058286126FA5"]
+			description: [
+				"&5影蚀叩问&f是一种基于影蚀本源和古代巫术的仪式，能够制造出各种特殊的物品，甚至可以从过去提取一些象征着不同意义的 ⌈概念之卵⌋ 以召唤对应的人类帮助你生存。"
+				"仪式需要一个简单的祭坛结构，如图："
+				"{image:kubejs:textures/images/ys.png width:100 height:100 align:center}"
+				"中间的必须是已激活的锚点，蓝色的方块是戈伯方块，注意四周顶点的戈伯方块是高出一格的，和锚点同高度。"
+				"{@pagebreak}"
+				"当你消耗7个影蚀碎片给锚点，而锚点贡献至少有20时，它会有所反应，并消耗20点贡献。"
+				"此时可以往方圆三格内丢入仪式物品。每次需要四个物品，第一个放入的物品被称之为哲学之源。"
+				"放入哲学之源后站在锚点上方，影蚀的意志会向你提出问题，若回答正确，你可以以它为起点，顺时针放入另外三个物品，放好后，站在锚点正上方，等待一段时间后就会完成仪式。"
+				"若回答错误，仪式将进入十分钟的冷却。"
+				"此仪式当然会消耗物品。（一定要看下一页）"
+				"{@pagebreak}"
+				"仪式答案有三种类型，不会有其他可能："
+				"1、某个特定的生物；"
+				"2、某个维度/结构名称，以正式名称为准，可以参考结构指南针的翻译；"
+				"3、一件物品。"
+				"&4绝对不要在没准备好材料的情况下进行仪式！因为此仪式是不可逆的！"
+				"{@pagebreak}"
+				"不要重复丢入任何物品，均有可能导致bug。"
+				"此外，真的不建议通过非常规手段（包括攻略）来获取答案。"
+			]
+			icon: "kubejs:eclipse_fragment"
+			id: "0B3A65FE32B024E7"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				icon: "minecraft:clock"
+				id: "576769DAA217AB41"
+				title: "自动完成"
+				type: "custom"
+			}]
+			title: "&5影蚀叩问"
+			x: -2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0B3A65FE32B024E7"]
+			description: [
+				"哲学之源：营火"
+				"附加物品：木炭，影蚀碎片，巫术碎片"
+			]
+			id: "1AF38AA872061A05"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "62B0678D8ADF61BA"
+				type: "xp"
+				xp: 200
+			}]
+			subtitle: "主要出售：食材、杂项"
+			tasks: [{
+				id: "528258CF5BF975DE"
+				item: "kubejs:campfire_cook"
+				type: "item"
+			}]
+			title: "炊火厨师"
+			x: -4.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0B3A65FE32B024E7"]
+			description: [
+				"哲学之源：龙歌长笛"
+				"附加物品：铁锭，影蚀碎片，巫术碎片"
+			]
+			id: "273B93490FDF0069"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "08157335A414B9EE"
+				type: "xp"
+				xp: 200
+			}]
+			subtitle: "主要出售：洞穴维度钥匙"
+			tasks: [{
+				id: "651509F9BF92886C"
+				item: "kubejs:wandering_bard"
+				type: "item"
+			}]
+			title: "流浪琴师"
+			x: -2.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["0B3A65FE32B024E7"]
+			description: [
+				"哲学之源：铁砧"
+				"附加物品：食人妖的大锤，影蚀碎片，巫术碎片"
+			]
+			id: "1DF4653434A5EF0A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4332397A44EC37C3"
+				type: "xp"
+				xp: 200
+			}]
+			subtitle: "主要出售：枪机零件、弹药"
+			tasks: [{
+				id: "0C491A7C683870A9"
+				item: "kubejs:anvil_smith"
+				type: "item"
+			}]
+			title: "铁匠"
+			x: -4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3F94676B197A69D6"]
+			id: "0D1F4188A3526B88"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4B58829D52179416"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "15A7D5B9C0A8A79F"
+				item: "kubejs:resonance_booster"
+				type: "item"
+			}]
+			x: -2.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["0D1F4188A3526B88"]
+			description: ["同时支持结构检索和生物群系检索。"]
+			id: "2DD1C7086B5A5F3F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2FE5DADEBF51FCEB"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "1A390190BE8D868C"
+				item: {
+					Count: 1
+					id: "explorerscompass:explorerscompass"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: -4.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["0B3A65FE32B024E7"]
+			dependency_requirement: "one_started"
+			description: [
+				"如果不放入影蚀碎片，而是放入&e巫术碎片&r的话......"
+				"同样地，放入7个巫术碎片可以启动一种分支仪式，这种仪式下，丢入（知识图鉴里有）那些来自过往的思绪，例如书籍，纸条等等，能够将它们对应的特质（显示在物品描述中，表现为&9悲恸&r，&c愤怒&r，&d眷恋&r，&6希望&r四种特质）组合起来，创造出名为&5影中追忆&r的物品。"
+				"刚刚创造出来的影中追忆只有2种特质，第三特质必须从特定几种强大的生物处索取，你可以在任务中找到它们的特质。"
+				"在它的当前血量≤25%、距离≤12格时，用影中追忆长按右键对着它，会吸收它的回忆，&4注意，此举会直接让它消失，不会掉落任何物品和经验值。"
+				"一个完成的影中追忆带有三种特质，不同的组合会提供不同的效果。"
+			]
+			id: "1A30189E1DA50DE4"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Eclipse Legacy but forked"
+			tasks: [{
+				id: "342DBEEC9B5E0CB9"
+				item: "kubejs:wizard_fragment"
+				type: "item"
+			}]
+			title: "影蚀叩问-分支"
+			x: -3.5d
+			y: 0.0d
+		}
+	]
+	title: "另一种魔法"
+}

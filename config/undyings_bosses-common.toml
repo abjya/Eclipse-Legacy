@@ -1,0 +1,77 @@
+
+[bosses]
+	#0 = always, 1 = follow gamerule, 2 = follow gamerule & config
+	#Range: 0 ~ 2
+	bosses-grief-mode = 2
+	#Range: 0 ~ 1000000
+	bosses-remember-player-capacity = 50
+	#mobs with max health beyond this value is considered a boss in code
+	#Range: 0.0 ~ 2.147483647E9
+	boss-health-threshold = 200.0
+
+	[bosses.morbid_harvester]
+		#Range: 0 ~ 1000000
+		harvester-xp-reward = 6000
+		#Range: 0.01 ~ 1000000.0
+		harvester-hp-multiplier = 1.0
+		#Range: 0.01 ~ 1000000.0
+		harvester-damage-multiplier = 1.0
+		#Range: 0.0 ~ 1000000.0
+		harvester-hp-damage-multiplier = 1.0
+		#Range: 0.0 ~ 1000000.0
+		harvester-armor-multiplier = 1.0
+		#Range: 0.01 ~ 1000000.0
+		harvester-damage-cap = 15.0
+		#Range: 1.0 ~ 1000000.0
+		harvester-immune-distance = 20.0
+		#Range: 0.0 ~ 1000000.0
+		harvester-heal-multiplier = 1.0
+		#Range: 0.0 ~ 1000000.0
+		harvester-noncombat-heal-multiplier = 1.0
+		harvester-always-grief = false
+		#Range: 0.0 ~ 1000000.0
+		harvester-scorch-effectiveness = 1.0
+		#Range: 0.01 ~ 1000000.0
+		red-fireball-damage-multiplier = 1.0
+		#Range: 0.0 ~ 1000000.0
+		red-fireball-hp-damage-multiplier = 1.0
+		#Range: 0.01 ~ 1000000.0
+		blood-slash-damage-multiplier = 1.0
+		#Range: 0.0 ~ 1000000.0
+		blood-slash-hp-damage-multiplier = 1.0
+		#0.5 = 50% hp, 1 = always, 0 = disabled
+		#Range: 0.0 ~ 1.0
+		harvester-ignite-hp-amount = 0.5
+		#enables new (unfair) moveset
+		harvester-challenge-mode = false
+
+[items]
+	weapon-dual-wielding-modifiers = true
+
+	[items.harvester_scythe]
+		#Range: 0.01 ~ 1000000.0
+		harvester-scythe-damage-multiplier = 1.0
+		#Range: 0.01 ~ 1000000.0
+		harvester-scythe-speed-multiplier = 1.0
+		#Range: 0.01 ~ 1000000.0
+		harvester-scythe-reach-multiplier = 1.0
+		#Range: 0.0 ~ 1000000.0
+		harvester-scythe-hp-damage-multiplier = 1.0
+		#Range: 0.01 ~ 1000000.0
+		thrown-scythe-damage-modifier = 0.75
+
+	[items.harvester_armor]
+		#Range: 0.0 ~ 1000000.0
+		harvester-armor-defense-multiplier = 1.0
+		#Range: 0.0 ~ 1000000.0
+		harvester-armor-toughness-multiplier = 1.0
+		harvester-crown-command-undead = true
+		#Range: 0.0 ~ 1.0
+		harvester-armor-magic-protection = 0.2
+
+[potentially_annoying_features]
+	harvester-solid-hitbox = true
+	harvester-force-heal = true
+	harvester-bypass-damage-cap = true
+	red-fireball-bypass-damage-cap = true
+

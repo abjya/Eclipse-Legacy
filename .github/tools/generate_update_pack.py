@@ -227,18 +227,9 @@ def filter_same_mod_filename_paths(
     to_mod_names = {Path(path).name.casefold() for path in list_paths_at_ref_under_prefix(to_ref, "mods") if is_mod_path(path)}
     unchanged_mod_names = from_mod_names & to_mod_names
 
-    skipped: list[str] = []
-
-    def filter_one(paths: list[str]) -> list[str]:
-        kept: list[str] = []
-        for path in paths:
-            if is_mod_path(path) and Path(path).name.casefold() in unchanged_mod_names:
-                skipped.append(path)
-            else:
-                kept.append(path)
-        return kept
-
-    return filter_one(add_paths), filter_one(del_paths), sorted(skipped)
+    # Eclipse Legacy updates its custom mod jar in place, so same-filename
+    # mod changes must be kept in the generated update package.
+    return add_paths, del_paths, []
 
 
 def dc_quote(value: str) -> str:

@@ -1,0 +1,45 @@
+{
+  "id": "el:anvil_smith",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "铁匠"
+  },
+  "startNodeId": "root",
+  "allowEscClose": true,
+  "nodes": [
+    {
+      "nodeId": "root",
+      "text": {
+        "mode": "literal",
+        "value": "有事吗？"
+      },
+      "choices": [
+        {
+          "choiceId": "close",
+          "text": {
+            "mode": "literal",
+            "value": "没什么，只是路过"
+          },
+          "actions": [
+            {
+              "type": "close"
+            }
+          ]
+        },
+        {
+          "choiceId": "shop",
+          "text": {
+            "mode": "literal",
+            "value": "想看看你的藏品"
+          },
+          "actions": [
+            {
+              "type": "open_shop",
+              "shopId": "el:smith_shop"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

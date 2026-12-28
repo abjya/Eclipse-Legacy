@@ -1,0 +1,548 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "1B84132DC8B1EB7D"
+	group: "48568ACADA143223"
+	id: "1B84132DC8B1EB7D"
+	order_index: 3
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&7随着见识越来越广，你对于曾被你击杀过的怪物已经无比熟悉。"
+				"&7因此，你应对它们也会越来越得心应手。"
+				"默认按键B可以打开Bestia模组的怪物图鉴，你击杀的怪物会在其中留下印记，从而让你对它们的伤害提高，受到的伤害降低，此效果会随着击杀次数增加而增加。"
+				"&6此页面记录部分不在主线中的可选挑战怪物及其召唤方法，部分BOSS是一些材料的重要来源，可以直接通过指南针搜索对应结构名。"
+			]
+			icon: "moonstone:soulbook"
+			id: "4D04C86200888DBA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "0EC0423786020C5D"
+				type: "xp"
+				xp: 200
+			}]
+			size: 1.7d
+			tasks: [{
+				icon: "minecraft:clock"
+				id: "2F8D40C275B608F1"
+				title: "自动完成"
+				type: "custom"
+			}]
+			title: "怪物图鉴"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4D04C86200888DBA"]
+			description: [
+				"使用&d转化试剂&r与恶魔南瓜交互后可召唤。"
+				"恶魔南瓜可制作。"
+			]
+			id: "17127425F58B53FC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "004E4AC0551DFA21"
+				table_id: 7633329283725822059L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2B58C932C3425F59"
+				item: {
+					Count: 1
+					id: "born_in_chaos_v1:pumpkinhandgun"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "南瓜领主"
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4D04C86200888DBA"]
+			id: "68BAE244C9620188"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "123157EE7819819E"
+				table_id: 7633329283725822059L
+				type: "random"
+			}]
+			tasks: [{
+				icon: "minecraft:clock"
+				id: "3DA6E621458EA820"
+				title: "自动完成"
+				type: "custom"
+			}]
+			title: "三种巨龙"
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["68BAE244C9620188"]
+			id: "3B42115EAFE5D4E2"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5F9533D1C7B5D86D"
+				table_id: 7633329283725822059L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 10L
+				id: "7037427FE543FCC1"
+				item: {
+					Count: 1
+					id: "ftbfiltersystem:smart_filter"
+					tag: {
+						"ftbfiltersystem:filter": "or(item(iceandfire:dragonscales_electric)item(iceandfire:dragonscales_amythest)item(iceandfire:dragonscales_copper)item(iceandfire:dragonscales_black))"
+					}
+				}
+				title: "任意电龙龙鳞"
+				type: "item"
+			}]
+			x: -5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["68BAE244C9620188"]
+			id: "4F28658E4C310AAF"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "03EF0186F60AAD7E"
+				table_id: 7633329283725822059L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 10L
+				id: "6C1ED74AD7EFD879"
+				item: {
+					Count: 1
+					id: "ftbfiltersystem:smart_filter"
+					tag: {
+						"ftbfiltersystem:filter": "or(item(iceandfire:dragonscales_red)item(iceandfire:dragonscales_green)item(iceandfire:dragonscales_bronze)item(iceandfire:dragonscales_gray))"
+					}
+				}
+				title: "任意火龙龙鳞"
+				type: "item"
+			}]
+			x: -1.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["68BAE244C9620188"]
+			id: "69C22E39DFE6DA4F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3EEFBE3E7F5EB4A1"
+				table_id: 7633329283725822059L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 10L
+				id: "60A84A3DC4B17885"
+				item: {
+					Count: 1
+					id: "ftbfiltersystem:smart_filter"
+					tag: {
+						"ftbfiltersystem:filter": "or(item(iceandfire:dragonscales_blue)item(iceandfire:dragonscales_white)item(iceandfire:dragonscales_sapphire)item(iceandfire:dragonscales_silver))"
+					}
+				}
+				title: "任意冰龙龙鳞"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4D04C86200888DBA"]
+			description: [
+				"生成于主世界山地的&d浮云神殿&r最高处，常见于山地、樱花林与雪峰群系。"
+				"找到神殿顶端沉睡的魔像，靠近即可唤醒。"
+			]
+			icon: "legendary_monsters:cloud_golem_spawn_egg"
+			id: "2CDD76465489E4B3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6B5217ECB4AF3031"
+				table_id: 7633329283725822059L
+				type: "random"
+			}]
+			tasks: [{
+				entity: "legendary_monsters:cloud_golem"
+				id: "4E29B2145614B4AF"
+				type: "kill"
+				value: 0L
+			}]
+			title: "云筑魔像"
+			x: -7.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["4D04C86200888DBA"]
+			description: [
+				"生成于主世界地下的&4覆灭王朝&r最底层，森林与平原下方。"
+				"沿地牢通道一路向下，尽头就是它的王座。"
+			]
+			icon: "legendary_monsters:posessed_paladin_spawn_egg"
+			id: "5F47496B48AC4861"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2856E6E12AC1EB5B"
+				table_id: 7633329283725822059L
+				type: "random"
+			}]
+			tasks: [{
+				entity: "legendary_monsters:posessed_paladin"
+				id: "03E3AFA5D6426EB4"
+				type: "kill"
+				value: 0L
+			}]
+			title: "堕落圣骑"
+			x: -5.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["4D04C86200888DBA"]
+			description: ["生成于下界&c灵魂沙峡谷&r的&4骸骨巨龙巢穴&r。"]
+			icon: "legendary_monsters:skeletosaurus_spawn_egg"
+			id: "7BAADC454D0C962A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "52517744AC2FE3B0"
+				table_id: 7633329283725822059L
+				type: "random"
+			}]
+			tasks: [{
+				entity: "legendary_monsters:skeletosaurus"
+				id: "73707600B69CB1AB"
+				type: "kill"
+				value: 0L
+			}]
+			title: "骸骨巨龙"
+			x: -2.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["4D04C86200888DBA"]
+			description: ["生成于主世界的&b霜冻神殿&r，出现在雪原、积雪针叶林与冰刺之地。"]
+			icon: "legendary_monsters:frostbitten_golem_spawn_egg"
+			id: "3D717D104C5B4DD3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5B029C2696438E7C"
+				table_id: 7633329283725822059L
+				type: "random"
+			}]
+			tasks: [{
+				entity: "legendary_monsters:frostbitten_golem"
+				id: "3A62A0F36B256EBB"
+				type: "kill"
+				value: 0L
+			}]
+			title: "霜冻傀儡"
+			x: 0.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["4D04C86200888DBA"]
+			description: ["生成于主世界的&2荒古要塞&r，位于黑森林与针叶林。"]
+			icon: "legendary_monsters:ancient_guardian_spawn_egg"
+			id: "2C8E3E0917631741"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2D277F555149BC59"
+				table_id: 7633329283725822059L
+				type: "random"
+			}]
+			tasks: [{
+				entity: "legendary_monsters:ancient_guardian"
+				id: "755561B819CD5AA7"
+				type: "kill"
+				value: 0L
+			}]
+			title: "荒古守卫者"
+			x: 2.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["4D04C86200888DBA"]
+			description: [
+				"生成于下界&c荒地&r的&6熔岩食者巢穴&r。"
+				"沿熔岩地带寻找巢穴。"
+			]
+			icon: "legendary_monsters:lava_eater_spawn_egg"
+			id: "1F46A2B843B3C527"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3948A43DFB7F3DBC"
+				table_id: 7633329283725822059L
+				type: "random"
+			}]
+			tasks: [{
+				entity: "legendary_monsters:lava_eater"
+				id: "39A6FBF1D9C1618D"
+				type: "kill"
+				value: 0L
+			}]
+			title: "噬焰蜥"
+			x: 5.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["4D04C86200888DBA"]
+			description: [
+				"生成于下界的&8灵魂要塞遗迹&r，常见于灵魂沙峡谷与下界荒地。"
+				"遗迹深处就是它的所在。"
+			]
+			icon: "legendary_monsters:withered_abomination_spawn_egg"
+			id: "79A24D1271C10F49"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "341BF7F3D5226FC6"
+				table_id: 7633329283725822059L
+				type: "random"
+			}]
+			tasks: [{
+				entity: "legendary_monsters:withered_abomination"
+				id: "306C18FA4E1BA7AB"
+				type: "kill"
+				value: 0L
+			}]
+			title: "凋零恶煞"
+			x: 7.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["4D04C86200888DBA"]
+			description: [
+				"生成于末地的&5潜影塔&r，出现在末地高地与末地中部。"
+				"塔顶是它的巢穴。"
+			]
+			icon: "legendary_monsters:shulker_mimic_spawn_egg"
+			id: "69EF1FD969452573"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2ED729B4132F3044"
+				table_id: 7633329283725822059L
+				type: "random"
+			}]
+			tasks: [{
+				entity: "legendary_monsters:shulker_mimic"
+				id: "5B8DC345AD1F3267"
+				type: "kill"
+				value: 0L
+			}]
+			title: "潜影拟态者"
+			x: -7.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["4D04C86200888DBA"]
+			description: ["生成于主世界的&a覆苔神殿&r，位于丛林与稀疏丛林。"]
+			icon: "legendary_monsters:overgrown_colossus_spawn_egg"
+			id: "286BC152CB74D01F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7208E8AD03F3AE60"
+				table_id: 7633329283725822059L
+				type: "random"
+			}]
+			tasks: [{
+				entity: "legendary_monsters:overgrown_colossus"
+				id: "2240D6FDDDF81C64"
+				type: "kill"
+				value: 0L
+			}]
+			title: "蔓生巨像"
+			x: -5.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["4D04C86200888DBA"]
+			description: ["找到末地的&5湮灭空间站&r，在中央区域的&d传送装置&r上镶嵌&d眼之水晶&r。"]
+			icon: "legendary_monsters:the_obliterator_spawn_egg"
+			id: "123ED6AD3B61B043"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6E9D9E5DC98E6C0C"
+				table_id: 7633329283725822059L
+				type: "random"
+			}]
+			tasks: [{
+				entity: "legendary_monsters:the_obliterator"
+				id: "37C94F462A359620"
+				type: "kill"
+				value: 0L
+			}]
+			title: "湮灭构造体"
+			x: -2.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["4D04C86200888DBA"]
+			description: ["生成于末地的&5湮灭空间站&r内部。"]
+			icon: "legendary_monsters:annihilation_pursuer_spawn_egg"
+			id: "7E2DE0D75956574F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6138DCCEE15C8258"
+				table_id: 7633329283725822059L
+				type: "random"
+			}]
+			tasks: [{
+				entity: "legendary_monsters:annihilation_pursuer"
+				id: "2DA855CDB1A1E9DE"
+				type: "kill"
+				value: 0L
+			}]
+			title: "湮灭猎影"
+			x: 0.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["4D04C86200888DBA"]
+			description: [
+				"生成于主世界沙漠的&e废墟金字塔&r。"
+				"金字塔深处有它把守。"
+			]
+			icon: "legendary_monsters:dune_sentinel_spawn_egg"
+			id: "304C4939A15660F8"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "664A4C11A3AB5FCF"
+				table_id: 7633329283725822059L
+				type: "random"
+			}]
+			tasks: [{
+				entity: "legendary_monsters:dune_sentinel"
+				id: "55DA4D34B4F86BA6"
+				type: "kill"
+				value: 0L
+			}]
+			title: "沙丘哨兵"
+			x: 2.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["4D04C86200888DBA"]
+			description: [
+				"生成于末地的&d古塔遗迹&r，出现在末地高地与末地中部。"
+				"塔内驻守着遣使。"
+			]
+			icon: "legendary_monsters:endersent_spawn_egg"
+			id: "5F088A9261E8DCAE"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0CB3D2754541E700"
+				table_id: 7633329283725822059L
+				type: "random"
+			}]
+			tasks: [{
+				entity: "legendary_monsters:endersent"
+				id: "206A684346DD34B5"
+				type: "kill"
+				value: 0L
+			}]
+			title: "紫颂遣使"
+			x: 5.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["4D04C86200888DBA"]
+			description: [
+				"生成于主世界地下的&4覆灭王朝&r。"
+				"驻守在通往堕落圣骑王座的通道上。"
+			]
+			icon: "legendary_monsters:beheaded_knight_spawn_egg"
+			id: "6138D715E5F874F7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2DBEA7D8697E279B"
+				table_id: 7633329283725822059L
+				type: "random"
+			}]
+			tasks: [{
+				entity: "legendary_monsters:beheaded_knight"
+				id: "29CF9D0EF17D86DB"
+				type: "kill"
+				value: 0L
+			}]
+			title: "无头骑士"
+			x: 7.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["4D04C86200888DBA"]
+			description: [
+				"&7被影蚀侵蚀的生物会携带若干词条，效果如下。"
+				"{@pagebreak}"
+				"&c自爆&r：生命低于 10% 时引爆自身，威力与 TNT 相当，会引燃周围。"
+				"&6冲锋&r：锁定目标后获得 3 秒速度提升并向前突进，冷却 5 秒。"
+				"&4憎恨&r：每次命中使目标积攒憎恨，最多 5 层；自身伤害每层 +10%，最高 +50%。"
+				"{@pagebreak}"
+				"&c易怒&r：受到攻击时获得 5 秒愤怒。"
+				"&e回溯&r：每 20 秒记录一次生命，需高于 75%；首次跌破 40% 时回到记录值，此后受伤 +15%。"
+				"&5命运之诗&r：命中时有 0.5% 概率永久削减目标 1% 最大生命。"
+				"{@pagebreak}"
+				"&a创生&r：命中时有 10% 概率分裂出 10% 生命的分身，每只怪最多 2 次。"
+				"&7逃避&r：受击后 3 秒内受到的伤害降低 1%。"
+				"&8死之恐惧&r：制作中。"
+				"&7存在感薄弱&r：受击时有 30% 概率完全免疫该次伤害。"
+				"{@pagebreak}"
+				"&6炎拳&r：火焰伤害降低 90%；近战命中时附带一次等量火焰追击。"
+				"&5蚀影&r：触碰时无视无敌帧造成1点伤害。"
+				"&4痛苦&r：受击时叠加痛苦，最高 5 层；满层转化为深渊灼烧与沙漠诅咒，然后重置痛苦层数。"
+				"{@pagebreak}"
+				"&c气恼&r：受击积攒怒气，满 50 层时最大生命降为当前生命；攻击附带等量怒气伤害。"
+				"&b极速&r：制作中。"
+				"&e战意&r：伤害提升等于负面效果数量除以当前生命比例，残血时更明显。"
+				"&a乐善好施&r：掉落物翻倍。"
+			]
+			icon: "kubejs:eclipse_fragment"
+			id: "776305A8D5402A24"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "04CE32AC9A03A225"
+				table_id: 7633329283725822059L
+				type: "random"
+			}]
+			tasks: [{
+				icon: "minecraft:clock"
+				id: "58F36329E5CA0EE6"
+				title: "自动完成"
+				type: "custom"
+			}]
+			title: "受侵蚀的生物"
+			x: 2.5d
+			y: 2.5d
+		}
+	]
+	title: "徘徊于世界各地的怪物"
+}

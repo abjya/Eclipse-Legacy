@@ -1,0 +1,82 @@
+{
+  "id": "preset_1788785640410",
+  "fallbackName": "初蚀",
+  "tooltipColor": 16755200,
+  "phases": [
+    {
+      "fallbackName": "四件套",
+      "requiredCount": 4,
+      "slotConditions": [
+        {
+          "slot": "HEAD",
+          "itemId": "cataclysm:ignitium_helmet",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "CHEST",
+          "itemId": "cataclysm:ignitium_chestplate",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "LEGS",
+          "itemId": "cataclysm:ignitium_leggings",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        },
+        {
+          "slot": "FEET",
+          "itemId": "cataclysm:ignitium_boots",
+          "nbtRule": "IGNORE",
+          "durabilityMinPercent": 0,
+          "durabilityMaxPercent": 100,
+          "minCount": 1,
+          "customDisplayText": ""
+        }
+      ],
+      "effects": [
+        {
+          "target": "SELF",
+          "mobEffectId": "attributeslib:vitality",
+          "amplifier": 3,
+          "durationSeconds": -1,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "cea7b54b-0e8b-4c8b-96fd-9b8487e51cef",
+          "type": "potion",
+          "customDisplayText": "",
+          "customColor": "white",
+          "showPointer": true
+        },
+        {
+          "target": "SELF",
+          "mobEffectId": "minecraft:resistance",
+          "amplifier": 1,
+          "durationSeconds": -1,
+          "showParticles": false,
+          "cooldownSeconds": 0,
+          "uniqueId": "f8dbe77c-1cd5-457a-8934-2073694bf8b5",
+          "type": "potion",
+          "customDisplayText": "",
+          "customColor": "white",
+          "showPointer": true
+        }
+      ],
+      "additionalConditions": [],
+      "showTooltip": true
+    }
+  ],
+  "showTooltip": true,
+  "customTooltipLines": [],
+  "backgroundStoryLines": []
+}

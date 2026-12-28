@@ -1,0 +1,77 @@
+
+#General Settings
+#常规设置
+[general]
+	#Disable TACZ vanilla crouch tilt.
+	#禁用 TaCZ 原版蹲下据枪。
+	disableVanillaCrouchTilt = true
+	#Force-disable sprint while tilting.
+	#据枪时强制禁止疾跑。
+	breakSprint = true
+	#Ignore the gun's can_slide flag.
+	#忽略枪械的 can_slide 属性，据枪时强制斜握。
+	forceTiltOnAllGuns = true
+
+#Tilt Trigger Mode Settings
+#据枪触发模式设置
+[tilt_mode]
+	#Valid values: DEFAULT, LONG_PRESS, ZOOM_STAGE, NONE
+	#可选值：DEFAULT、LONG_PRESS、ZOOM_STAGE、NONE
+	#Allowed Values: DEFAULT, LONG_PRESS, ZOOM_STAGE, NONE
+	tiltTriggerMode = "DEFAULT"
+	#(DEFAULT) Toggling instantly stops current action.
+	#（DEFAULT）切换时立即停止当前动作。
+	interruptOnToggle = false
+	#(LONG_PRESS) Show tilt on/off messages.
+	#（LONG_PRESS）显示据枪开关的消息。
+	showLongPressTiltMessages = true
+	#(LONG_PRESS) Long press threshold in ms.
+	#（LONG_PRESS）长按判定阈值（毫秒）。
+	#Range: 50 ~ 2000
+	longPressThreshold = 200
+	#Enable the hold-to-tilt key.
+	#启用按住据枪键。
+	enableHoldTilt = true
+
+#Combat Modifiers
+#战斗数值
+[combat]
+	#Spread multiplier while tilting (0.0~2.0).
+	#据枪时的散布倍率（0.0~2.0）。
+	#Range: 0.0 ~ 2.0
+	tiltSpreadMultiplier = 0.3
+	#Recoil multiplier while tilting (0.0~2.0).
+	#据枪时的后坐力倍率（0.0~2.0）。
+	#Range: 0.0 ~ 2.0
+	tiltRecoilMultiplier = 0.5
+
+#State Management
+#状态管理
+[state]
+	#Remember tilt/aim state for each specific gun.
+	#记忆每把枪械的据枪/瞄准状态。
+	rememberTiltStatePerGun = true
+	#Toggle tilt-disable by gun type instead of individual gun UUID.
+	#开启后，禁用键按枪械类型切换；关闭时仅切换当前枪械实例（UUID）。
+	toggleGunTiltDisableKind = false
+
+#Visuals & Animations
+#视觉与动画
+[visual]
+	#Crosshair type while tilting.
+	#据枪时的准星类型（如 DOT_1）。
+	tacticalCrosshair = "DOT_1"
+	#Play third-person tilt animation.
+	#播放第三人称据枪动画。
+	enableThirdPersonTiltAnimation = true
+	#Tilt fade-in/out time in ms.
+	#据枪淡入/淡出时长（毫秒）。
+	#Range: 0 ~ 1000
+	tiltTransitionTimeMs = 250
+	#Auto-hide TaCZ:Labs crosshair.
+	#据枪时自动隐藏 TaCZ:Labs 准星。
+	compatTaczLabsCrosshair = true
+	#Allow TaCZ zoom switch (V key) while not aiming.
+	#允许不开镜时切换倍率（V 键）。
+	enableZoomWithoutAim = true
+

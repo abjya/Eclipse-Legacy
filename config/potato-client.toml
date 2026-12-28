@@ -1,0 +1,6 @@
+#should the camera shake feature be enabled
+shake-camera = true
+#how many sides should the altar beam have
+#Range: 4 ~ 360
+altar-beam-detail-level = 16
+

@@ -1,0 +1,677 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "17B6997FE5035FB0"
+	group: "5214897CCF78F7A4"
+	id: "17B6997FE5035FB0"
+	images: [{
+		height: 27.0d
+		image: "kubejs:textures/images/treasure.png"
+		quest_enhance_exclude_from_box_selection: false
+		rotation: 0.0d
+		width: 27.0d
+		x: -3.0d
+		y: 1.0d
+	}]
+	order_index: 1
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [
+		{
+			id: "6AA769C756E029AB"
+			linked_quest: "6960865A443B0D36"
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			id: "35117DDCA3D3F384"
+			linked_quest: "1C0A13B530ED3346"
+			x: 0.0d
+			y: 2.0d
+		}
+	]
+	quests: [
+		{
+			description: [
+				"&e在世界中探索时，翻开宝箱，有时会发现不知因何原因流落到那里的一些人类痕迹，它们也许是留言、日志、信件......想要了解这个你几乎一无所知的新世界，除去找人交谈之外，这是最快的方法了。"
+				"&b在任务中解锁新的知识，或是在世界中找到人的踪迹，都会自动收录于此处，无需专门找出来也可以随时查看。"
+			]
+			icon: "moonstone:nanorobot"
+			id: "7F379B4FA1727B3E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "008FEAB41ECAD30B"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "pentagon"
+			size: 1.4d
+			tasks: [{
+				icon: "minecraft:clock"
+				id: "7086D4CB52FE87F3"
+				title: "自动完成"
+				type: "custom"
+			}]
+			title: "过目不忘"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7F53893C265F880C"]
+			description: [
+				"生命值：800"
+				"&d在50m外受到的伤害无效化，在50m内，存在额外的距离衰减机制。"
+				"&b除非击杀影蚀统御者，否则清除其周围的影蚀生物时会再次召唤。"
+			]
+			hide_text_until_complete: true
+			icon: "kubejs:eclipse_fragment"
+			id: "56AF0F6D3A42974F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "101551FF2A851263"
+				table_id: 7633329283725822059L
+				type: "random"
+			}]
+			subtitle: "影蚀统御者"
+			tasks: [{
+				entity: "kubejs:blight_sovereign"
+				id: "4D8D7EED84DE3A32"
+				type: "kill"
+				value: 1L
+			}]
+			title: "某种首领......？"
+			x: 3.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5A172FAB4808479D"]
+			description: [
+				"&9锚点庇护：略微提升生命恢复能力和攻击伤害。附加影蚀抗性。"
+				"&6影蚀抗性：免疫“被影子吞噬”。"
+				"&a被影子吞噬：降低10%通用伤害。"
+				"&b黑暗之力：每级提高少量通用伤害和再生力。"
+				"&e命定之触：在造成伤害后额外造成一次一定百分比的虚空伤害。"
+				"&2魔力增强：每级提高少量魔法伤害。"
+				"&d终有一死：降低95%最大生命值。"
+				"&c虚空灼烧：每秒受到50点虚空伤害。"
+			]
+			hide_text_until_complete: true
+			icon: "celestial_artifacts:potions_bag"
+			id: "46B2FF5A79178773"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7E1D5CF7C7869BE9"
+				table_id: 7633329283725822059L
+				type: "random"
+			}]
+			subtitle: "可能刷新：废弃设施"
+			tasks: [{
+				id: "53F2C18DB4DFAF1C"
+				item: "kubejs:lore_research_notes"
+				type: "item"
+			}]
+			title: "药水效果介绍"
+			x: -3.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["7F379B4FA1727B3E"]
+			id: "7F53893C265F880C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0402F7E3C35E005D"
+				table_id: 7633329283725822059L
+				type: "random"
+			}]
+			tasks: [{
+				icon: "minecraft:clock"
+				id: "587570E976A41362"
+				title: "自动完成"
+				type: "custom"
+			}]
+			title: "影蚀生物"
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["7F53893C265F880C"]
+			description: [
+				"生命值：50"
+				"&3诞生于人心的阴影，有时会突然从黑暗中窜出来吓你一跳。"
+				"&a从黑暗中自然诞生的影蚀尸也会自然消失，这种智能简单的怪物只有在受到统御者召唤时才构成威胁。"
+				"&b受到其攻击有可能陷入凋零。"
+			]
+			icon: "kubejs:eclipse_fragment"
+			id: "39CB61A2771C578A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6D66926876541D5D"
+				table_id: 7633329283725822059L
+				type: "random"
+			}]
+			subtitle: "影蚀尸"
+			tasks: [{
+				entity: "kubejs:blight_zombie"
+				id: "71749E29FB02ADCE"
+				type: "kill"
+				value: 1L
+			}]
+			title: "只是普通的行尸"
+			x: 5.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["7F53893C265F880C"]
+			description: [
+				"生命值：10"
+				"&5一般会和影蚀尸一起出现的小虫子，单独一只并没有威胁，但其体型导致它们大量出现时对你来说会非常危险。"
+				"&d攻击有可能附加凋零。"
+			]
+			hide_text_until_complete: true
+			icon: "kubejs:eclipse_fragment"
+			id: "4D4E1E6625692510"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6BC5E5749A7ECC39"
+				table_id: 7633329283725822059L
+				type: "random"
+			}]
+			subtitle: "蚀巢虫"
+			tasks: [{
+				entity: "kubejs:blight_silverfish"
+				id: "5EFAD146098CF3DD"
+				type: "kill"
+				value: 1L
+			}]
+			title: "更弱的蠹虫"
+			x: 6.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["7F379B4FA1727B3E"]
+			id: "5A172FAB4808479D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2F3017C744314F74"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				icon: "minecraft:clock"
+				id: "2FFCD7122216AA94"
+				title: "自动完成"
+				type: "custom"
+			}]
+			title: "一些书籍"
+			x: -2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["7F379B4FA1727B3E"]
+			id: "7BBD32EA8B477A98"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "20CA06DF9C94C563"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				icon: "minecraft:clock"
+				id: "7F45377DBF2EC3EC"
+				title: "自动完成"
+				type: "custom"
+			}]
+			title: "一些纸条"
+			x: -2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["5A172FAB4808479D"]
+			description: [
+				"具体日期：未知"
+				"大概在外墙倒塌后的第五天吧，老实说，墙上的风是越来越冷了，风里还一直有人在聊天。"
+				"外边那些东西，感觉就是以前的僵尸、骷髅什么的，但是总感觉不太一样。"
+				"昨天起雾的时候只有托马斯朝着雾里看了，现在已经被人关在地窖里面了......我早就说过别瞎看...."
+				"城主好像说城防日志得写的书面点，但是他都那么多天没过来了，真的还会管这种东西么。"
+			]
+			hide_text_until_complete: true
+			id: "697BE88C2877B8EE"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7748C0C67A59F02B"
+				table_id: 7633329283725822059L
+				type: "random"
+			}]
+			subtitle: "可能刷新：尸鬼要塞"
+			tasks: [{
+				id: "0545DD62FE8B7A18"
+				item: "kubejs:lore_wall_log"
+				type: "item"
+			}]
+			x: -5.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["7BBD32EA8B477A98"]
+			description: [
+				"“妈妈出去找一下爸爸，你在家里好好吃饭，好好睡觉，别惹叔叔生气。”"
+				"“也不知道外面这么乱你爸爸去哪了，没一个让人省心的。”"
+				"“你要是觉得冷，跟叔叔讲，让他往锚点里面丢点燃料。”"
+			]
+			hide_text_until_complete: true
+			id: "1D88DD248A785617"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1DE4330805ADA5D7"
+				table_id: 7633329283725822059L
+				type: "random"
+			}]
+			subtitle: "可能刷新：庇护所"
+			tasks: [{
+				id: "2C7D5F322DE125FA"
+				item: "kubejs:lore_bloody_message"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["5A172FAB4808479D"]
+			description: [
+				"......第203次观测记录。影蚀的扩散速度与生物密度呈正相关。"
+				"简单说：死的人越多，它长得越快。"
+				"这意味着我们每埋葬一具尸体本质上都在喂养它。"
+				"我向议会提议焚毁所有遗体。他们拒绝了。他们说“这不符合传统”。"
+				"传统。传统让我们走到了今天这一步。"
+				"......"
+				"更正，现在整个世界已被完全侵蚀，希望灾后能有人看到我的先见之明吧，呵呵。"
+			]
+			hide_text_until_complete: true
+			id: "59BD3DD71CA9C72F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6427C88F019C9222"
+				table_id: 7633329283725822059L
+				type: "random"
+			}]
+			subtitle: "可能刷新：感染实验室"
+			tasks: [{
+				id: "1DE83FE657E2D56D"
+				item: "kubejs:lore_heretic_notes"
+				type: "item"
+			}]
+			x: -6.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["5A172FAB4808479D"]
+			description: [
+				"父亲："
+				"将军今天和我们闲聊的时候提到我们守不住了。"
+				"一开始我觉得他只是在开玩笑，但其实监牢里面的墓碑从好多天前起就已经在蠢蠢欲动了。"
+				"反正也不是第一次了，希望我能活着回去见你们吧。"
+				"（后面的字迹无法辨认）"
+			]
+			hide_text_until_complete: true
+			id: "250C7769B7CB8057"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "24B0C99B8D06941C"
+				table_id: 7633329283725822059L
+				type: "random"
+			}]
+			subtitle: "可能刷新：苦寒监牢"
+			tasks: [{
+				id: "3312C1C7587900A8"
+				item: "kubejs:lore_soldier_letter"
+				type: "item"
+			}]
+			x: -8.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["5A172FAB4808479D"]
+			description: [
+				"“根本就没有这种材料......”"
+				"我这样跟他说的时候，那个刚才还趾高气扬的将军，马上就蔫了。"
+				"他说他是从苦寒监牢里逃出来的，想让我给他打一套新盔甲。"
+				"可现在的戈伯储备根本不够用。"
+				"而且，不用教会那些法子的话，怎么可能抑制他身上的黑块？"
+				"真是莫名其妙。"
+				"对了，我老婆以前往监牢旁边运过物资，可别搞得和这个糙汉一样一身黑啊......"
+			]
+			hide_text_until_complete: true
+			id: "0210A8DF11F7C8D2"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "629BBE3EF744AE27"
+				table_id: 7633329283725822059L
+				type: "random"
+			}]
+			subtitle: "可能刷新：苦寒监牢"
+			tasks: [{
+				id: "56FAAE4B84A17835"
+				item: "kubejs:lore_blacksmith_letter"
+				type: "item"
+			}]
+			x: -9.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["5A172FAB4808479D"]
+			description: [
+				"主啊，我们在深渊的边缘向你呼求。"
+				"影蚀不区分善恶，不宽恕罪人，不接受祈祷。"
+				"我们曾以为你是唯一的真神。现在我们知道了，你只是另一个影子。"
+				"但这没关系。我仍然在这里。我仍然点着蜡烛。"
+				"只要有一个人还在祷告，这里就还有光。"
+				"哪怕那只是烛火。"
+			]
+			hide_text_until_complete: true
+			id: "2D7B04A5F0F3C30F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1EFE35E0DF687C32"
+				table_id: 7633329283725822059L
+				type: "random"
+			}]
+			subtitle: "可能刷新：修道院"
+			tasks: [{
+				id: "151890C16429C2FC"
+				item: "kubejs:lore_last_chant"
+				type: "item"
+			}]
+			x: -11.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["7BBD32EA8B477A98"]
+			description: [
+				"我们今天搬家了！搬到了一个好大好大的地下室！"
+				"这里面什么都没有，只有一个小小的会发光的柱子，而且爸爸妈妈不让我动它。"
+				"他们好笨啊，我把柱子上面的石头偷走了都没发现哈哈哈"
+			]
+			hide_text_until_complete: true
+			id: "2BFFB2B4CA25EC8D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "14E6C63633B39DC5"
+				table_id: 7633329283725822059L
+				type: "random"
+			}]
+			subtitle: "可能刷新：庇护所"
+			tasks: [{
+				id: "3D133AB3DE3F86C2"
+				item: "kubejs:lore_tom_doodle"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5A172FAB4808479D"]
+			description: [
+				"以后就随手记了，前线实在是太忙了。"
+				"今天接手了大概二十多个病人，没有一个是因为机械原因伤到的，救都救不回来。"
+				"所以还是改一下吧，今天埋了二十多个，隔壁棚应该埋了有六十多个。这日子什么时候是个头呢。"
+				"还是来点仪式感吧，万一明天就死了呢。"
+				"{@pagebreak}"
+				"xx年xx月xx日"
+				"北境防线，3号高地剩余士兵人数及姓名："
+				"1人"
+				"姓名：Lydia Cole"
+			]
+			hide_text_until_complete: true
+			id: "65A133B595F553D5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "26BB64A4B6F1D8BB"
+				table_id: 7633329283725822059L
+				type: "random"
+			}]
+			subtitle: "可能刷新：尸鬼要塞"
+			tasks: [{
+				id: "0901C65F83B38080"
+				item: "kubejs:lore_medic_log"
+				type: "item"
+			}]
+			x: -3.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5A172FAB4808479D"]
+			description: [
+				"致所有区域总督及教会诸同僚："
+				"关于“虚空之眼”的真相，切勿传播。"
+				"它是一个错误。一个我们创造的错误。"
+				"如果我们没能封印它，至少确保没人知道是我们做的。"
+				"这是命令。焚毁此信。"
+			]
+			hide_text_until_complete: true
+			id: "4614E8D1950D16A7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1ABFDEFCBC89D9D5"
+				table_id: 7633329283725822059L
+				type: "random"
+			}]
+			subtitle: "可能刷新：废弃设施"
+			tasks: [{
+				id: "317DE4036976DF0C"
+				item: "kubejs:lore_secret_letter"
+				type: "item"
+			}]
+			x: -5.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5A172FAB4808479D"]
+			description: [
+				"虽然我是个逃兵，但反正现在也难逃一死了，要是有谁看得到我写的东西的话，死了之后来跟我说一声。"
+				"这个叫什么影蚀的东西，有的人是能抵抗它的，但这种人一般都比较虚弱。"
+				"我兄弟就是这种，他现在已经被碎尸待在不知道哪个混蛋的肚子里了。"
+				"至少他不会像我一样变成同样的怪物。"
+			]
+			hide_text_until_complete: true
+			id: "46DC19350A369FB8"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "004178360EF221E4"
+				table_id: 7633329283725822059L
+				type: "random"
+			}]
+			subtitle: "可能刷新：覆灭王朝"
+			tasks: [{
+				id: "707B02105B8F8F7F"
+				item: "kubejs:lore_deserter_note"
+				type: "item"
+			}]
+			x: -6.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5A172FAB4808479D"]
+			description: [
+				"我曾为国王谱写颂歌，为春天细究十四行诗，为爱情定格韵脚。"
+				"现在我为灰烬写、为沉默写、为那些来不及说的再见写。"
+				"影蚀不懂诗歌、它不懂韵律、不懂隐喻、不懂美。"
+				"但这没关系，诗本来就不是写给胜利者的。"
+				"诗是写给人的。"
+			]
+			hide_text_until_complete: true
+			id: "606EEDE635E961A9"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2E3831D1C7BC096D"
+				table_id: 7633329283725822059L
+				type: "random"
+			}]
+			subtitle: "可能刷新：修道院"
+			tasks: [{
+				id: "5BA39F6CBF984954"
+				item: "kubejs:lore_last_chant_two"
+				type: "item"
+			}]
+			x: -8.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5A172FAB4808479D"]
+			description: [
+				"时间：xx年xx月xx日"
+				"KDJ快餐"
+				"-------------------"
+				"原味吮指鸡 x1"
+				"香辣鸡腿堡 x20"
+				"蚀巢虫肉块 x3"
+				"-------------------"
+				"原价：50"
+				"实付：0"
+				"流水变动失败，请检查店面情况"
+				"工号：414137168"
+			]
+			hide_text_until_complete: true
+			id: "104825DD73E6C2C7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "64D8DF2E70998C9F"
+				table_id: 7633329283725822059L
+				type: "random"
+			}]
+			subtitle: "可能刷新：村庄"
+			tasks: [{
+				id: "2635E5DDDA3E48A5"
+				item: "kubejs:lore_fastfood_menu"
+				type: "item"
+			}]
+			x: -9.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5A172FAB4808479D"]
+			description: [
+				"7号营地技术笔记"
+				"本日第三次"
+				"记录者：D."
+				"锚点采用B通用方法部署失败，推测是地区影蚀浓度过高导致，请求尽快派更多技术人员来处理。"
+				"修改：建议优先派遣武装人员。"
+				"二改：已经不需要派遣人手了，祝你们好运。"
+			]
+			hide_text_until_complete: true
+			id: "015C5E7132257120"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "07E2A86EE981E3ED"
+				table_id: 7633329283725822059L
+				type: "random"
+			}]
+			subtitle: "可能刷新：废弃设施"
+			tasks: [{
+				id: "6BDB6021A0440DD7"
+				item: "kubejs:lore_engineer_notes"
+				type: "item"
+			}]
+			x: -11.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["7BBD32EA8B477A98"]
+			description: [
+				"（纸团上有着奇怪的棕色污渍和臭味）"
+				"帝国粗口老子种了半辈子的地，第一次看见紫的！帝国粗口"
+				"赶紧回来帮忙看看什么情况，这地都没法种了！"
+			]
+			hide_text_until_complete: true
+			id: "002FB9B08BD9B37B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "39B691A893F4A20B"
+				table_id: 7633329283725822059L
+				type: "random"
+			}]
+			subtitle: "可能刷新：南瓜地村庄房屋"
+			tasks: [{
+				id: "523F003C49883362"
+				item: "kubejs:lore_crumpled_paper"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["5A172FAB4808479D"]
+			description: [
+				"亲爱的阿尔弗雷德："
+				"父亲说我不能再见你了。他说影蚀正在吞噬城外的村庄，我们不能再“浪费时间为爱情写诗”。"
+				"我不知道影蚀是什么。我只知道没有你，我的世界已经在末日里了。"
+				"如果你活着，来找我，我在北塔最高的窗户旁等你。"
+				"我会一直点着蜡烛，直到蜡烛烧完，我会再点一根，希望你能出现。"
+				"我等你，拜托了。"
+			]
+			hide_text_until_complete: true
+			id: "301CA5DEC951FF93"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6D4640A6932D17AF"
+				table_id: 7633329283725822059L
+				type: "random"
+			}]
+			subtitle: "可能刷新：卫城"
+			tasks: [{
+				id: "283A03360349E2E7"
+				item: "kubejs:lore_noble_love_letter"
+				type: "item"
+			}]
+			x: -12.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["5A172FAB4808479D"]
+			description: [
+				"今天的浪还挺小的，没什么风。说到这个，这群人到底在背着我干什么？为什么大副每天都向我报告说有人把肉往海里丢？"
+				"我真得去看看了，不过得先向上面汇报一下今天的情况。"
+				"......"
+				"不管你是谁，现在这艘船已经是我们的地盘了，滚出去！"
+			]
+			hide_text_until_complete: true
+			id: "06AAA1CF325D85E6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6EC3E2D94FA0CBB1"
+				table_id: 7633329283725822059L
+				type: "random"
+			}]
+			subtitle: "可能刷新：飞艇"
+			tasks: [{
+				id: "4C9D0CBF5CD6E97C"
+				item: "kubejs:lore_captain_log"
+				type: "item"
+			}]
+			x: -12.5d
+			y: -2.0d
+		}
+	]
+	subtitle: ["在这里可以快捷查看所有的新知识"]
+	title: "知识图鉴"
+}

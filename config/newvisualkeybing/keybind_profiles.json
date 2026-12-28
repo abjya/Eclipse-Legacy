@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "selectedProfile": 0,
+  "profiles": [],
+  "priorities": {
+    "key.tacz.inspect.desc": 0,
+    "key.terramity.active_ability": 0,
+    "key.dream_sakura.dream_finale_config": -1,
+    "key.roadweaver.open_map": 0
+  },
+  "conflictIgnored": []
+}

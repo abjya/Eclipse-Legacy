@@ -1,0 +1,352 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "4CB78EF211FE9F2E"
+	group: "5131743F3E98F5BB"
+	icon: "kubejs:eclipse_core_base"
+	id: "4CB78EF211FE9F2E"
+	order_index: 0
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [
+		{
+			id: "1EFA68CF755E29F9"
+			linked_quest: "22499DD266A08103"
+			x: 10.5d
+			y: 2.0d
+		}
+		{
+			id: "6DA4E46E4967811F"
+			linked_quest: "6F09058286126FA5"
+			x: 10.5d
+			y: -2.0d
+		}
+	]
+	quests: [
+		{
+			dependencies: ["50ED4B4FA2A9C707"]
+			description: [
+				"你睁开了眼，浑身酸痛。"
+				"但看着那些自黑暗中不停浮现的怪物，你知道没有时间去弄清自己在这里的原因，你必须尽快活下去。"
+				"就在这时，&5它们&f出现了。"
+				"{@pagebreak}"
+				"&l侵蚀之种"
+				"&o&7-大幅提升你的生命力"
+				"&o&7-使你的攻击软弱无力"
+				"&o&7-掌握噩梦的源头"
+				"{@pagebreak}"
+				"&l吞噬之核"
+				"&o&7-小幅提升你的生命力"
+				"&o&7-使你的攻击无力"
+				"&o&7-让你更易于受伤，但却不至于变得脆弱\\n-受伤反而增加了你的器械伤害......"
+				"&o&7-食物越发难以果腹"
+				"&o&7-杀死生物令你容光焕发\\n-你越虚弱就越是坚韧"
+				"&o&7-触及深渊的奥秘"
+				"{@pagebreak}"
+				"&l虚空余烬（此路线尚未完善，请不要选择）"
+				"&o&7-常能忽视外界带来的干扰"
+				"&o&7-你感到攻击他人毫无意义"
+				"&o&7-生命垂危时你会更加冷静"
+				"&o&7-未知的寒意......"
+			]
+			icon: "kubejs:erosion_seed"
+			id: "68A09B5BDE028477"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3F10BFC614F1612C"
+					table_id: 6485402438437413162L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "46A8C5043BD3269C"
+					table_id: 5238559038779500583L
+					type: "choice"
+				}
+				{
+					id: "2E5E570A0CE3CB1B"
+					item: "kubejs:the_tip"
+					type: "item"
+				}
+			]
+			subtitle: "&7选一个吧。（翻页可查看物品信息）"
+			tasks: [{
+				id: "2C2D5565A5B00578"
+				title: "初醒"
+				type: "checkmark"
+			}]
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["68A09B5BDE028477"]
+			description: ["为了在陌生的地方活下去，你决定先凭借自己不知道哪里来的记忆造点什么......"]
+			id: "79730360F54F2808"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "47D6CA0C248661F5"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			subtitle: "“我们修改了工作台的配方”"
+			tasks: [{
+				id: "1AAAAD69A571B578"
+				item: "minecraft:crafting_table"
+				type: "item"
+			}]
+			title: "只是开始的一部分"
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["65CF6DBBB8A9F710"]
+			description: [
+				"也许这个世界上还有人活着？"
+				"旷野上不断延伸的道路将你带到了一个又一个废墟，这些废墟里除了灰尘，就只有一个奇怪的方块。"
+				"当你擦掉上面的灰尘，“锚点”这个词进入了你的脑海。"
+			]
+			id: "280D637C49FEE7B0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2288D50644120589"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "383F87A067F527AE"
+					optional_task: true
+					structure: "eclipse_legacy:shelter_1"
+					title: "找到I型庇护所"
+					type: "structure"
+				}
+				{
+					id: "4422BCC3FAF59EA6"
+					optional_task: true
+					structure: "eclipse_legacy:shelter_2"
+					title: "找到II型庇护所"
+					type: "structure"
+				}
+				{
+					id: "6CBF91CFE3C1E6DA"
+					optional_task: true
+					structure: "eclipse_legacy:shelter_3"
+					title: "找到III型庇护所"
+					type: "structure"
+				}
+			]
+			title: "远方的道路"
+			x: 9.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["280D637C49FEE7B0"]
+			description: [
+				"你确信自己并不认识这个方块。"
+				"但当你看见它时，你意识到，这和你熟悉的世界有着千丝万缕的关系。"
+			]
+			id: "19239BBD157D7DC7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0E433CA2AF0411EB"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "733671A525A2B4FB"
+				observe_type: 0
+				timer: 0L
+				title: "观察废墟里奇怪的方块"
+				to_observe: "kubejs:anchor_pillar"
+				type: "observation"
+			}]
+			title: "熟悉的感觉......"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"19239BBD157D7DC7"
+				"21B66A52B268339C"
+				"1B74CF4036DEAACB"
+			]
+			description: [
+				"仔细研究装置上的图案后，你画出了它所象征的配方。"
+				"你并不知道这是什么，但为了弄清真相，最好还是试试它。"
+				"{image:kubejs:textures/images/recipe1.png width:502 height:258 align:center fit:true}"
+				"图中涉及到的陌生材料：谐振燃料、小纸条"
+			]
+			hide_until_deps_complete: true
+			id: "65F753B980AF5D1A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "69690870B83D4166"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			subtitle: "看起来像是从这个装置上掉下来的东西"
+			tasks: [{
+				id: "2F777EC57D980198"
+				item: "kubejs:primordial_shard"
+				type: "item"
+			}]
+			title: "废墟的脉搏"
+			x: 14.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["65F753B980AF5D1A"]
+			description: [
+				"在把神秘的碎片投入装置后，它发出了不同寻常的光芒。"
+				"就在此时，装置上投影出了新的配方，也试试看吧。"
+				"{image:kubejs:textures/images/recipe2.png width:199 height:101 align:center fit:true}"
+				"{@pagebreak}"
+				"共鸣水晶右键锚点可以绑定，使用任何物品右键任何被激活了的锚点可以查看绑定此锚点的玩家列表。"
+				"&4绑定后，重生点即绑定到此锚点，无法通过作弊外任何手段更改。&l因此请三思。"
+			]
+			hide_until_deps_complete: true
+			id: "33ECE58890D41A35"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "544E644B7BA98921"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			subtitle: "连结"
+			tasks: [{
+				icon: "kubejs:resonance_crystal"
+				id: "5BA498F17C7A4883"
+				title: "使用共鸣水晶绑定一个锚点"
+				type: "custom"
+			}]
+			x: 17.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["79730360F54F2808"]
+			description: ["八个圆石，很神奇吧。"]
+			id: "65CF6DBBB8A9F710"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "537F46DC649A130D"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "7DD303B166911EEC"
+					item: "minecraft:furnace"
+					type: "item"
+				}
+				{
+					advancement: "minecraft:story/smelt_iron"
+					criterion: ""
+					id: "4D89F3EABFB5A59B"
+					type: "advancement"
+				}
+			]
+			title: "熔炼一些物品，寻找一些金属......"
+			x: 5.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["68A09B5BDE028477"]
+			hide_dependency_lines: true
+			id: "21B66A52B268339C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "41CA79DE612CFD0E"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			subtitle: "这是必要的材料"
+			tasks: [{
+				count: 2L
+				id: "401FD435787F831D"
+				item: {
+					Count: 1
+					id: "ftbfiltersystem:smart_filter"
+					tag: {
+						"ftbfiltersystem:filter": "or(item_tag(minecraft:logs))"
+					}
+				}
+				title: "任意原木"
+				type: "item"
+			}]
+			title: "木头"
+			x: 12.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["68A09B5BDE028477"]
+			hide_dependency_lines: true
+			id: "1B74CF4036DEAACB"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "24932C5182D107A7"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			subtitle: "这也是必要的材料"
+			tasks: [{
+				count: 2L
+				id: "51EC620991B02A4F"
+				item: "minecraft:iron_ingot"
+				type: "item"
+			}]
+			x: 12.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["33ECE58890D41A35"]
+			description: [
+				"借助锚点，可以制造一些特殊的物品，你可以通过在JEI中查看&n被激活的“锚点”&r的用途（右键）来查询配方，也可以通过任务来查询（但任务可能不准确，欢迎反馈）"
+				"。"
+				"{\"underlined\":true,\"color\":\"aqua\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"0B3A65FE32B024E7/1\"},\"text\":\"点击此处跳转到详细介绍页。\"}"
+			]
+			id: "465E91B14EBFF40D"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5BAF449B38ACDB12"
+				item: "kubejs:eclipse_fragment"
+				type: "item"
+			}]
+			title: "一种全新的创造"
+			x: 18.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["68A09B5BDE028477"]
+			description: [
+				"你可能已经注意到，有一些生物的信息里存在“词条”并周身散发着灵魂火粒子。"
+				"&b它们是被影蚀侵染的生物，因此也属于&5影蚀生物&r&b，对&5影蚀生物&r&b生效的效果对它们同样有效。"
+				"&e由弱到强有三种类型：畸变、异常、极恶，不同的类型为它们带来的体质加成不同，最大词条数也不同。"
+				"&9有一些词条能为它们带来强大的加成，你可以在这个任务里查看详细信息。"
+				"{\"underlined\":true,\"color\":\"aqua\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"776305A8D5402A24/1\"},\"text\":\"戳我\"}"
+			]
+			hide_dependency_lines: true
+			id: "0CB8AAA447EC7D0C"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "50E1AA8C7DFE8A2A"
+				stat: "minecraft:mob_kills"
+				title: "干掉一个生物！"
+				type: "stat"
+				value: 1
+			}]
+			x: 7.5d
+			y: 2.0d
+		}
+	]
+	title: "vol.1 苏醒与扎根"
+}

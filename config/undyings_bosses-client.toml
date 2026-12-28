@@ -1,0 +1,13 @@
+#Range: 0.0 ~ 1.0
+harvester-flame-particle-spawn-chance = 1.0
+#Range: 0.0 ~ 1.0
+blood-particle-spawn-chance = 1.0
+#Range: 0.01 ~ 1.0
+blood-particle-lifetime-multiplier = 1.0
+#0 = walk on, 1 = swim in
+#Range: 0 ~ 1
+lava-walker-movement-type = 0
+use-unscaled-boss-weapon-model = false
+#Range: 0.0 ~ 1.0
+custom-sky-color-intensity = 1.0
+

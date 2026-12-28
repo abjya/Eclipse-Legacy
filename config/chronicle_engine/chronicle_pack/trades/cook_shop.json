@@ -1,0 +1,62 @@
+{
+  "shopId": "el:cook_shop",
+  "displayName": {
+    "mode": "literal",
+    "value": "厨艺珍品"
+  },
+  "description": {
+    "mode": "literal",
+    "value": "这里是炊火厨师现做的一些菜品。\n美味的食物往往来自简单的原料。"
+  },
+  "openCondition": {
+    "condition": "chronicle_engine:always"
+  },
+  "categories": [
+    {
+      "categoryId": "food",
+      "displayName": {
+        "mode": "literal",
+        "value": "食物"
+      },
+      "sortOrder": 0,
+      "formatting": "WHITE"
+    },
+    {
+      "categoryId": "material",
+      "displayName": {
+        "mode": "literal",
+        "value": "材料"
+      },
+      "sortOrder": 0,
+      "formatting": "WHITE"
+    }
+  ],
+  "entries": {
+    "sauce": {
+      "entryId": "sauce",
+      "displayName": {
+        "mode": "literal",
+        "value": "秘制佐料"
+      },
+      "costs": [
+        {
+          "type": "item",
+          "itemId": "kubejs:goblin_coin",
+          "count": 3
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "itemId": "kubejs:secret_sauce",
+          "count": 1
+        }
+      ],
+      "category": "material",
+      "visibleCondition": {
+        "condition": "chronicle_engine:always"
+      },
+      "sortOrder": 0
+    }
+  }
+}

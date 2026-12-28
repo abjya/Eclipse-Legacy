@@ -1,0 +1,45 @@
+{
+  "id": "el:campfire_cook",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "炊火厨师"
+  },
+  "startNodeId": "root",
+  "allowEscClose": true,
+  "nodes": [
+    {
+      "nodeId": "root",
+      "text": {
+        "mode": "literal",
+        "value": "要来点食物吗？"
+      },
+      "choices": [
+        {
+          "choiceId": "close",
+          "text": {
+            "mode": "literal",
+            "value": "不了"
+          },
+          "actions": [
+            {
+              "type": "close"
+            }
+          ]
+        },
+        {
+          "choiceId": "shop",
+          "text": {
+            "mode": "literal",
+            "value": "想看看你这里有什么"
+          },
+          "actions": [
+            {
+              "type": "open_shop",
+              "shopId": "el:cook_shop"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+#List of slots to create or modify.
+#See documentation for syntax: https://docs.illusivesoulworks.com/curios/configuration#slot-configuration
+#
+slots = ["id=nightmare;size=6", "id=eclipse_root;size=1", "id=core;size=1", "id=scabbard;size=1", "id=tarot;size=3", "id=undying;size=1", "id=dying;size=1", "id=abyss_eye;size=0", "id=remembrance;size=3"]
+

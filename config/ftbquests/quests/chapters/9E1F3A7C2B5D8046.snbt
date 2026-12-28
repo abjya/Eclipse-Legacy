@@ -1,0 +1,73 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "9E1F3A7C2B5D8046"
+	group: "5131743F3E98F5BB"
+	icon: "kubejs:void_core"
+	id: "6BF02E001D1F2DAD"
+	order_index: 3
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&o&o&o&l&8&o&o&o&o&o&o此任务不以vol.3为前置属特意设计&r"
+				"&r&r&5虚空之眼已经倒下，世界最后的壁垒也消失了。"
+				"&7你手里剩下的，是那颗凝聚了一切的虚空核心。"
+				"&7把它带到激活的锚点前，向它做出最后的选择。"
+			]
+			id: "3831F2FB9ABBF2C3"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				consume_items: false
+				id: "7F57BBD0FEB525E7"
+				item: "kubejs:void_core"
+				title: "握住虚空核心"
+				type: "item"
+			}]
+			title: "终末"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3831F2FB9ABBF2C3"]
+			description: [
+				"&7让世界停在永恒的黄昏。灾难不再蔓延，也不再有新的怪物。"
+				"&7这是最安静的结局，也是最孤独的。"
+			]
+			hide_until_deps_complete: true
+			id: "6A8EBE0B38DC9DEF"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				icon: "terramity:chthonian_void"
+				id: "1F4339EFDF9E0167"
+				title: "选择⌈归于寂静⌋"
+				type: "custom"
+			}]
+			title: "归于寂静"
+			x: -3.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["3831F2FB9ABBF2C3"]
+			description: [
+				"&5保留锚点，让循环继续。灾难会持续，怪物会越来越强。"
+				"&5作为交换，你会拿到不在规则之内的东西。"
+			]
+			hide_until_deps_complete: true
+			id: "1727E4FA176C7A3A"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				icon: "biomeswevegone:oddion_wreath"
+				id: "2EC037A5EE75AB44"
+				title: "选择⌈维系循环⌋"
+				type: "custom"
+			}]
+			title: "维系循环"
+			x: 3.5d
+			y: -4.0d
+		}
+	]
+	title: "终末"
+}

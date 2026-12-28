@@ -1,0 +1,45 @@
+{
+  "id": "el:wandering_bard",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "流浪琴师"
+  },
+  "startNodeId": "root",
+  "allowEscClose": true,
+  "nodes": [
+    {
+      "nodeId": "root",
+      "text": {
+        "mode": "literal",
+        "value": "需要我为你演奏一曲吗？还是想看看我的旅行收获？"
+      },
+      "choices": [
+        {
+          "choiceId": "close",
+          "text": {
+            "mode": "literal",
+            "value": "不用了"
+          },
+          "actions": [
+            {
+              "type": "close"
+            }
+          ]
+        },
+        {
+          "choiceId": "shop",
+          "text": {
+            "mode": "literal",
+            "value": "想要一些去其他维度的工具"
+          },
+          "actions": [
+            {
+              "type": "open_shop",
+              "shopId": "el:bard_shop"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

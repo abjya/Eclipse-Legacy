@@ -1,0 +1,197 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "7192BA3CC6966175"
+	group: "48568ACADA143223"
+	icon: "twilightforest:twilight_portal_miniature_structure"
+	id: "7192BA3CC6966175"
+	images: [
+		{
+			height: 19.14d
+			image: "kubejs:textures/images/twilghtbackground.png"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 29.48d
+			x: 9.5d
+			y: -2.0d
+		}
+		{
+			height: 5.0d
+			image: "kubejs:textures/images/ytrs.png"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 5.0d
+			x: 9.5d
+			y: -12.0d
+		}
+	]
+	order_index: 0
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [
+		{
+			id: "4EA2AECAB59B2F49"
+			linked_quest: "7C2A328308A95EBD"
+			x: 6.5d
+			y: -4.0d
+		}
+		{
+			id: "0C134FA8CB76FDF5"
+			linked_quest: "1D142B6CD6D4A3D8"
+			x: 6.5d
+			y: -7.5d
+		}
+		{
+			id: "0E14A74A07E10CD1"
+			linked_quest: "6CFB8F14BC90E0DE"
+			x: 11.0d
+			y: -7.3d
+		}
+		{
+			id: "08038E894F8AB349"
+			linked_quest: "13EDEBDB7FA37EFC"
+			x: 14.3d
+			y: -4.5d
+		}
+		{
+			id: "50BB6078C1701635"
+			linked_quest: "772606F7AC5B1313"
+			x: 5.0d
+			y: -1.0d
+		}
+		{
+			id: "11554108E859DE50"
+			linked_quest: "24365E5A90C0CB86"
+			x: 11.0d
+			y: -1.5d
+		}
+		{
+			id: "6CB0BAA03FE5BED8"
+			linked_quest: "15934B8AE787F4C8"
+			x: 10.8d
+			y: 0.2d
+		}
+		{
+			id: "4E55A2309B1DBD01"
+			linked_quest: "26415D023BA48012"
+			size: 3.0d
+			x: 9.5d
+			y: -12.0d
+		}
+	]
+	quests: [
+		{
+			dependencies: ["50ED4B4FA2A9C707"]
+			id: "13555DB309220177"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2741738883F88A4B"
+				type: "xp"
+				xp: 200
+			}]
+			size: 1.5d
+			subtitle: "不知道为什么，你觉得自己对这里无比熟悉"
+			tasks: [{
+				dimension: "twilightforest:twilight_forest"
+				id: "6A8E74100910A06D"
+				type: "dimension"
+			}]
+			title: "浮于晨昏界限上的森林"
+			x: 9.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["13EDEBDB7FA37EFC"]
+			description: ["击杀墓穴中的幻影骑士，然后进军高塔。"]
+			icon: "twilightforest:knight_phantom_trophy"
+			icon_scale: 1.5d
+			id: "160BC8847D781067"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "前情提要"
+			tasks: [{
+				entity: "twilightforest:knight_phantom"
+				id: "0A3C7DF5B51C03B4"
+				type: "kill"
+				value: 3L
+			}]
+			title: "至死方休"
+			x: 11.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["13EDEBDB7FA37EFC"]
+			description: ["挑战雪怪之首，令宫殿里的存在注意到你。"]
+			icon: "twilightforest:alpha_yeti_trophy"
+			icon_scale: 1.5d
+			id: "160BA4B247AD0366"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "其实是个魔人"
+			tasks: [{
+				entity: "twilightforest:alpha_yeti"
+				id: "753717C119B994F9"
+				type: "kill"
+				value: 1L
+			}]
+			title: "大概是野人的一种吧"
+			x: 8.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["13EDEBDB7FA37EFC"]
+			description: ["杀死并吃下米诺菇的肉！只有这样方能获得进入沼泽的勇气。"]
+			icon: "twilightforest:minoshroom_trophy"
+			icon_scale: 1.5d
+			id: "42797F77168C8D58"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "牛头人"
+			tasks: [{
+				entity: "twilightforest:minoshroom"
+				id: "4201CC31D5F8E819"
+				type: "kill"
+				value: 1L
+			}]
+			title: "远缘杂交"
+			x: 6.5d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"13555DB309220177"
+				"6F09058286126FA5"
+			]
+			description: ["暮色森林的矿山可以生成戈伯矿石。"]
+			id: "1DA2E19F5B33A37B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5BDD2C5BCF2FFCBF"
+				type: "xp"
+				xp: 200
+			}]
+			subtitle: "根本就没有这种生物"
+			tasks: [
+				{
+					id: "1C86FD7883194B4B"
+					optional_task: true
+					structure: "twilightforest:small_hollow_hill"
+					type: "structure"
+				}
+				{
+					id: "7191AF11905F0984"
+					optional_task: true
+					structure: "twilightforest:medium_hollow_hill"
+					type: "structure"
+				}
+				{
+					id: "2EC44ADF5319EC46"
+					optional_task: true
+					structure: "twilightforest:large_hollow_hill"
+					type: "structure"
+				}
+			]
+			title: "三种规格的矿山"
+			x: 14.0d
+			y: -2.5d
+		}
+	]
+	title: "永恒暮色之森"
+}

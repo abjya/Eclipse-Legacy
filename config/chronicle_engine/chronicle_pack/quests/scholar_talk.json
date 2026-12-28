@@ -1,0 +1,61 @@
+{
+  "id": "el:scholar_talk",
+  "category": "main",
+  "displayName": {
+    "mode": "literal",
+    "value": "与学者交谈"
+  },
+  "description": {
+    "mode": "literal"
+  },
+  "sortOrder": 0,
+  "repeatable": false,
+  "teamSync": false,
+  "mode": "PROGRESSION",
+  "initialPhaseId": "1",
+  "unlockConditions": [
+    {
+      "condition": "chronicle_engine:has_flag",
+      "flag": "scholar_submit_finish"
+    }
+  ],
+  "flagsToSetOnComplete": [
+    "scholar_all_finished"
+  ],
+  "phases": [
+    {
+      "phaseId": "1",
+      "displayName": {
+        "mode": "literal",
+        "value": "前往交谈"
+      },
+      "description": {
+        "mode": "literal"
+      },
+      "story": {
+        "mode": "literal"
+      },
+      "objectives": [
+        {
+          "type": "INTERACT",
+          "targetId": "kubejs:scholar",
+          "requiredCount": 1,
+          "displayText": {
+            "mode": "literal",
+            "value": "与学者对话"
+          },
+          "hidden": false,
+          "optional": false
+        }
+      ],
+      "transitions": [
+        {
+          "targetPhaseId": "",
+          "condition": {
+            "condition": "chronicle_engine:always"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,341 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "vol2"
+	group: "5131743F3E98F5BB"
+	icon: {
+		Count: 1
+		id: "minecraft:netherite_boots"
+		tag: {
+			Damage: 0
+		}
+	}
+	id: "74057E61112A4812"
+	order_index: 1
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [{
+		id: "6C1CDE2DC70E4A39"
+		linked_quest: "31823D2F8DAAF2C6"
+		x: 20.0d
+		y: 0.0d
+	}]
+	quests: [
+		{
+			dependencies: ["2E0A95C2CA56D7D8"]
+			description: [
+				"在探索庇护所废墟的时候，你发现了一个形状简单的U盘。"
+				"出于慎重考虑，你带上了它，也许有一天能用上。"
+			]
+			id: "18AAB0860A4E0953"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "332D127A574D3E3F"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "748CB9B310428F5A"
+				item: "kubejs:old_disk"
+				type: "item"
+			}]
+			title: "“残卷”"
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["33ECE58890D41A35"]
+			description: ["尽管暂时在这个废墟里住了下来，但你仍然相信也许其他地方还有人存在。"]
+			id: "2E0A95C2CA56D7D8"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3BB25717201C7898"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "5D46D5D0F1B929C9"
+					structure: "eclipse_legacy:shelter_1"
+					type: "structure"
+				}
+				{
+					id: "2CEA90E8167059AD"
+					structure: "eclipse_legacy:shelter_2"
+					type: "structure"
+				}
+				{
+					id: "27492031EC33450B"
+					structure: "eclipse_legacy:shelter_3"
+					type: "structure"
+				}
+			]
+			title: "陌生的名字"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["18AAB0860A4E0953"]
+			description: [
+				"这里有一个村庄。"
+				"很幸运，这里有很多人，尽管大部分人看起来并不聪明，但他们之中有个家伙似乎是你的同类。"
+				"找到他，以后可以来与他交流！"
+				"&8生成村民时有10%概率生成为学者，在控制中调整键位后可查看NPC任务。&r"
+				"&8除去学者之外还有三种NPC，通过影蚀叩问仪式制作对应的“概念之卵”以召唤，详见章节“另一种魔法”。"
+			]
+			id: "6F8C9913629AEC06"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "23EBD2D76D5060A1"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			subtitle: "看起来不太像人"
+			tasks: [{
+				id: "36A94988E1D9E20E"
+				title: "找到学者"
+				type: "checkmark"
+			}]
+			title: "幸存者的聚落......？"
+			x: 5.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6F8C9913629AEC06"]
+			description: [
+				"与学者交流后，你初步了解了世界的现状。"
+				"并且明白了，每过几天出现的诡异生物并不是偶发事件，而是具有周期性的入侵。"
+				"这种入侵是有迹象的，通过学者，你得以知晓每一次 ⌈血潮⌋ 的来临时间。"
+			]
+			id: "55A695A3C8C01296"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "519089E6DC1FC25B"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0065349C398A4E88"
+				item: "kubejs:eclipse_intelligence"
+				type: "item"
+			}]
+			title: "购买一次血潮情报"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"13555DB309220177"
+				"55A695A3C8C01296"
+			]
+			description: [
+				"&7如果是第一次（不至于吧）玩暮色，见章节“永恒暮色之森”"
+				"生命值：120"
+				"娜迦会通过冲撞来造成伤害，此前会蓄力，蓄力阶段处在其一定范围内的玩家会被施加短暂的缓降和虚弱，受到娜迦攻击后会获得短暂的中毒。"
+				"&5振奋因子："
+				"&5每次成功击杀玩家，娜迦都将回复20%等同于当前值的生命，并且叠加一层抗性提&5升和力量。"
+				"{@pagebreak}"
+				"第一处封印在娜迦庭院之中，这只疑似某种巨蛇的生物在受到侵蚀之后表现出了更强的攻击性和威慑力，杀死它，向这片森林宣告你的到来。"
+			]
+			icon: "twilightforest:naga_trophy"
+			icon_scale: 1.5d
+			id: "7C2A328308A95EBD"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "此生物拥有回忆：&e蛇环"
+			tasks: [{
+				entity: "twilightforest:naga"
+				id: "333D26D8334D3BDD"
+				type: "kill"
+				value: 1L
+			}]
+			title: "驻守迷宫的巨蛇"
+			x: 10.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7C2A328308A95EBD"]
+			description: [
+				"生命值：100"
+				"受到伤害时，有&620%&r概率进入特殊状态，此状态下可以被攻击，但不会受到任何伤害，然后每隔&60.5&r秒随机出现在玩家前/后/左/右&62&r格处，最多传送&66&r次，每次恢复&625&r点生命值。受到攻击会被打断。"
+				"&5振奋因子："
+				"&5每次成功击杀玩家，巫妖获得一层暗影之力和一层魔力增强，并回复等同于当前值50%的生命。"
+				"{@pagebreak}"
+				"封印之二，被巫妖所看守。"
+				"已经失传的诡厄巫法将他变成了如今这副模样。获得远超凡人的寿命后，他没有躲起来，而是开始守护第二处源点封印。"
+				"打败他也许能让你明白为什么他会这么做，又或许是让他明白你有必要这样做。"
+			]
+			icon: "twilightforest:lich_trophy"
+			icon_scale: 1.5d
+			id: "13EDEBDB7FA37EFC"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "此生物拥有回忆：&e诡识"
+			tasks: [{
+				entity: "twilightforest:lich"
+				id: "3F99CB360D0F28C4"
+				type: "kill"
+				value: 1L
+			}]
+			title: "古老知识的使徒"
+			x: 13.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"03AA4F9AF17A6EDF"
+				"13EDEBDB7FA37EFC"
+			]
+			description: [
+				"&9使用&c烈焰之眼&9前往烈焰竞技场，击杀炽燃遗魂获得炽燃余烬后右键竞技场中央的祭坛即可召唤。&r"
+				"&r生命值：160"
+				"生命值降低到50%以下时，获得&630&r秒&625&r级的力量效果。"
+				"处于第三阶段时，对常规伤害的抗性提高&630%&r。"
+				"&5振奋因子："
+				"&5每次击杀玩家，获得1%的最终伤害加成。"
+				"&5最终伤害加成越多，身上会散发出越多的粒子。"
+				"{@pagebreak}"
+				"焰魔，烈焰之主宰，也是影蚀意志最先选择攻击的存在。"
+				"也许是因为太过强大，受到侵蚀后反而被大幅削弱了，但其求生的意志明显受到增强。"
+				"这一处封印也许会格外困难。"
+			]
+			icon: "cataclysm:flame_eye"
+			id: "150983CB789565E3"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "此生物拥有回忆：&e劫火"
+			tasks: [{
+				entity: "cataclysm:ignis"
+				id: "7753777ED6240DB1"
+				type: "kill"
+				value: 1L
+			}]
+			title: "初蚀之魔"
+			x: 15.5d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"5930A65FDB477E6E"
+				"13EDEBDB7FA37EFC"
+			]
+			description: [
+				"&9使用&5虚空之眼&9前往废弃堡垒，到达最底层的祭坛即可召唤。"
+				"生命值：300"
+				"此BOSS拥有&650%&r闪避率。"
+				"&5振奋因子："
+				"&5每次击杀玩家，末影守卫会积攒一层充能。"
+				"&5当受到伤害时，末影守卫会尝试消耗一层充能，随机瞬移并回复层数 * 5%当前生命值，至少回复100点。"
+				"{@pagebreak}"
+				"相传在巨龙镇守的维度，在那些浮岛之间，存在一些废弃的堡垒。其中道路错综复杂，留存着诸多未知。"
+				"藉由漆黑力量构筑的守卫，现在是终末最后的壁垒。"
+			]
+			icon: "cataclysm:void_eye"
+			id: "2AE19BD113683204"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "此生物拥有回忆：&e终垒"
+			tasks: [{
+				entity: "cataclysm:ender_guardian"
+				id: "3F9E8860B8EA4A7A"
+				type: "kill"
+				value: 1L
+			}]
+			title: "终末壁垒"
+			x: 17.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"6036BA3EE6E6558F"
+				"13EDEBDB7FA37EFC"
+			]
+			description: [
+				"&9使用&7巨兽之眼&r&9前往灵魂锻造厂，中央的道路即通向其休憩之所。"
+				"生命值：170"
+				"受击有&625%&r概率在周围三格内召唤下界合金幼兽，下界合金幼兽分摊下界合金巨兽受到的&680%&r伤害。"
+				"同一只下界合金巨兽最多同时维持一只幼兽的存在。"
+				"&5振奋因子："
+				"&5每次击杀玩家，下界合金巨兽获得一层抗性提升，最多达到7层。"
+				"{@pagebreak}"
+				"在远古时期，远古残骸尚不“远古”，作为那时在下界游弋的巨兽残骸，被猪灵或是其他什么文明铸成类似铁傀儡的存在也十分合理。"
+				"得益于其优异的性能，下界合金让这只巨兽很好地保护了其建造者。"
+				"只是当时的人不会想到，在今天会有这样一场灾难将下界合金巨兽变为如此奇特的存在。"
+			]
+			icon: "cataclysm:monstrous_eye"
+			id: "406383F0E1B0D0A3"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "此生物拥有回忆：&e熔铸"
+			tasks: [{
+				entity: "cataclysm:netherite_monstrosity"
+				id: "1BDB26D655874598"
+				type: "kill"
+				value: 1L
+			}]
+			title: "熔铸的守卫"
+			x: 15.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"7F379B4FA1727B3E"
+				"6F8C9913629AEC06"
+			]
+			description: [
+				"学者认出了这个名为锚点的装置，并为你介绍了它的一些用法。"
+				"为了防止忘记，你将部分信息记录在了这里。（翻页）"
+				"{@pagebreak}"
+				"&a锚点具有很大的作用，为了维持这种效果，你应该定期为锚点提供谐振燃料。"
+				"&3如果你这么做了，锚点也会为你发放一张券。这张券上有着一些简单的任务内容，完成它们可以提高锚点的贡献值。"
+				"贡献值目前唯一的用途是&5影蚀叩问&r仪式。"
+				"{@pagebreak}"
+				"锚点能够锚定现实，防止你被影蚀所吞噬。只要身在锚点周围15米范围内，不仅能感受到身体素质的提高，还能够暂时免疫影蚀，至于离开锚点范围后的事情，目前还没有确切的解决方案。"
+			]
+			id: "1C0A13B530ED3346"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0A1AC25D8C9CB591"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			subtitle: "完成以获得60下界合金币（？）"
+			tasks: [{
+				id: "724D0CF59EE94394"
+				title: "每日任务......"
+				type: "checkmark"
+			}]
+			title: "关于锚点"
+			x: 8.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"55A695A3C8C01296"
+				"7F379B4FA1727B3E"
+			]
+			description: [
+				"佩戴任意影蚀核心时，用 Jade 看向锚点即可查看锚点贡献的等级：1 级为 1-29，2 级为 30-59，3 级为 60 及以上，不会显示精确值。"
+				"锚点贡献是影蚀叩问的重要材料。"
+				"完成锚点任务券后，贡献会直接计入你绑定的锚点，并额外获得等量地精硬币。"
+				"&d影蚀相关的其他信息可以在章节“知识图鉴”中查看。"
+			]
+			id: "6960865A443B0D36"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4CBDA9F23691B866"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6031E6B0978431CD"
+				title: "锚点信息"
+				type: "checkmark"
+			}]
+			x: 10.5d
+			y: -1.5d
+		}
+	]
+	title: "vol.2 坠落的挽歌"
+}

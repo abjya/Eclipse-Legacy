@@ -1,0 +1,3377 @@
+{
+	default_hide_dependency_lines: true
+	default_quest_shape: ""
+	filename: "1C8BEFDF43655AC6"
+	group: "5214897CCF78F7A4"
+	icon: {
+		Count: 1
+		id: "kubejs:apocalypse_chef_medal"
+		tag: {
+			Damage: 0
+		}
+	}
+	id: "1C8BEFDF43655AC6"
+	images: [{
+		height: 16.0d
+		image: "kubejs:textures/images/plate.png"
+		quest_enhance_exclude_from_box_selection: false
+		rotation: 0.0d
+		width: 16.0d
+		x: 13.5d
+		y: -48.0d
+	}]
+	order_index: 3
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"0C25C1C25B5E0CEB"
+				"5CDAB7D8470397BC"
+				"1390937EC775D6E2"
+				"2B6B51978712DC16"
+				"4A42AFCB26493709"
+				"1DFD012E51AE5E26"
+				"0064D0095D5DE52F"
+				"21EE39F794E27DAB"
+				"11A93D8351A4C898"
+				"5591B2F2F2619CA4"
+				"312DECA82CB72215"
+				"4D619348B6F40BF4"
+				"486E6E534BA8EEA3"
+				"1BABF1685B5A37EB"
+				"511F0459CA0C88FF"
+				"26651783DBA1C152"
+				"7BD974B5E37F76A4"
+				"288A65A8FEE71DBF"
+				"08847EE550280B48"
+				"79D1E4939829289B"
+				"439DD77226C04F28"
+				"13E4831ED425525C"
+				"5D58E7F8057EAA8B"
+				"6D4FD0817AE9A335"
+				"44B57FFB4621D200"
+				"78A1B82A2CD942E8"
+				"7686D5D8F3D364EE"
+			]
+			description: ["灶台边攒下的食谱，够写满一整本了。"]
+			icon: "kubejs:goblin_coin"
+			id: "6434F9CFF4AF3573"
+			quest_enhance_disable_scroll_paging: false
+			size: 2.0d
+			tasks: [{
+				icon: "minecraft:clock"
+				id: "029F18E0CC97EE9D"
+				title: "自动完成"
+				type: "custom"
+			}]
+			title: "美食图鉴"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "7EF22A981F046C1D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "154A98EFFB9FC343"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "640BE385ECBE62FF"
+				item: "farmersdelight:tomato"
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "696DC099B0261017"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "735EBA6C58C69940"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "61C2757B7E8CC464"
+				item: "farmersdelight:cabbage"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "02F925849AFF75D0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "193C6D399D195AE1"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "473F7DE063B57A12"
+				item: "farmersdelight:onion"
+				type: "item"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "4D4883BDDD314C58"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7F1F7B98D32721F7"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "0ADC54C354504E22"
+				item: "farmersdelight:rice"
+				type: "item"
+			}]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "7A89CE30BBF96065"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5895F0E413C93B3D"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "7632D063D600D945"
+				item: "farmersdelight:tomato_sauce"
+				type: "item"
+			}]
+			x: 12.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "39C8258FDA718214"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4DFE2D64138F992E"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "42E5E4F975F688B0"
+				item: "farmersdelight:fried_egg"
+				type: "item"
+			}]
+			x: 15.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "1BE3C8093F43A2A6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4A2254B4B5ED3845"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "1B3B958285F0CD70"
+				item: "farmersdelight:milk_bottle"
+				type: "item"
+			}]
+			x: 17.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "0C62D8B470EFF28D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "304DEE792A4AD555"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "32EA26887E6E00FA"
+				item: "farmersdelight:hot_cocoa"
+				type: "item"
+			}]
+			x: 20.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "1A03B2F66BE556C4"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "67BBB7556F8795D9"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "6B0D64E94D78F026"
+				item: "farmersdelight:apple_cider"
+				type: "item"
+			}]
+			x: 22.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "08405EB32D78EF1A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7A554F9128BA2BB0"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "6F046C3312A6DC4E"
+				item: "farmersdelight:melon_juice"
+				type: "item"
+			}]
+			x: 25.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "43C49B45EFD9E1E1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6E28A4DBE01C45C9"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "19FBA0B402B54DA5"
+				item: "farmersdelight:pumpkin_slice"
+				type: "item"
+			}]
+			x: 2.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "1D7B00003F475701"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "17F8F7A26B720402"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "4A2EA0D7B1054620"
+				item: "farmersdelight:cabbage_leaf"
+				type: "item"
+			}]
+			x: 5.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "0418103C3C5C423D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2EED057D9BDFEEC7"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "71339686360E5F2C"
+				item: "farmersdelight:chicken_cuts"
+				type: "item"
+			}]
+			x: 7.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "16F86D2792307466"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "72F8481D400E4FCD"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "4BDBDDD53D7EF6BE"
+				item: "farmersdelight:cooked_chicken_cuts"
+				type: "item"
+			}]
+			x: 10.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "74AB9CAE1ABBE8CF"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "27AAAD549257F7A8"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "3C8BE498BE923546"
+				item: "farmersdelight:bacon"
+				type: "item"
+			}]
+			x: 12.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "76132AB02A65B14C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "038557A659F0DE4C"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "5CA47357C9BC9F3B"
+				item: "farmersdelight:cooked_bacon"
+				type: "item"
+			}]
+			x: 15.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "0E51443ADB9794DA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "0E8721F8FA41B96C"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "1CBDA72EC6DA93A7"
+				item: "farmersdelight:cod_slice"
+				type: "item"
+			}]
+			x: 17.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "279296E580ED9971"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "274DD66E4339F21E"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "57C1059433185D94"
+				item: "farmersdelight:cooked_cod_slice"
+				type: "item"
+			}]
+			x: 20.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "14E0AC09CC114981"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "19EF0CC5A2B1B1B9"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "5783381220AF0C79"
+				item: "farmersdelight:salmon_slice"
+				type: "item"
+			}]
+			x: 22.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "114C357CDC8B6076"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "37DB18275359827D"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "3304E0F79EDE505F"
+				item: "farmersdelight:cooked_salmon_slice"
+				type: "item"
+			}]
+			x: 25.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "67B33ECC62CB83E1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "3C92E4655E45865A"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "4F93514442E0F49B"
+				item: "farmersdelight:mutton_chops"
+				type: "item"
+			}]
+			x: 2.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "3E2522EFA4E98396"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5413F5C37BA6EE90"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "3B6F3FA65690971D"
+				item: "farmersdelight:cooked_mutton_chops"
+				type: "item"
+			}]
+			x: 5.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "79BD3055AF98755A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "36D6C73E1D7FAC23"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "398546AC03559673"
+				item: "farmersdelight:ham"
+				type: "item"
+			}]
+			x: 7.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "0A64BD9173430DEA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "56F42A417C2DD83B"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "25C6BB5C5359F57E"
+				item: "farmersdelight:smoked_ham"
+				type: "item"
+			}]
+			x: 10.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "7E69EC6EFDD431D5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "068A4CA710258A64"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "20D30715921C1995"
+				item: "farmersdelight:cake_slice"
+				type: "item"
+			}]
+			x: 12.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "1254DF002DB0B81F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "65E49CD6EAF6443D"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "73F0E31E4AB33D1B"
+				item: "farmersdelight:sweet_berry_cheesecake_slice"
+				type: "item"
+			}]
+			x: 15.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "6F3AE8638EF85CA2"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6D4807266AC2007F"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "63730E35ED931D93"
+				item: "farmersdelight:fruit_salad"
+				type: "item"
+			}]
+			x: 17.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "229FBB247FEAC6AB"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "40157FC2CEB8B4CB"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "62CF9F2978D8F436"
+				item: "farmersdelight:sweet_berry_cookie"
+				type: "item"
+			}]
+			x: 20.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "1B56010CDDA9BB27"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "35F50EFE389F9C00"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "520C860A76C67C3E"
+				item: "farmersdelight:honey_cookie"
+				type: "item"
+			}]
+			x: 22.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "4CE6765AFACFA64C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "401385CE81727A78"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "4DA6ACC4D3C802A9"
+				item: "farmersdelight:melon_popsicle"
+				type: "item"
+			}]
+			x: 25.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "6C37A475BF77F720"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "525B4BFB1EE0AD17"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "46BA9D1E65982B29"
+				item: "farmersdelight:glow_berry_custard"
+				type: "item"
+			}]
+			x: 2.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "46C32861090FFBDC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "03383834581DD84B"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "77022506F0A4C565"
+				item: "farmersdelight:barbecue_stick"
+				type: "item"
+			}]
+			x: 5.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "4184065328FEDDB4"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "16D71051B9D560AB"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "05A61337FCEE3F62"
+				item: "farmersdelight:egg_sandwich"
+				type: "item"
+			}]
+			x: 7.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "75D2788CD95736A6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7043DA18026458E0"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "3FCB4A11D83957DA"
+				item: "farmersdelight:chicken_sandwich"
+				type: "item"
+			}]
+			x: 10.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "125B0B31D89D34FA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "155D3734B9322B98"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "0EA881485750B85F"
+				item: "farmersdelight:hamburger"
+				type: "item"
+			}]
+			x: 12.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "4A4D3F3C1C5D564A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "03C93067A4D2DFE0"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "2D11A5E88ED019D4"
+				item: "farmersdelight:bacon_sandwich"
+				type: "item"
+			}]
+			x: 15.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "04A3BC6365808026"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "153E2EE1C77057A7"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "08FF8F5A7314B2B3"
+				item: "farmersdelight:mutton_wrap"
+				type: "item"
+			}]
+			x: 17.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "6AF3C36ACA866ED2"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "26B6957490E6A941"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "6E9632E36DE9DF2F"
+				item: "farmersdelight:dumplings"
+				type: "item"
+			}]
+			x: 20.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "000EF5231B6B8D3B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "15F6C9CD32CA4E0D"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "1BBD88CD191D5024"
+				item: "farmersdelight:stuffed_potato"
+				type: "item"
+			}]
+			x: 22.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "0C1A1907CFE36FF1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "19D2AA43F44DAA91"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "598E62A348BF7E72"
+				item: "farmersdelight:cabbage_rolls"
+				type: "item"
+			}]
+			x: 25.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "1A9765429AA6A72C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2667C22F5478D4E5"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "0DDE2822636399DE"
+				item: "farmersdelight:salmon_roll"
+				type: "item"
+			}]
+			x: 2.5d
+			y: -10.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "770ED8B8FA3F1AFC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7F199373DCCE8ED9"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "6978D3EFFAED456E"
+				item: "farmersdelight:cod_roll"
+				type: "item"
+			}]
+			x: 5.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "61F8537A53BC059F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5CC840A9FB907FDF"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "12594AF38A262F62"
+				item: "farmersdelight:kelp_roll"
+				type: "item"
+			}]
+			x: 7.5d
+			y: -10.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "3260D9DBEC3A85DE"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "50FEA744E01C1406"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "21B64EA5F7095E3D"
+				item: "farmersdelight:kelp_roll_slice"
+				type: "item"
+			}]
+			x: 10.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "673721C71F1FBEFB"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6482E01EBDBED86B"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "2359A43AB2BF7BB0"
+				item: "farmersdelight:cooked_rice"
+				type: "item"
+			}]
+			x: 12.5d
+			y: -10.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "23D6FE76D37115FA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "653C74CE79F97F3F"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "282EB44E34013EC2"
+				item: "farmersdelight:mixed_salad"
+				type: "item"
+			}]
+			x: 15.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "10C544C24A4EB8C0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7D00350FFCE72738"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "031EF7184E5559BF"
+				item: "farmersdelight:beef_stew"
+				type: "item"
+			}]
+			x: 17.5d
+			y: -10.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "2888BCEF4ED8D442"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7906CBAADF61DC84"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "084E6BA8260F1D37"
+				item: "farmersdelight:chicken_soup"
+				type: "item"
+			}]
+			x: 20.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "07BBAC26399DDA27"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "47A2033B3161D811"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "2CDAFE4498A937A6"
+				item: "farmersdelight:vegetable_soup"
+				type: "item"
+			}]
+			x: 22.5d
+			y: -10.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "00A180A645B5C5EF"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5634097874C43097"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "1ADBBB5B029DFE49"
+				item: "farmersdelight:fish_stew"
+				type: "item"
+			}]
+			x: 25.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "64EA7215BDCC9D14"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "11A16EBD610301F0"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "17E058610B5780BC"
+				item: "farmersdelight:fried_rice"
+				type: "item"
+			}]
+			x: 2.5d
+			y: -12.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "4BD7E4598C104F95"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2A4392CF6668F4B7"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "76C96800915C0CC6"
+				item: "farmersdelight:pumpkin_soup"
+				type: "item"
+			}]
+			x: 5.0d
+			y: -12.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "7C33E797E2BF9ED7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "22C4B6597E0F7654"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "648D61622183BC95"
+				item: "farmersdelight:baked_cod_stew"
+				type: "item"
+			}]
+			x: 7.5d
+			y: -12.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "787B3365AFA70E49"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "171E55959A2AB324"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "6E4CB132629D9231"
+				item: "farmersdelight:noodle_soup"
+				type: "item"
+			}]
+			x: 10.0d
+			y: -12.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "0B0BBC3C3EE3EF63"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2CCEFD760F41E519"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "28496795CB7780B9"
+				item: "farmersdelight:onion_soup"
+				type: "item"
+			}]
+			x: 12.5d
+			y: -12.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "1C84CDB158CB1792"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "544EDEE68F842EA0"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "100B26BAA4320218"
+				item: "farmersdelight:bone_broth"
+				type: "item"
+			}]
+			x: 15.0d
+			y: -12.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "01E06F3276EA6941"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "37B88B3E49380A6D"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "6F6824DC8A2CCD25"
+				item: "farmersdelight:bacon_and_eggs"
+				type: "item"
+			}]
+			x: 17.5d
+			y: -12.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "5C04C134E663A2E4"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "39061330AC2DFC5D"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "7B70E7C2CFF76DCF"
+				item: "farmersdelight:pasta_with_meatballs"
+				type: "item"
+			}]
+			x: 20.0d
+			y: -12.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "3745E218BB397B77"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "32BAFCF4519464B7"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "5CE26F2E58860728"
+				item: "farmersdelight:pasta_with_mutton_chop"
+				type: "item"
+			}]
+			x: 22.5d
+			y: -12.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "1327B0D11AA10EE1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5834B2470A78EF40"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "015FDA4A0C54826E"
+				item: "farmersdelight:roasted_mutton_chops"
+				type: "item"
+			}]
+			x: 25.0d
+			y: -12.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "5E1F23C78ED46239"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "111841325884B791"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "020BEF8D665D69B6"
+				item: "farmersdelight:steak_and_potatoes"
+				type: "item"
+			}]
+			x: 2.5d
+			y: -15.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "38A4D47F5F07BAF2"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "3CE77FAD20704328"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "502A5C4E6532C728"
+				item: "farmersdelight:vegetable_noodles"
+				type: "item"
+			}]
+			x: 5.0d
+			y: -15.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "2491F0E2C20D6FB2"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "48851E0DA065B469"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "652C26D26AF72736"
+				item: "farmersdelight:ratatouille"
+				type: "item"
+			}]
+			x: 7.5d
+			y: -15.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "0F42B6AA995E6216"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "675B8946E946E297"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "74182BA1DE93C466"
+				item: "farmersdelight:squid_ink_pasta"
+				type: "item"
+			}]
+			x: 10.0d
+			y: -15.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "6A686241EEECF592"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "010A56A18984D2D9"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "34860FFF04D3B7D4"
+				item: "farmersdelight:grilled_salmon"
+				type: "item"
+			}]
+			x: 12.5d
+			y: -15.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "760945B63563F2EB"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "3C88109B92E6BBED"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "3A6B21467C952573"
+				item: "farmersdelight:mushroom_rice"
+				type: "item"
+			}]
+			x: 15.0d
+			y: -15.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "14157C3139B9BCF4"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4B0937DBB5B3C6C3"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "35CB03173B732DE2"
+				item: "farmersdelight:roast_chicken"
+				type: "item"
+			}]
+			x: 17.5d
+			y: -15.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "7C5BB96CE1E89226"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "20A876187744A462"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "5D8C734685D52C80"
+				item: "farmersdelight:stuffed_pumpkin"
+				type: "item"
+			}]
+			x: 20.0d
+			y: -15.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "78936C1D6DA9BE13"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5A84A2DD7C468C35"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "71238B3964C43A7F"
+				item: "farmersdelight:honey_glazed_ham"
+				type: "item"
+			}]
+			x: 22.5d
+			y: -15.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "2DB4AE851F972AA0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "0B2A554D07759BF9"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "19976214667DAF01"
+				item: "farmersdelight:gleaming_salad"
+				type: "item"
+			}]
+			x: 25.0d
+			y: -15.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "153D742C57668FA9"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5CBDF26B9C031443"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "44F13595292A4A86"
+				item: "gobberdelight:ender_gooey_apple"
+				type: "item"
+			}]
+			x: 2.5d
+			y: -17.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "0B9BBFE9EFDE3C8B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "31B9DF7E63A93763"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "5D0AE3A5A241CE8A"
+				item: "gobberdelight:gooey_apple_cider"
+				type: "item"
+			}]
+			x: 5.0d
+			y: -17.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "79943FA2BEEB7B61"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "18E3CA6BFD0B1B43"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "72E228AD427A7D85"
+				item: "gobberdelight:ender_gooey_bread"
+				type: "item"
+			}]
+			x: 7.5d
+			y: -17.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "415D1FA90B6E2A31"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "0C95FC891F0883C1"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "429C6D11680FDDEE"
+				item: "gobberdelight:ender_gooey_beefstew"
+				type: "item"
+			}]
+			x: 10.0d
+			y: -17.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "5F817A1FB7D2F0C2"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7B7F7D6E4DED47A6"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "1D5B2AF483ED0806"
+				item: "gobberdelight:gooey_fruit_salad"
+				type: "item"
+			}]
+			x: 12.5d
+			y: -17.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "13CE36E809CC4B3D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7F48629D2A59CCFB"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "3924CE9282CD6448"
+				item: "gobberdelight:ender_gobburger"
+				type: "item"
+			}]
+			x: 15.0d
+			y: -17.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "3C4301F12D0F7D22"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "12497AB0DD404FA2"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "6F97B560A2213FF1"
+				item: "gobberdelight:ender_goo"
+				type: "item"
+			}]
+			x: 17.5d
+			y: -17.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "0FF673A6D8F0A515"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5D5A069CF6FB7AA6"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "1EC77C09FF51E09D"
+				item: "gobberdelight:ender_gooey_beef_slice"
+				type: "item"
+			}]
+			x: 20.0d
+			y: -17.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "47B6CC12C24233B3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "56C514A62633E94C"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "4565F5CD4050765A"
+				item: "gobberdelight:ender_gooey_beef"
+				type: "item"
+			}]
+			x: 22.5d
+			y: -17.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "33D0BEE00BA96915"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "55499843E28F3C8A"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "1070A8B2C21F870D"
+				item: "gobberdelight:gobburger"
+				type: "item"
+			}]
+			x: 25.0d
+			y: -17.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "72CE84059EA3507C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "057D1E1EC0C08A26"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "5128D06BFD0AE66E"
+				item: "gobberdelight:ender_gooey_apple_cider"
+				type: "item"
+			}]
+			x: 2.5d
+			y: -20.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "5B678FE08935E382"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "579B1E194E2B4424"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "23AB3E3901FAE62D"
+				item: "gobberdelight:gooey_beef_slice"
+				type: "item"
+			}]
+			x: 5.0d
+			y: -20.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "2289555F78932618"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4B8B92540B18B680"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "322EF36E1102B61D"
+				item: "farmersrespite:black_cod"
+				type: "item"
+			}]
+			x: 7.5d
+			y: -20.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "703C55C886182DD2"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "38C5DF3D5F5A58E5"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "5A6D4A67F933172D"
+				item: "farmersrespite:black_tea"
+				type: "item"
+			}]
+			x: 10.0d
+			y: -20.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "1F990F0C68A28949"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "0DF543834B087D3A"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "3FD069BDD3D09E12"
+				item: "farmersrespite:blazing_chili"
+				type: "item"
+			}]
+			x: 12.5d
+			y: -20.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "5FAA638F5687265A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "3BE5F93B8F9E088C"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "75989598BF6059BC"
+				item: "farmersrespite:coffee"
+				type: "item"
+			}]
+			x: 15.0d
+			y: -20.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "2A8BE4B645AA5ECF"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "11320D985324FAF8"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "47C0FCB0D2C4B902"
+				item: "farmersrespite:coffee_berries"
+				type: "item"
+			}]
+			x: 17.5d
+			y: -20.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "559816CBDED9A9A6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "274286550484FE3B"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "6A71C0895DA7AB60"
+				item: "farmersrespite:coffee_cake_slice"
+				type: "item"
+			}]
+			x: 20.0d
+			y: -20.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "3761EE17F806BB58"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "56ED5D8450E85A5A"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "41DB3B9E77FBA013"
+				item: "farmersrespite:dandelion_tea"
+				type: "item"
+			}]
+			x: 22.5d
+			y: -20.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "2C72C09D5DA54431"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1A2976E71D70A056"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "308488F582E25E03"
+				item: "farmersrespite:gamblers_tea"
+				type: "item"
+			}]
+			x: 25.0d
+			y: -20.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "1DDA6F893C8AB771"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "464C66AEDC0F0A2B"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "57F67FDA84B68B19"
+				item: "farmersrespite:green_tea"
+				type: "item"
+			}]
+			x: 2.5d
+			y: -22.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "4EFDD666F475EFEB"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "294E1CCF26EA0961"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "16E8B696C3946567"
+				item: "farmersrespite:green_tea_cookie"
+				type: "item"
+			}]
+			x: 5.0d
+			y: -22.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "159166A1F34591C5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7D6B65DFBC4DB485"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "01A663F05FBC0A1D"
+				item: "farmersrespite:long_apple_cider"
+				type: "item"
+			}]
+			x: 7.5d
+			y: -22.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "21F7134AF35E5FBD"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4E2CD2F3D01E1510"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "34BD07ADC7B18C53"
+				item: "farmersrespite:long_black_tea"
+				type: "item"
+			}]
+			x: 10.0d
+			y: -22.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "0367B5EB8CA6EDA2"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6FCE08BB883BC225"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "5CB6D11056CC65BC"
+				item: "farmersrespite:long_coffee"
+				type: "item"
+			}]
+			x: 12.5d
+			y: -22.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "2429F0BFD8A47778"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2C5B64984338A3DE"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "0339CE370BF95E87"
+				item: "farmersrespite:long_dandelion_tea"
+				type: "item"
+			}]
+			x: 15.0d
+			y: -22.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "234C96AEFF834386"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "566676D114DC05BF"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "6893B41A37910740"
+				item: "farmersrespite:long_gamblers_tea"
+				type: "item"
+			}]
+			x: 17.5d
+			y: -22.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "1C5E15B6C6181568"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1C56FC94847BAC28"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "3EF14520C93D81C3"
+				item: "farmersrespite:long_green_tea"
+				type: "item"
+			}]
+			x: 20.0d
+			y: -22.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "178C8D897D9E4A07"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6886EC806E487B0C"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "4049E268B3A25B1A"
+				item: "farmersrespite:long_purulent_tea"
+				type: "item"
+			}]
+			x: 22.5d
+			y: -22.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "3A27BB2F3BD8480C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "67428CF614F529C1"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "082A9C7B3E06760B"
+				item: "farmersrespite:long_rose_hip_tea"
+				type: "item"
+			}]
+			x: 25.0d
+			y: -22.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "39B1C2DD5B42AA50"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5E7ED3DB727FDE25"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "4B317FFEC73E9C22"
+				item: "farmersrespite:long_yellow_tea"
+				type: "item"
+			}]
+			x: 2.5d
+			y: -25.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "091E24AABF413C5C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "79E5B70FA166AFAA"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "6071CE1E5816DC51"
+				item: "farmersrespite:purulent_tea"
+				type: "item"
+			}]
+			x: 5.0d
+			y: -25.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "66551B16922C989B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "375389BAECA7CDAA"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "1B82DD50EAC6E4EA"
+				item: "farmersrespite:rose_hip_tea"
+				type: "item"
+			}]
+			x: 7.5d
+			y: -25.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "1F6EBF4A4B0ECC0F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "50EA952063AFC5BD"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "6B63AB228D798EA9"
+				item: "farmersrespite:rose_hips"
+				type: "item"
+			}]
+			x: 10.0d
+			y: -25.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "5B5DF19ABA1E3F6D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "3F0CE3812E543D3B"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "7EA24CC1058455EC"
+				item: "farmersrespite:strong_apple_cider"
+				type: "item"
+			}]
+			x: 12.5d
+			y: -25.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "345CB71B9885F39A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "0F859D6F606BC6C9"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "294FFDDB6FFEE219"
+				item: "farmersrespite:strong_black_tea"
+				type: "item"
+			}]
+			x: 15.0d
+			y: -25.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "15CCA8E978608BA0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "33C8A5BCFBD4B5AA"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "5D4BE16B63A9E8EA"
+				item: "farmersrespite:strong_coffee"
+				type: "item"
+			}]
+			x: 17.5d
+			y: -25.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "4A0FE46779D6A758"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "205874E976DD88CA"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "70A81FAECBAA78F8"
+				item: "farmersrespite:strong_gamblers_tea"
+				type: "item"
+			}]
+			x: 20.0d
+			y: -25.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "1E93E0F1DF84DCDD"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2EAEF717D5C7C854"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "530FBB1C1C50466E"
+				item: "farmersrespite:strong_green_tea"
+				type: "item"
+			}]
+			x: 22.5d
+			y: -25.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "0DC1926B1E5ECD8A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "28FF26AA4EE388B8"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "38204CF2131D4254"
+				item: "farmersrespite:strong_hot_cocoa"
+				type: "item"
+			}]
+			x: 25.0d
+			y: -25.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "7E734AE4218066EC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "347AC36440666397"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "4260C49CB88E7154"
+				item: "farmersrespite:strong_melon_juice"
+				type: "item"
+			}]
+			x: 2.5d
+			y: -27.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "2478351A7B2D9D19"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6AFD8EC3FC5F0C51"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "0434F1FD5B6773E5"
+				item: "farmersrespite:strong_purulent_tea"
+				type: "item"
+			}]
+			x: 5.0d
+			y: -27.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "7A9FD2F11EB0C3C5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "63C268BC18A32EB0"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "247086B29D35722F"
+				item: "farmersrespite:strong_rose_hip_tea"
+				type: "item"
+			}]
+			x: 7.5d
+			y: -27.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "0BE1767A34652DCD"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7FCFD50BACDE89AD"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "09882B9621845427"
+				item: "farmersrespite:strong_yellow_tea"
+				type: "item"
+			}]
+			x: 10.0d
+			y: -27.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "7CDCE2BD8661198D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1C1C57F676C707DE"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "4BEF10B70F7F7BFB"
+				item: "farmersrespite:tea_curry"
+				type: "item"
+			}]
+			x: 12.5d
+			y: -27.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "68D5050DCADAA68E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "757BE2E70D148083"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "328562623DF71EAB"
+				item: "farmersrespite:yellow_tea"
+				type: "item"
+			}]
+			x: 15.0d
+			y: -27.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "6C1E4F3519C9544C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "75FCAFC50AEE3772"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "23F927EC30883338"
+				item: "brewinandchewin:beer"
+				type: "item"
+			}]
+			x: 17.5d
+			y: -27.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "54B45F9FDEB37A9B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4AA21DE84E9FAFBA"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "70810EB046818042"
+				item: "brewinandchewin:vodka"
+				type: "item"
+			}]
+			x: 20.0d
+			y: -27.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "0BC4108ABF701E07"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "253BCD8CC7D2BB33"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "7A935E97049E21A0"
+				item: "brewinandchewin:mead"
+				type: "item"
+			}]
+			x: 22.5d
+			y: -27.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "3E58940DED4E17A1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6DD873ED96997770"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "43AC5C4A9481BEE5"
+				item: "brewinandchewin:rice_wine"
+				type: "item"
+			}]
+			x: 25.0d
+			y: -27.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "4079198F41678D3E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "0644FC521FF46020"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "41E24A7DAC6786D4"
+				item: "brewinandchewin:egg_grog"
+				type: "item"
+			}]
+			x: 2.5d
+			y: -30.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "20D534689AC855E4"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "097A2F1EA914CE4D"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "769C3000E21BBD0F"
+				item: "brewinandchewin:strongroot_ale"
+				type: "item"
+			}]
+			x: 5.0d
+			y: -30.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "32A7431C61249BC1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7EACD7641DDA59EC"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "2510757F0952D669"
+				item: "brewinandchewin:saccharine_rum"
+				type: "item"
+			}]
+			x: 7.5d
+			y: -30.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "4D7879D6CE705148"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "36D9B576C1B5B691"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "13B7C8E4940EE2FB"
+				item: "brewinandchewin:pale_jane"
+				type: "item"
+			}]
+			x: 10.0d
+			y: -30.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "6738BF75C7A3F0D3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "04C21CDD387AA9F2"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "112004DE8C22D662"
+				item: "brewinandchewin:salty_folly"
+				type: "item"
+			}]
+			x: 12.5d
+			y: -30.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "5A242D0447625F0C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2C6BA851C50AD21C"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "38FCF7301CD56150"
+				item: "brewinandchewin:steel_toe_stout"
+				type: "item"
+			}]
+			x: 15.0d
+			y: -30.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "2CD059F04BC1ACA9"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "571C8C2A97D22597"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "34FB41F609334549"
+				item: "brewinandchewin:glittering_grenadine"
+				type: "item"
+			}]
+			x: 17.5d
+			y: -30.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "3EFA6D3467FE7BB0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "3C85202CA3D28E69"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "77E964F5C1C1092F"
+				item: "brewinandchewin:bloody_mary"
+				type: "item"
+			}]
+			x: 20.0d
+			y: -30.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "067D4A2C3B3DD2FA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7E78E69713387F51"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "0602510337E4053F"
+				item: "brewinandchewin:red_rum"
+				type: "item"
+			}]
+			x: 22.5d
+			y: -30.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "5310E4A5FF6DB97D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "40F5D259F2BCF1A1"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "6E9B7180FDF63B08"
+				item: "brewinandchewin:withering_dross"
+				type: "item"
+			}]
+			x: 25.0d
+			y: -30.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "2B5A19AAA9EB3BEE"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2E731DF0493DCFEF"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "2D59E6AC72F639B2"
+				item: "brewinandchewin:kimchi"
+				type: "item"
+			}]
+			x: 2.5d
+			y: -32.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "797216AC754D8209"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "64904A07B15C1B78"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "0C7CF538CBDAF7A5"
+				item: "brewinandchewin:jerky"
+				type: "item"
+			}]
+			x: 5.0d
+			y: -32.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "0372789DEC23DBB0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "08CE9EE7D10787F9"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "1161D2B50E8A73F0"
+				item: "brewinandchewin:pickled_pickles"
+				type: "item"
+			}]
+			x: 7.5d
+			y: -32.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "332FBE24BDCD38B1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4A08981E096CDDBA"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "0712F00A516D78AD"
+				item: "brewinandchewin:kippers"
+				type: "item"
+			}]
+			x: 10.0d
+			y: -32.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "74F31D2C22879948"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "18CEE4530D97E97A"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "5B11493F1E05066B"
+				item: "brewinandchewin:cocoa_fudge"
+				type: "item"
+			}]
+			x: 12.5d
+			y: -32.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "36C82559AB47249F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "46C8A6A589987845"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "3B25BD28C76C8B3C"
+				item: "brewinandchewin:vegetable_omelet"
+				type: "item"
+			}]
+			x: 15.0d
+			y: -32.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "144D3EBDB4716F2F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "541C5EBAD9D8EAA8"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "6E03F6C17DC586F0"
+				item: "brewinandchewin:cheesy_pasta"
+				type: "item"
+			}]
+			x: 17.5d
+			y: -32.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "1A467646F26A0FD5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5511A47FB8430B00"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "26F17A39C3509336"
+				item: "brewinandchewin:creamy_onion_soup"
+				type: "item"
+			}]
+			x: 20.0d
+			y: -32.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "424B26D1FBDA3C9C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "07583E352FFC648C"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "56BA5A205E656CAD"
+				item: "brewinandchewin:horror_lasagna"
+				type: "item"
+			}]
+			x: 22.5d
+			y: -32.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "5CDEA132A06BDF12"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1A514C15734D9723"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "726BB6A46FD2AE70"
+				item: "brewinandchewin:scarlet_cheese_wedge"
+				type: "item"
+			}]
+			x: 25.0d
+			y: -32.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "5BEE5DF4DD93F53A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "68324437BFF03360"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "1090F21E5BA57325"
+				item: "brewinandchewin:pizza_slice"
+				type: "item"
+			}]
+			x: 2.5d
+			y: -35.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "2F732EA532302B56"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "3AFE61CCCC605523"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "597F36FB9824B13F"
+				item: "brewinandchewin:fiery_fondue"
+				type: "item"
+			}]
+			x: 5.0d
+			y: -35.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "2FF0CC788DD67B21"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "299EFF2101013087"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "1BB0CD699A4F87F5"
+				item: "brewinandchewin:ham_and_cheese_sandwich"
+				type: "item"
+			}]
+			x: 7.5d
+			y: -35.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "1E83CF539604F62E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4EC7B612AB086085"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "018B6DD65D169739"
+				item: "brewinandchewin:quiche_slice"
+				type: "item"
+			}]
+			x: 10.0d
+			y: -35.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "52094825AE9C3B26"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "440E9F5E20D3F82C"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "047D1538FF40F3C1"
+				item: "brewinandchewin:sweet_berry_jam"
+				type: "item"
+			}]
+			x: 12.5d
+			y: -35.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "13725CB77AB775CE"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "587F65EB745FAD2F"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "1C44A3CAA91778C6"
+				item: "brewinandchewin:glow_berry_marmalade"
+				type: "item"
+			}]
+			x: 15.0d
+			y: -35.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "14E55E725BC81CF1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "0386FA1FD77F5482"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "5569DD0114AA4396"
+				item: "brewinandchewin:apple_jelly"
+				type: "item"
+			}]
+			x: 17.5d
+			y: -35.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "5C7EE9D9CE18A5AE"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "55B22DB6BC1706D5"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "21BB581E35D56F33"
+				item: "brewinandchewin:dread_nog"
+				type: "item"
+			}]
+			x: 20.0d
+			y: -35.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "4FFFA92C8D5966CF"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "62DBB345E69F10A6"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "4BEE832218A1C472"
+				item: "brewinandchewin:kombucha"
+				type: "item"
+			}]
+			x: 22.5d
+			y: -35.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "20ABBED8FA9AEB08"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4931635601C2AE47"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "4613550F36F9933A"
+				item: "aquaculture:fish_fillet_raw"
+				type: "item"
+			}]
+			x: 25.0d
+			y: -35.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "08D3C3D55A08F016"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "39B852BE19EF7517"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "7342C65C9E877274"
+				item: "aquaculture:fish_fillet_cooked"
+				type: "item"
+			}]
+			x: 2.5d
+			y: -37.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "29ABCBA1D7B66130"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "320E5A66FB9B20E7"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "1CBBBBD7E87BED25"
+				item: "aquaculture:turtle_soup"
+				type: "item"
+			}]
+			x: 5.0d
+			y: -37.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "43F31A80158C3425"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "21BB3AEC34F6B3CF"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "2A8F889CAB0A4F23"
+				item: "aquaculture:sushi"
+				type: "item"
+			}]
+			x: 7.5d
+			y: -37.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "2DADD68C18E532D1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7AA30A526EBC430D"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "19C34CC517201A1F"
+				item: "aquaculture:atlantic_cod"
+				type: "item"
+			}]
+			x: 10.0d
+			y: -37.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "5C44FC4CBE5FCD8D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "429957595484DC4B"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "51D0E99B973F6D5B"
+				item: "aquaculture:blackfish"
+				type: "item"
+			}]
+			x: 12.5d
+			y: -37.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "4A0592985E464709"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "67BC079BAC0EE2B6"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "17A1F8DC78BEE44D"
+				item: "aquaculture:pacific_halibut"
+				type: "item"
+			}]
+			x: 15.0d
+			y: -37.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "57C2A230C0689A54"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "66C57DD50F1FA13C"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "20452BB2717B31AE"
+				item: "aquaculture:atlantic_halibut"
+				type: "item"
+			}]
+			x: 17.5d
+			y: -37.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "07378D534DD80E0B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "3B664F667987C640"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "5B3C61EF9B38C68F"
+				item: "aquaculture:atlantic_herring"
+				type: "item"
+			}]
+			x: 20.0d
+			y: -37.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "113D145F7E2BCE50"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "0851233F1C97B5A5"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "21F6C01DCB48BAC0"
+				item: "aquaculture:pink_salmon"
+				type: "item"
+			}]
+			x: 22.5d
+			y: -37.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "05E00A2C780BC539"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "41AE21F696DB2BAF"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "42B34D9295F91DBD"
+				item: "aquaculture:pollock"
+				type: "item"
+			}]
+			x: 25.0d
+			y: -37.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "47E3A89714C652CA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "0EF22EB4D64084BC"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "270E8DFA0AD1D1A5"
+				item: "aquaculture:bayad"
+				type: "item"
+			}]
+			x: 2.5d
+			y: -40.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "593B316E4C60F29E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6BF25BD4FF4F7911"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "7E21A8D5C4600E85"
+				item: "aquaculture:boulti"
+				type: "item"
+			}]
+			x: 5.0d
+			y: -40.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "6039416D1D2BCD3F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "521A50AC9D2DD733"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "0B2805B76D1D4EA9"
+				item: "aquaculture:capitaine"
+				type: "item"
+			}]
+			x: 7.5d
+			y: -40.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "33A66382A4E77EF3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "527B6355D347BC22"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "6ECF2C1E1701B2FA"
+				item: "aquaculture:synodontis"
+				type: "item"
+			}]
+			x: 10.0d
+			y: -40.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "2F44D6167EF18CE9"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5A3246F9B270B754"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "3F3ED2094AB7216C"
+				item: "aquaculture:smallmouth_bass"
+				type: "item"
+			}]
+			x: 12.5d
+			y: -40.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "5D85F42EE2F6EAD2"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7C497F9A816A4617"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "12A36C4F863DCE68"
+				item: "aquaculture:bluegill"
+				type: "item"
+			}]
+			x: 15.0d
+			y: -40.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "5B87C1B6FBA44473"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4BBD7507B07C7F46"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "4BF9540EA1F02AC0"
+				item: "aquaculture:brown_trout"
+				type: "item"
+			}]
+			x: 17.5d
+			y: -40.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "2834B041A70A7161"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5A98E2EEF2E75001"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "3512367755BB4197"
+				item: "aquaculture:carp"
+				type: "item"
+			}]
+			x: 20.0d
+			y: -40.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "7F737638F51D7412"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6E4D1354094AA5C9"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "0F2CC98839FFF2AA"
+				item: "aquaculture:catfish"
+				type: "item"
+			}]
+			x: 22.5d
+			y: -40.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "574B9F29A66A3753"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2EF346874F1FC8D4"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "2A78C1F8AD312165"
+				item: "aquaculture:gar"
+				type: "item"
+			}]
+			x: 25.0d
+			y: -40.0d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "03E28F89EB110DCA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "309097CD9E684F5D"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "522E8B4D48D8C4C9"
+				item: {
+					Count: 1
+					id: "aquaculture:minnow"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 2.5d
+			y: -42.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "664752E2555E90CA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5971D73E894E99D6"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "6649C8425B6F2C22"
+				item: "aquaculture:muskellunge"
+				type: "item"
+			}]
+			x: 5.0d
+			y: -42.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "6302073DABF83578"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4E1D4778BB3B900F"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "6DE606A765D2C19C"
+				item: "aquaculture:perch"
+				type: "item"
+			}]
+			x: 7.5d
+			y: -42.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "60B0EEB9BF8C377E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "57DBC73B41E38627"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "30258282CC660AED"
+				item: "aquaculture:arapaima"
+				type: "item"
+			}]
+			x: 10.0d
+			y: -42.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "0AB9B4548A2B9DDE"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5A11A10063FCB4AA"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "29DE29B988F0715D"
+				item: "aquaculture:piranha"
+				type: "item"
+			}]
+			x: 12.5d
+			y: -42.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "7D3A2C821293014D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1EAFE2A257AC6181"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "7D83FB4069237D4C"
+				item: "aquaculture:tambaqui"
+				type: "item"
+			}]
+			x: 15.0d
+			y: -42.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "112D119DAC016ACD"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7747D224282D9B0F"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "54A4672558EC638C"
+				item: "aquaculture:brown_shrooma"
+				type: "item"
+			}]
+			x: 17.5d
+			y: -42.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "7518898A367D46C1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "0C8A17BA7753EA64"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "3475F4E16D1C2838"
+				item: "aquaculture:red_shrooma"
+				type: "item"
+			}]
+			x: 20.0d
+			y: -42.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "406035108322481C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "0AAAE959EB21B815"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "7ED840BFC29F7AEB"
+				item: "aquaculture:jellyfish"
+				type: "item"
+			}]
+			x: 22.5d
+			y: -42.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "235385883DE6FB21"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "36FDE1047DC2D9DE"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "29775BBEABABA071"
+				item: "aquaculture:red_grouper"
+				type: "item"
+			}]
+			x: 25.0d
+			y: -42.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "2EF0B0761C16FFBB"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1990C21CF712D4DA"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "62BBD2C8DC9087D3"
+				item: "aquaculture:tuna"
+				type: "item"
+			}]
+			x: 12.5d
+			y: -44.5d
+		}
+		{
+			dependencies: ["6434F9CFF4AF3573"]
+			id: "728A32310057B7AC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "311D9CD2F0F5F625"
+				item: "kubejs:goblin_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "3C25BF9A04EDCD03"
+				item: "aquaculture:goldfish"
+				type: "item"
+			}]
+			x: 15.0d
+			y: -44.5d
+		}
+		{
+			dependencies: [
+				"7EF22A981F046C1D"
+				"696DC099B0261017"
+				"02F925849AFF75D0"
+				"4D4883BDDD314C58"
+				"7A89CE30BBF96065"
+				"39C8258FDA718214"
+				"1BE3C8093F43A2A6"
+				"0C62D8B470EFF28D"
+				"1A03B2F66BE556C4"
+				"08405EB32D78EF1A"
+				"43C49B45EFD9E1E1"
+				"1D7B00003F475701"
+				"0418103C3C5C423D"
+				"16F86D2792307466"
+				"74AB9CAE1ABBE8CF"
+				"76132AB02A65B14C"
+				"0E51443ADB9794DA"
+				"279296E580ED9971"
+				"14E0AC09CC114981"
+				"114C357CDC8B6076"
+				"67B33ECC62CB83E1"
+				"3E2522EFA4E98396"
+				"79BD3055AF98755A"
+				"0A64BD9173430DEA"
+				"7E69EC6EFDD431D5"
+				"1254DF002DB0B81F"
+				"6F3AE8638EF85CA2"
+				"229FBB247FEAC6AB"
+				"1B56010CDDA9BB27"
+				"4CE6765AFACFA64C"
+				"6C37A475BF77F720"
+				"46C32861090FFBDC"
+				"4184065328FEDDB4"
+				"75D2788CD95736A6"
+				"125B0B31D89D34FA"
+				"4A4D3F3C1C5D564A"
+				"04A3BC6365808026"
+				"6AF3C36ACA866ED2"
+				"000EF5231B6B8D3B"
+				"0C1A1907CFE36FF1"
+				"1A9765429AA6A72C"
+				"770ED8B8FA3F1AFC"
+				"61F8537A53BC059F"
+				"3260D9DBEC3A85DE"
+				"673721C71F1FBEFB"
+				"23D6FE76D37115FA"
+				"10C544C24A4EB8C0"
+				"2888BCEF4ED8D442"
+				"07BBAC26399DDA27"
+				"00A180A645B5C5EF"
+				"64EA7215BDCC9D14"
+				"4BD7E4598C104F95"
+				"7C33E797E2BF9ED7"
+				"787B3365AFA70E49"
+				"0B0BBC3C3EE3EF63"
+				"1C84CDB158CB1792"
+				"01E06F3276EA6941"
+				"5C04C134E663A2E4"
+				"3745E218BB397B77"
+				"1327B0D11AA10EE1"
+				"5E1F23C78ED46239"
+				"38A4D47F5F07BAF2"
+				"2491F0E2C20D6FB2"
+				"0F42B6AA995E6216"
+				"6A686241EEECF592"
+				"760945B63563F2EB"
+				"14157C3139B9BCF4"
+				"7C5BB96CE1E89226"
+				"78936C1D6DA9BE13"
+				"2DB4AE851F972AA0"
+				"153D742C57668FA9"
+				"0B9BBFE9EFDE3C8B"
+				"79943FA2BEEB7B61"
+				"415D1FA90B6E2A31"
+				"5F817A1FB7D2F0C2"
+				"13CE36E809CC4B3D"
+				"3C4301F12D0F7D22"
+				"0FF673A6D8F0A515"
+				"47B6CC12C24233B3"
+				"33D0BEE00BA96915"
+				"72CE84059EA3507C"
+				"5B678FE08935E382"
+				"2289555F78932618"
+				"703C55C886182DD2"
+				"1F990F0C68A28949"
+				"5FAA638F5687265A"
+				"2A8BE4B645AA5ECF"
+				"559816CBDED9A9A6"
+				"3761EE17F806BB58"
+				"2C72C09D5DA54431"
+				"1DDA6F893C8AB771"
+				"4EFDD666F475EFEB"
+				"159166A1F34591C5"
+				"21F7134AF35E5FBD"
+				"0367B5EB8CA6EDA2"
+				"2429F0BFD8A47778"
+				"234C96AEFF834386"
+				"1C5E15B6C6181568"
+				"178C8D897D9E4A07"
+				"3A27BB2F3BD8480C"
+				"39B1C2DD5B42AA50"
+				"091E24AABF413C5C"
+				"66551B16922C989B"
+				"1F6EBF4A4B0ECC0F"
+				"5B5DF19ABA1E3F6D"
+				"345CB71B9885F39A"
+				"15CCA8E978608BA0"
+				"4A0FE46779D6A758"
+				"1E93E0F1DF84DCDD"
+				"0DC1926B1E5ECD8A"
+				"7E734AE4218066EC"
+				"2478351A7B2D9D19"
+				"7A9FD2F11EB0C3C5"
+				"0BE1767A34652DCD"
+				"7CDCE2BD8661198D"
+				"68D5050DCADAA68E"
+				"6C1E4F3519C9544C"
+				"54B45F9FDEB37A9B"
+				"0BC4108ABF701E07"
+				"3E58940DED4E17A1"
+				"4079198F41678D3E"
+				"20D534689AC855E4"
+				"32A7431C61249BC1"
+				"4D7879D6CE705148"
+				"6738BF75C7A3F0D3"
+				"5A242D0447625F0C"
+				"2CD059F04BC1ACA9"
+				"3EFA6D3467FE7BB0"
+				"067D4A2C3B3DD2FA"
+				"5310E4A5FF6DB97D"
+				"2B5A19AAA9EB3BEE"
+				"797216AC754D8209"
+				"0372789DEC23DBB0"
+				"332FBE24BDCD38B1"
+				"74F31D2C22879948"
+				"36C82559AB47249F"
+				"144D3EBDB4716F2F"
+				"1A467646F26A0FD5"
+				"424B26D1FBDA3C9C"
+				"5CDEA132A06BDF12"
+				"5BEE5DF4DD93F53A"
+				"2F732EA532302B56"
+				"2FF0CC788DD67B21"
+				"1E83CF539604F62E"
+				"52094825AE9C3B26"
+				"13725CB77AB775CE"
+				"14E55E725BC81CF1"
+				"5C7EE9D9CE18A5AE"
+				"4FFFA92C8D5966CF"
+				"20ABBED8FA9AEB08"
+				"08D3C3D55A08F016"
+				"29ABCBA1D7B66130"
+				"43F31A80158C3425"
+				"2DADD68C18E532D1"
+				"5C44FC4CBE5FCD8D"
+				"4A0592985E464709"
+				"57C2A230C0689A54"
+				"07378D534DD80E0B"
+				"113D145F7E2BCE50"
+				"05E00A2C780BC539"
+				"47E3A89714C652CA"
+				"593B316E4C60F29E"
+				"6039416D1D2BCD3F"
+				"33A66382A4E77EF3"
+				"2F44D6167EF18CE9"
+				"5D85F42EE2F6EAD2"
+				"5B87C1B6FBA44473"
+				"2834B041A70A7161"
+				"7F737638F51D7412"
+				"574B9F29A66A3753"
+				"03E28F89EB110DCA"
+				"664752E2555E90CA"
+				"6302073DABF83578"
+				"60B0EEB9BF8C377E"
+				"0AB9B4548A2B9DDE"
+				"7D3A2C821293014D"
+				"112D119DAC016ACD"
+				"7518898A367D46C1"
+				"406035108322481C"
+				"235385883DE6FB21"
+				"2EF0B0761C16FFBB"
+				"728A32310057B7AC"
+			]
+			description: ["把图鉴上的每一道菜都做出来之后，灶火才算真正点着了。"]
+			icon: "kubejs:apocalypse_chef_medal"
+			id: "6C74081AB7813FED"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "33A4B0856FACFB12"
+				item: "kubejs:apocalypse_chef_medal"
+				type: "item"
+			}]
+			size: 4.0d
+			tasks: [{
+				id: "0A5876F0102B8FBB"
+				type: "checkmark"
+			}]
+			x: 13.8d
+			y: -47.5d
+		}
+	]
+	title: "美食图鉴"
+}

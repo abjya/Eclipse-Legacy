@@ -1,0 +1,72 @@
+{
+  "entityType": "kubejs:scholar",
+  "bindings": [
+    {
+      "bindingId": "scholar_dialogue_1",
+      "dialogueId": "el:scholar_first",
+      "condition": {
+        "condition": "chronicle_engine:quest_not_started",
+        "questId": "el:scholar_submit"
+      },
+      "priority": 2
+    },
+    {
+      "bindingId": "scholar_dialogue_2",
+      "dialogueId": "el:scholar_second",
+      "condition": {
+        "condition": "chronicle_engine:has_flag",
+        "flag": "scholar_submit_finish"
+      },
+      "priority": 1
+    },
+    {
+      "bindingId": "scholar_dialogue_3",
+      "dialogueId": "el:scholar_third",
+      "condition": {
+        "condition": "chronicle_engine:quest_accepted",
+        "questId": "el:scholar_talk"
+      },
+      "priority": 3
+    },
+    {
+      "bindingId": "scholar_dialogue_4",
+      "dialogueId": "el:scholar_fourth",
+      "condition": {
+        "condition": "chronicle_engine:has_flag",
+        "flag": "scholar_nether_started"
+      },
+      "priority": 100
+    },
+    {
+      "bindingId": "scholar_shop_after_nether",
+      "dialogueId": "el:scholar_shop",
+      "condition": {
+        "condition": "chronicle_engine:has_flag",
+        "flag": "scholar_nether_finished"
+      },
+      "priority": 110
+    },
+    {
+      "bindingId": "scholar_shop",
+      "dialogueId": "el:scholar_shop",
+      "condition": {
+        "condition": "chronicle_engine:and",
+        "conditions": [
+          {
+            "condition": "chronicle_engine:has_flag",
+            "flag": "scholar_all_finished"
+          },
+          {
+            "condition": "chronicle_engine:quest_not_started",
+            "questId": "el:scholar_nether"
+          }
+        ]
+      },
+      "priority": 90
+    }
+  ],
+  "cancelVanillaInteract": true,
+  "dialogueDistance": 4,
+  "shouldLookAtPlayer": true,
+  "shouldStopMoving": true
+}

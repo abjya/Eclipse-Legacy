@@ -1,0 +1,9 @@
+renderWaistLantern = true
+enablePhysics = true
+bounciness = 0.75
+leftSide = false
+backLantern = true
+shaderOffhandOverride = true
+renderDiagnosticLog = false
+waistRenderableItems = []
+

@@ -1,0 +1,171 @@
+{
+  "shopId": "el:bard_shop",
+  "displayName": {
+    "mode": "literal",
+    "value": "流浪所闻"
+  },
+  "description": {
+    "mode": "literal",
+    "value": "这里售卖琴师在诸界游历用到的奇妙道具。"
+  },
+  "openCondition": {
+    "condition": "chronicle_engine:always"
+  },
+  "categories": [
+    {
+      "categoryId": "alexscaves",
+      "displayName": {
+        "mode": "literal",
+        "value": "alex的洞穴"
+      },
+      "sortOrder": 0,
+      "formatting": "WHITE"
+    }
+  ],
+  "entries": {
+    "ysdx": {
+      "entryId": "ysdx",
+      "displayName": {
+        "mode": "literal",
+        "value": "原始洞穴"
+      },
+      "costs": [
+        {
+          "type": "item",
+          "itemId": "kubejs:goblin_coin",
+          "count": 60
+        },
+        {
+          "type": "item",
+          "itemId": "gobber2:gobber2_ingot_nether",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "itemId": "minecraft:chicken",
+          "count": 24
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "itemId": "alex_caves_dimensions:primordial_caves_key",
+          "count": 1
+        }
+      ],
+      "category": "alexscaves",
+      "visibleCondition": {
+        "condition": "chronicle_engine:always"
+      },
+      "sortOrder": 0
+    },
+    "yjkg": {
+      "entryId": "yjkg",
+      "displayName": {
+        "mode": "literal",
+        "value": "异寂空谷"
+      },
+      "costs": [
+        {
+          "type": "item",
+          "itemId": "kubejs:goblin_coin",
+          "count": 60
+        },
+        {
+          "type": "item",
+          "itemId": "gobber2:gobber2_ingot_nether",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "itemId": "cataclysm:void_jaw",
+          "count": 42
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "itemId": "alex_caves_dimensions:forlorn_hollows_key",
+          "count": 1
+        }
+      ],
+      "category": "alexscaves",
+      "visibleCondition": {
+        "condition": "chronicle_engine:always"
+      },
+      "sortOrder": 0
+    },
+    "candy_cavity": {
+      "entryId": "candy_cavity",
+      "displayName": {
+        "mode": "literal",
+        "value": "糖果龋洞"
+      },
+      "costs": [
+        {
+          "type": "item",
+          "itemId": "kubejs:goblin_coin",
+          "count": 60
+        },
+        {
+          "type": "item",
+          "itemId": "gobber2:gobber2_ingot_nether",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "itemId": "born_in_chaos_v1:holiday_candy",
+          "count": 10
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "itemId": "alex_caves_dimensions:candy_cavity_key",
+          "count": 1
+        }
+      ],
+      "category": "alexscaves",
+      "visibleCondition": {
+        "condition": "chronicle_engine:always"
+      },
+      "sortOrder": 2
+    },
+    "magnetic_caves": {
+      "entryId": "magnetic_caves",
+      "displayName": {
+        "mode": "literal",
+        "value": "磁场洞穴"
+      },
+      "costs": [
+        {
+          "type": "item",
+          "itemId": "kubejs:goblin_coin",
+          "count": 60
+        },
+        {
+          "type": "item",
+          "itemId": "gobber2:gobber2_ingot_nether",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "itemId": "moonstone:magnet",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "itemId": "alex_caves_dimensions:magnetic_caves_key",
+          "count": 1
+        }
+      ],
+      "category": "alexscaves",
+      "visibleCondition": {
+        "condition": "chronicle_engine:always"
+      },
+      "sortOrder": 3
+    }
+  }
+}

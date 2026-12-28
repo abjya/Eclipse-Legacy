@@ -1,0 +1,6 @@
+
+[teams]
+	#Maximum number of teams a single player can create.
+	#Range: 0 ~ 64
+	maxOwnedTeamsPerPlayer = 2
+

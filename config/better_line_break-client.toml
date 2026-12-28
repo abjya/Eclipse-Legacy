@@ -1,0 +1,4 @@
+#The algorithm used for line breaks
+#Allowed Values: VANILLA, NON_ASCII, PHRASE
+"Line Break Algorithm" = "NON_ASCII"
+

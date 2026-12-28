@@ -1,0 +1,81 @@
+[*]
+background:          color:#0C0A13
+extra_quest_shapes:  diamond, pentagon, hexagon, octagon, heart, gear
+selected_chapter_highlight_1: #60000000
+selected_chapter_highlight_2: #28000000
+
+text_color:          #C6C2D4
+hover_text_color:    #D9B8FF
+disabled_text_color: #5A566A
+
+widget_border:     #2E2A40
+widget_background: #660A0812
+symbol_in:         #9A90B4
+symbol_out:        #403A52
+
+button:                hollow_rectangle:{{widget_border}}
+panel:                 ftbquests:textures/gui/ashen_panel.png
+disabled_button:       hollow_rectangle:{{widget_border}}
+hover_button:          {{button}} + {{widget_background}}; padding=1
+context_menu:          hollow_rectangle:{{widget_border}}; round_edges; padding=1
+scroll_bar_background: {{widget_background}}
+scroll_bar:            {{button}} + {{widget_background}}; padding=1
+container_slot:        {{button}}; padding=-1
+text_box:              part:minecraft:textures/gui/container/enchanting_table.png; pos=0,185,108,19; corner=6
+
+icon:                 none
+check_icon:           builtin
+add_icon:             builtin
+alert_icon:           ftbquests:textures/gui/alert.png
+support_icon:         ftblibrary:textures/icons/support.png
+wiki_icon:            ftbquests:textures/gui/info.png
+wiki_url:             -
+pin_icon_on:          ftbquests:textures/gui/pin.png; color=#D9B8FF
+pin_icon_off:         ftbquests:textures/gui/pin.png; color=#6A6478
+editor_icon_on:       ftbquests:textures/gui/editor.png; color=#D9B8FF
+editor_icon_off:      ftbquests:textures/gui/editor.png; color=#6A6478
+hidden_icon:          ftbquests:textures/gui/hidden.png; color=#6A6478
+link_icon:            ftbquests:textures/gui/link.png; color=#6A6478
+save_icon:            ftbquests:textures/gui/save.png; color=#9A90B4
+settings_icon:        ftbquests:textures/gui/settings.png; color=#9A90B4
+prefs_icon:           ftblibrary:icons/player
+close_icon:           ftbquests:textures/gui/close.png; color=#9A90B4
+emergency_items_icon: ftbquests:textures/gui/emergency_items.png; color=#B08AC0
+guide_icon:           ftbquests:textures/gui/guide.png; color=#C8A8E8
+modpack_icon:         ftbquests:textures/item/book.png; color=#9A90B4
+reward_table_icon:    ftblibrary:icons/money_bag; color=#C8A8E8
+shop_icon:            ftbquests:textures/gui/shop.png; color=#C8A8E8
+collect_rewards_icon: ftbquests:textures/gui/collect_rewards.png; color=#C8A8E8
+lock_icon:            ftbquests:textures/gui/quest_locked.png; color=#6A6478
+delete_icon:          ftblibrary:icons/remove
+reload_icon:          ftblibrary:icons/refresh; color=#9A90B4
+download_icon:        ftblibrary:icons/down; color=#9A90B4
+edit_icon:            ftblibrary:icons/settings; color=#9A90B4
+move_up_icon:         ftblibrary:icons/up; color=#9A90B4
+move_down_icon:       ftblibrary:icons/down; color=#9A90B4
+left_arrow:           ftblibrary:icons/left; color=#9A90B4
+right_arrow:          ftblibrary:icons/right; color=#9A90B4
+
+full_screen_quest:                  0
+tasks_text_color:                   #9A8FC0
+rewards_text_color:                 #C8A8E8
+quest_view_background:              ftbquests:textures/gui/ashen_panel.png
+quest_view_border:                  {{widget_border}}
+quest_view_title:                   #A29AB8
+quest_completed_color:              #C8A08CC8
+quest_started_color:                #C8D0A0F0
+quest_not_started_color:            #96BAB6C8
+quest_locked_color:                 #FF4A4658
+dependency_line_texture:            ftbquests:textures/gui/dependency.png
+dependency_line_completed_color:    #8A72A8
+dependency_line_uncompleted_color:  #4A4658
+dependency_line_requires_color:     #6A5A8A
+dependency_line_required_for_color: #5A5A7A
+dependency_line_selected_speed:     1.0
+dependency_line_unselected_speed:   0.0
+dependency_line_thickness:          0.17
+quest_spacing:                      1.0
+pinned_quest_size:                  0.75
+
+checkmark_task_active:   ftblibrary:icons/accept; color=#8A72A8
+checkmark_task_inactive: ftblibrary:icons/accept_gray; color=#4A4658

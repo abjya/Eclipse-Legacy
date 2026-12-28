@@ -1,0 +1,62 @@
+{
+  "id": "el:scholar_gauntlet",
+  "category": "main",
+  "displayName": {
+    "mode": "literal",
+    "value": "交出护手"
+  },
+  "description": {
+    "mode": "literal"
+  },
+  "sortOrder": 0,
+  "repeatable": false,
+  "teamSync": false,
+  "mode": "SIMPLE",
+  "initialPhaseId": "offer",
+  "unlockConditions": [
+    {
+      "condition": "chronicle_engine:has_flag",
+      "flag": "scholar_all_finished"
+    }
+  ],
+  "flagsToSetOnComplete": [
+    "scholar_gauntlet_done"
+  ],
+  "phases": [
+    {
+      "phaseId": "offer",
+      "displayName": {
+        "mode": "literal",
+        "value": "提交物品"
+      },
+      "description": {
+        "mode": "literal"
+      },
+      "story": {
+        "mode": "literal",
+        "value": "学者说，下界的事，得先看看你从蚀日里带回来的东西。\n把守卫的护手交给他。"
+      },
+      "objectives": [
+        {
+          "type": "OFFER",
+          "targetId": "cataclysm:gauntlet_of_guard",
+          "requiredCount": 1,
+          "displayText": {
+            "mode": "literal",
+            "value": "1 个 守卫护手"
+          },
+          "hidden": false,
+          "optional": false
+        }
+      ],
+      "transitions": [
+        {
+          "targetPhaseId": "",
+          "condition": {
+            "condition": "chronicle_engine:always"
+          }
+        }
+      ]
+    }
+  ]
+}

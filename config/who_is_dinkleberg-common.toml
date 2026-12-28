@@ -1,0 +1,10 @@
+
+[general]
+	#Mod state: active, half_silent, or full_silent. The default active mode enables the attribution logic.
+	silenceMode = "active"
+	#Radius used when no cached attacking player can be found.
+	#Range: 0 ~ 1024
+	playerSearchRadius = 2
+	#Entity type IDs that must never receive player death attribution.
+	entityBlacklist = []
+

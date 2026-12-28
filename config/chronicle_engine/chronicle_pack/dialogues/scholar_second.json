@@ -1,0 +1,36 @@
+{
+  "id": "el:scholar_second",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "不知名的学者"
+  },
+  "startNodeId": "root",
+  "allowEscClose": true,
+  "nodes": [
+    {
+      "nodeId": "root",
+      "text": {
+        "mode": "literal",
+        "value": "果然是它。\n等会儿再来找我吧，我来解析一下它。"
+      },
+      "choices": [
+        {
+          "choiceId": "close",
+          "text": {
+            "mode": "literal",
+            "value": "好的"
+          },
+          "actions": [
+            {
+              "type": "close"
+            },
+            {
+              "type": "start_quest",
+              "questId": "el:scholar_talk"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

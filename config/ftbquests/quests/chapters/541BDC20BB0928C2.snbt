@@ -1,0 +1,1134 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "541BDC20BB0928C2"
+	group: "5131743F3E98F5BB"
+	id: "541BDC20BB0928C2"
+	order_index: 5
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["50ED4B4FA2A9C707"]
+			description: [
+				"本包的精致存储对于64k磁盘的制作作了专门简化处理。"
+				"{@pagebreak}"
+				"说到底你只是对那些技术有点兴趣的普通人..."
+				"因此不一定能完全复现文明社会的工业，只能说勉强满足需求就好。"
+			]
+			id: "22499DD266A08103"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4C087CD54C5BA2AF"
+				item: "refinedstorage:16k_storage_disk"
+				type: "item"
+			}]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "其实没有工业元素"
+			tasks: [
+				{
+					id: "5EE4EB7364BC7085"
+					item: "mekanism:ingot_lead"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "18D185202D0CBFEB"
+					item: "mekanism:ingot_tin"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "48B07C30348F7AA0"
+					item: "mekanism:ingot_osmium"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "5636EEC672B1D675"
+					item: "mekanism:ingot_uranium"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "18E939FBC60628DD"
+					item: "refinedstorage:silicon"
+					type: "item"
+				}
+			]
+			title: "工业基础"
+			x: 0.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["22499DD266A08103"]
+			description: [
+				"所有枪械已经移到单独的「枪械」章节。"
+				"按四个梯队分类，方便按阶段挑选。"
+			]
+			id: "2111A3DCDA591B49"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "157951C71D8ECA56"
+				title: "枪械图鉴"
+				type: "checkmark"
+			}]
+			title: "枪械图鉴"
+			x: 5.5d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"22499DD266A08103"
+				"3F94676B197A69D6"
+			]
+			description: ["基于根源和戈伯材料可以制作出有效对抗影蚀生物的护具。"]
+			id: "16AFACFFB1CEAA9E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "635E62B478A02F69"
+				type: "xp"
+				xp: 200
+			}]
+			subtitle: "基础"
+			tasks: [
+				{
+					id: "5AE1B7EE522B0624"
+					item: {
+						Count: 1
+						id: "gobber2:gobber2_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1CF4EBDF1114F56A"
+					item: {
+						Count: 1
+						id: "gobber2:gobber2_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5B74CCFA31681A0A"
+					item: {
+						Count: 1
+						id: "gobber2:gobber2_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "407D31B349489A1F"
+					item: {
+						Count: 1
+						id: "gobber2:gobber2_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "戈伯装备"
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["16AFACFFB1CEAA9E"]
+			id: "1FCD8DEC4BEFF8A0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7CB8A6C16AB1FB7E"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [
+				{
+					id: "0B58FD4FE6DE250E"
+					item: {
+						Count: 1
+						id: "born_in_chaos_v1:nightmare_mantleofthe_night_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7364A06E21CB2CE3"
+					item: {
+						Count: 1
+						id: "born_in_chaos_v1:nightmare_mantleofthe_night_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4312FC2425F2028C"
+					item: {
+						Count: 1
+						id: "born_in_chaos_v1:nightmare_mantleofthe_night_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "53AE268093EB06EE"
+					item: {
+						Count: 1
+						id: "born_in_chaos_v1:nightmare_mantleofthe_night_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "梦魇"
+			x: 5.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1FCD8DEC4BEFF8A0"]
+			id: "74D18413ED52D75A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "0468C66998A2BFCD"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [
+				{
+					id: "0B2992411D1A0254"
+					item: {
+						Count: 1
+						id: "born_in_chaos_v1:dark_metal_armor_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "30815AE84488FB97"
+					item: {
+						Count: 1
+						id: "born_in_chaos_v1:dark_metal_armor_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6219ECEC8A9532C2"
+					item: {
+						Count: 1
+						id: "born_in_chaos_v1:dark_metal_armor_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5FF3582537B8707F"
+					item: {
+						Count: 1
+						id: "born_in_chaos_v1:dark_metal_armor_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			x: 8.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["16AFACFFB1CEAA9E"]
+			id: "714FAD10B8A11096"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "01B00222315ABD1F"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [
+				{
+					id: "3A16CE3E491C5C5B"
+					item: {
+						Count: 1
+						id: "terramity:ruby_armor_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "474FFE3B463CEF45"
+					item: {
+						Count: 1
+						id: "terramity:ruby_armor_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "389C1EB0A070AF42"
+					item: {
+						Count: 1
+						id: "terramity:ruby_armor_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3CA4C456FD467F14"
+					item: {
+						Count: 1
+						id: "terramity:ruby_armor_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "红宝石"
+			x: 5.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["714FAD10B8A11096"]
+			id: "666FDD9D05B2932C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5E894E3C280F5C1B"
+				type: "xp"
+				xp: 200
+			}]
+			subtitle: "你猜为什么我和腾炎套不是同级"
+			tasks: [
+				{
+					id: "4036F0EDD80EEEA3"
+					item: {
+						Count: 1
+						id: "hadean_breathe:enforcer_hood"
+						tag: {
+							Damage: 0
+							demonTime: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "436CA6434D905E00"
+					item: {
+						Count: 1
+						id: "hadean_breathe:enforcer_chestplate"
+						tag: {
+							Damage: 0
+							demonTime: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "53FEAA388751F699"
+					item: {
+						Count: 1
+						id: "hadean_breathe:enforcer_leggings"
+						tag: {
+							Damage: 0
+							demonTime: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4019499B7E63BE7D"
+					item: {
+						Count: 1
+						id: "hadean_breathe:enforcer_boots"
+						tag: {
+							Damage: 0
+							demonTime: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			x: 8.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"714FAD10B8A11096"
+				"1FCD8DEC4BEFF8A0"
+			]
+			dependency_requirement: "one_completed"
+			id: "17E6CBE6B8C38C9C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "366030B6F73C375B"
+				type: "xp"
+				xp: 200
+			}]
+			subtitle: "两条路线都能做"
+			tasks: [
+				{
+					id: "7E73DF94AA9C59FE"
+					item: "cataclysm:ignitium_helmet"
+					type: "item"
+				}
+				{
+					id: "3B763708A3D19D1B"
+					item: "cataclysm:ignitium_chestplate"
+					type: "item"
+				}
+				{
+					id: "673EE50059BFC8A3"
+					item: "cataclysm:ignitium_leggings"
+					type: "item"
+				}
+				{
+					id: "56AE5BA519B06F26"
+					item: "cataclysm:ignitium_boots"
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["22499DD266A08103"]
+			id: "67A4F1ABB232814E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "55CE28534ABF8834"
+				table_id: 2677460953779279499L
+				type: "random"
+			}]
+			subtitle: "新世纪第一台发电机！"
+			tasks: [{
+				id: "32C89B4EF0FB1E0F"
+				item: "mekanismgenerators:heat_generator"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["67A4F1ABB232814E"]
+			id: "0C02CE0CA3A35C7A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "3A660763C2A327D4"
+				item: "refinedstorage:creative_controller"
+				type: "item"
+			}]
+			subtitle: "一切的开始"
+			tasks: [{
+				id: "2826A18EF06331BC"
+				item: "mekanism:metallurgic_infuser"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0C02CE0CA3A35C7A"]
+			id: "7B1DED4EB5B41C39"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7B8BE55DD980CC25"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "76A5BE25FF223723"
+				item: "mekanismgenerators:solar_generator"
+				type: "item"
+			}]
+			x: -6.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["0C02CE0CA3A35C7A"]
+			id: "0895CE95EE5FB2DB"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1018C8FA17848F84"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "2912D94CCE52C7B4"
+				item: "mekanismgenerators:advanced_solar_generator"
+				type: "item"
+			}]
+			x: -5.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["0C02CE0CA3A35C7A"]
+			id: "3A030A1D9C015065"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2EBA94E6AB6C3D89"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "245EE2903E8BF43E"
+				item: "mekanismgenerators:wind_generator"
+				type: "item"
+			}]
+			x: -4.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["0C02CE0CA3A35C7A"]
+			id: "7CA98E504E032049"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4A442E2F5EC27778"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "2428409351492288"
+				item: "mekanismgenerators:bio_generator"
+				type: "item"
+			}]
+			x: -3.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["0C02CE0CA3A35C7A"]
+			id: "0166869EBD93B9C2"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4A0C47AAB59E932E"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "0E387840B6D07AD0"
+				item: "mekanismgenerators:gas_burning_generator"
+				type: "item"
+			}]
+			x: -2.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["0C02CE0CA3A35C7A"]
+			id: "65F7A1B29E9ADA11"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "683628FA56AC0533"
+				table_id: 2677460953779279499L
+				type: "random"
+			}]
+			subtitle: "更多机器"
+			tasks: [{
+				id: "1752B622F28998FB"
+				item: "mekanism:steel_casing"
+				type: "item"
+			}]
+			x: -6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["65F7A1B29E9ADA11"]
+			id: "763A05A501E8FD81"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "75FB486C8696E85C"
+				table_id: 2677460953779279499L
+				type: "random"
+			}]
+			tasks: [{
+				id: "12C6121BC5D28A5A"
+				item: "mekanism:combiner"
+				type: "item"
+			}]
+			x: -8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0C02CE0CA3A35C7A"]
+			id: "701EF0731EE97E6D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6ECC1D90F2D0C5A6"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "0665E2364541DC53"
+				item: "refinedstorage:64k_storage_part"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["701EF0731EE97E6D"]
+			id: "3A7C2F8F76FFA396"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2A36ADB74BE19189"
+				type: "xp"
+				xp: 200
+			}]
+			subtitle: "套娃合成不是好文明"
+			tasks: [{
+				id: "551C856511889255"
+				item: "refinedstorage:64k_storage_disk"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0C02CE0CA3A35C7A"]
+			id: "560ECE3AA6172E94"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "30D1A06D18F98292"
+				item: "refinedstorage:creative_controller"
+				type: "item"
+			}]
+			subtitle: "这是什么？"
+			tasks: [{
+				id: "41CDF334E9E76947"
+				item: "refinedstorage:grid"
+				type: "item"
+			}]
+			title: "终端"
+			x: -6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["560ECE3AA6172E94"]
+			id: "56279046FFD315E1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "047E89265332CD96"
+				table_id: 2677460953779279499L
+				type: "random"
+			}]
+			subtitle: "有感觉了"
+			tasks: [{
+				id: "7EBAB7A55F248E09"
+				item: "refinedstorage:crafting_grid"
+				type: "item"
+			}]
+			x: -6.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"7CA98E504E032049"
+				"0895CE95EE5FB2DB"
+				"0166869EBD93B9C2"
+				"3A030A1D9C015065"
+				"7B1DED4EB5B41C39"
+			]
+			id: "330C5AA2D26E7E79"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "751C7EC362FDD4B9"
+				type: "xp"
+				xp: 200
+			}]
+			subtitle: "其实没有做的必要"
+			tasks: [{
+				id: "426FF6760CE50515"
+				title: "裂变"
+				type: "checkmark"
+			}]
+			x: -4.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["560ECE3AA6172E94"]
+			id: "06FBB689FAB3773F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "63545CBBA1309BB1"
+				table_id: 2677460953779279499L
+				type: "random"
+			}]
+			tasks: [{
+				id: "78B406EEFA25091B"
+				item: "refinedstorageaddons:wireless_crafting_grid"
+				type: "item"
+			}]
+			x: -8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["06FBB689FAB3773F"]
+			id: "3F01BA62A1BB214B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2E98B66D6D94826D"
+				table_id: 2677460953779279499L
+				type: "random"
+			}]
+			tasks: [{
+				id: "46FD75D9387FBD8E"
+				item: "refinedstorageaddons:creative_wireless_crafting_grid"
+				type: "item"
+			}]
+			x: -8.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["22499DD266A08103"]
+			id: "308F5C1A81CD9A83"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7B9D4D58AE8B44AA"
+				type: "xp"
+				xp: 200
+			}]
+			subtitle: "不精妙背包"
+			tasks: [{
+				id: "798A0CB24B0AAB71"
+				item: {
+					Count: 1
+					id: "ftbfiltersystem:smart_filter"
+					tag: {
+						display: {
+							Name: "{\"italic\":false,\"extra\":[{\"text\":\"\"},{\"text\":\"任意旅行者背包\"}],\"text\":\"\"}"
+						}
+						"ftbfiltersystem:filter": "or(item_tag(travelersbackpack:custom_travelers_backpack))"
+					}
+				}
+				type: "item"
+			}]
+			title: "旅行者背包"
+			x: -2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"22499DD266A08103"
+				"0C02CE0CA3A35C7A"
+			]
+			description: [
+				"利用工业与巫术的交叉技术，你可以为枪械附加新的功能，它们被称为&5巫术组件&r。"
+				"要想做到这一点，你必须先用冶金灌注机制作魔力载体，然后将魔力载体与不同材料合成以获得装有巫术的新载体，如图："
+				"{image:kubejs:textures/images/carrier_intruduction.png width:164 height:71 align:center fit:true}"
+			]
+			id: "1F29F14BCBA34C43"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "3B007CD33427C54D"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "491EC83D62758EFF"
+				item: {
+					Count: 1
+					id: "kubejs:magic_carrier"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: 0.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["1F29F14BCBA34C43"]
+			description: [
+				"子弹命中敌人时，有&625%&r概率对其施加&65&r秒&4蚀痕&r，至多叠加到&62&r层。"
+				"装弹时，有&610%&r概率装弹失败。"
+				"制作材料：娜迦鳞片，影蚀碎片"
+			]
+			icon: {
+				Count: 1
+				id: "kubejs:magic_carrier"
+				tag: {
+					wComponent: ""
+				}
+			}
+			id: "4DF81F833779B1E1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "50A696F55D002CBD"
+				item: "minecraft:raw_iron"
+				type: "item"
+			}]
+			subtitle: "★★"
+			tasks: [{
+				id: "53E56A60628F2093"
+				item: {
+					Count: 1
+					id: "kubejs:magic_carrier"
+					tag: {
+						wComponent: "蚀痕刻印"
+					}
+				}
+				type: "item"
+			}]
+			title: "蚀痕刻印"
+			x: -2.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["1F29F14BCBA34C43"]
+			description: [
+				"自身有至少一个负面效果时，枪械伤害提高&612%&r，每额外拥有一个负面效果，伤害再提高&63%&r。上述效果至多计入&63&r个负面效果。"
+				"手持时，身上每个负面效果会导致自身受到伤害提高&63%&r，无上限。"
+				"制作材料：影蚀嗅腺，影蚀碎片"
+			]
+			icon: {
+				Count: 1
+				id: "kubejs:magic_carrier"
+				tag: {
+					wComponent: ""
+				}
+			}
+			id: "4C676FD7966858E6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "65FA77A8391472EC"
+				table_id: 2677460953779279499L
+				type: "random"
+			}]
+			subtitle: "★★★"
+			tasks: [{
+				id: "097B454379631ABD"
+				item: {
+					Count: 1
+					id: "kubejs:magic_carrier"
+					tag: {
+						wComponent: "苦痛反哺"
+					}
+				}
+				type: "item"
+			}]
+			title: "苦痛反哺"
+			x: -2.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["1F29F14BCBA34C43"]
+			description: [
+				"子弹命中任意敌人时都有&650%&r概率将其身上的所有负面效果复制到距离其100格内最近的非玩家生物身上，并永久使此敌人造成的所有伤害降低&610%&r。"
+				"换弹时，有&620%&r概率使弹药量额外加5或减5，若减少，最低不低于5发弹药。"
+				"制作材料：守卫者魔典，腾炎锭"
+			]
+			id: "7D289BB372CA8269"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0DE2766417AC89D2"
+				table_id: 2677460953779279499L
+				type: "random"
+			}]
+			subtitle: "★★★★"
+			tasks: [{
+				id: "0B4D2C378A2F005B"
+				item: {
+					Count: 1
+					id: "kubejs:magic_carrier"
+					tag: {
+						wComponent: "咒印扩散"
+					}
+				}
+				type: "item"
+			}]
+			title: "咒印扩散"
+			x: -2.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["1F29F14BCBA34C43"]
+			description: [
+				"子弹命中敌人时，有&635%&r概率为自己叠加一层持续&620&r秒的&4祭品&r，至多叠加&620&r层，每层提供&62%&r的全伤害加成和&61%&r的最终伤害加成。"
+				"当层数达到&610&r时，最终伤害降低&610%&r，但获得&640%&r独立的闪避率。"
+				"当层数达到&620&r时，不再降低最终伤害和增加闪避率，而是提高&640%&r受到的伤害，每个负面效果可以降低&610%&r此效果，当降低到1以下时（即减伤，但减伤效果最多减少&680%&r），会增加&6等量&r自身造成的最终伤害。"
+				"制作材料：幼年利维坦桶，固化符文"
+			]
+			id: "2344CB9DE5C74840"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "242ECD04A63810BE"
+				table_id: 2677460953779279499L
+				type: "random"
+			}]
+			subtitle: "★★★★★"
+			tasks: [{
+				id: "12BE0A5AC2373615"
+				item: {
+					Count: 1
+					id: "kubejs:magic_carrier"
+					tag: {
+						wComponent: "暗蚀献祭"
+					}
+				}
+				type: "item"
+			}]
+			title: "暗蚀献祭"
+			x: -2.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["1F29F14BCBA34C43"]
+			description: [
+				"子弹命中目标时，恢复&60.25&r生命值。"
+				"无法瞄准。"
+				"制作材料：焰魔锭，影蚀碎片"
+			]
+			id: "074BA38070809FDC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "70D815036290E6E9"
+				item: "minecraft:raw_iron"
+				type: "item"
+			}]
+			subtitle: "★★"
+			tasks: [{
+				id: "6D11B2520D481AB5"
+				item: {
+					Count: 1
+					id: "kubejs:magic_carrier"
+					tag: {
+						wComponent: "血饮枪膛"
+					}
+				}
+				type: "item"
+			}]
+			title: "血饮枪膛"
+			x: 3.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["1F29F14BCBA34C43"]
+			description: [
+				"子弹命中目标时，恢复&61&r生命值并获得&63&r秒生命恢复I，击杀敌人时，恢复&620&r点生命值。"
+				"子弹命中目标时，若当前生命值低于25%，获得&62&r秒黑暗之力I。"
+				"有&615%&r概率击发失败。"
+				"制作材料：焰魔锭，影蚀碎片"
+			]
+			id: "794881B683A36CB1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "688C1075F7B54333"
+				table_id: 2677460953779279499L
+				type: "random"
+			}]
+			subtitle: "★★★"
+			tasks: [{
+				id: "2530742990564440"
+				item: {
+					Count: 1
+					id: "kubejs:magic_carrier"
+					tag: {
+						wComponent: "殒命回响"
+					}
+				}
+				type: "item"
+			}]
+			title: "殒命回响"
+			x: 3.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["1F29F14BCBA34C43"]
+			description: [
+				"子弹每命中3次，为自己和敌人都叠加&61&r层&62&r秒的黑暗之力，最大三层。"
+				"手持枪械时，通过常规方式恢复的生命值提高&650%&r。"
+				"手持枪械时，若受到使生命值低于40%的伤害，抵消本次伤害并获得&63&r秒抗性提升VI，此效果有&630&r秒冷却。"
+				"生命值大于80%时，造成的伤害降低&680%&r。"
+				"制作材料：板块碎片，潮汐利爪"
+			]
+			id: "6709C637C5BE7065"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "13DEFAC889EB1805"
+				table_id: 2677460953779279499L
+				type: "random"
+			}]
+			subtitle: "★★★★"
+			tasks: [{
+				id: "37E296AF4A8FE563"
+				item: {
+					Count: 1
+					id: "kubejs:magic_carrier"
+					tag: {
+						wComponent: "战意汲取"
+					}
+				}
+				type: "item"
+			}]
+			title: "战意汲取"
+			x: 3.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["1F29F14BCBA34C43"]
+			description: [
+				"每损失1点生命值，提高&60.5&r点造成伤害和&60.2%&r最终伤害。"
+				"所有对你的伤害都会在&62&r秒后为你恢复等同于伤害量&65%&r的生命值，但不超过20点。"
+				"手持枪械时，你可以规避致命伤害，但每次触发都会导致你获得&61&r层持续&630&r秒的虚弱。"
+				"瞄准时造成伤害降低&620%&r。"
+				"制作材料：天启魔核，生命刻蚀板"
+			]
+			id: "2F4D212E3F58ABB3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7BF11CDDA9569AA6"
+				table_id: 2677460953779279499L
+				type: "random"
+			}]
+			subtitle: "★★★★★"
+			tasks: [{
+				id: "49BE2B360C43D2F9"
+				item: {
+					Count: 1
+					id: "kubejs:magic_carrier"
+					tag: {
+						wComponent: "深渊的呼唤......"
+					}
+				}
+				type: "item"
+			}]
+			title: "深渊的呼唤......"
+			x: 3.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["22499DD266A08103"]
+			id: "455F276D09B263F0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4CA591786445F5B4"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "29320AFA3D2DF328"
+				item: "tacz:gun_smith_table"
+				type: "item"
+			}]
+			x: 0.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["22499DD266A08103"]
+			id: "44A7977639EE7EF2"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5BC24F8BBA272110"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "5CED0E2891732E56"
+				item: {
+					Count: 1
+					id: "tacz:workbench_c"
+					tag: {
+						BlockId: "tacz:attachment_workbench"
+					}
+				}
+				type: "item"
+			}]
+			x: 3.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["22499DD266A08103"]
+			id: "752DC2D39792A1FC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4C4F3894F26FA76B"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "08E91F663F4EB542"
+				item: {
+					Count: 1
+					id: "tacz:workbench_a"
+					tag: {
+						BlockId: "tacz:ammo_workbench"
+					}
+				}
+				type: "item"
+			}]
+			x: -2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["1F29F14BCBA34C43"]
+			description: [
+				"使任何枪械变为全自动。"
+				"按下G后重置开火模式，必须再次使用狂风吹拂才能重新变为全自动。"
+				"制作材料：月亮，炽热的太阳风"
+			]
+			id: "5B5836F5609B2FAE"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "56D0E4E445CCC377"
+				item: "minecraft:raw_iron"
+				type: "item"
+			}]
+			subtitle: "★★★★★★"
+			tasks: [{
+				id: "1800D4D337DE7497"
+				item: {
+					Count: 1
+					id: "kubejs:magic_carrier"
+					tag: {
+						wComponent: "血饮枪膛"
+					}
+				}
+				type: "item"
+			}]
+			title: "狂风吹拂"
+			x: 0.5d
+			y: -4.0d
+		}
+	]
+	title: "造点什么"
+}

@@ -1,0 +1,87 @@
+{
+  "id": "el:scholar_fourth",
+  "defaultNpc": {
+    "mode": "literal",
+    "value": "不知名的学者"
+  },
+  "startNodeId": "answer",
+  "allowEscClose": true,
+  "nodes": [
+    {
+      "nodeId": "answer",
+      "text": {
+        "mode": "literal",
+        "value": "你回来了。五处封印已经修复，可事情还没有结束。\n那些封印只是把蚀日灾难暂时按住了。真正的源头，在前文明留下的创世终端里。"
+      },
+      "choices": [
+        {
+          "choiceId": "continue",
+          "text": {
+            "mode": "literal",
+            "value": "创世终端？"
+          },
+          "nextNodeId": "answer2"
+        }
+      ]
+    },
+    {
+      "nodeId": "answer2",
+      "text": {
+        "mode": "literal",
+        "value": "去下界。门已经坏了，不过击杀末影守卫的武器上还沾着它的力量。\n把武器丢在下界戈伯玻璃上，它会替你撕开一条缝。\n如果你不想用武器，也可以试试空手结束那场战斗。很旧的规矩，教会不愿意记。"
+      },
+      "choices": [
+        {
+          "choiceId": "continue",
+          "text": {
+            "mode": "literal",
+            "value": "下界有什么？"
+          },
+          "nextNodeId": "answer3"
+        }
+      ]
+    },
+    {
+      "nodeId": "answer3",
+      "text": {
+        "mode": "literal",
+        "value": "不是封印。那些东西各自因为不同的原因被卷进这场灾难，如今守在那里，像一道道试炼。\n击败它们，才能走到创世终端。至于终端里是什么，你应该已经猜到了。"
+      },
+      "choices": [
+        {
+          "choiceId": "continue",
+          "text": {
+            "mode": "literal",
+            "value": "虚空之眼"
+          },
+          "nextNodeId": "answer4"
+        }
+      ]
+    },
+    {
+      "nodeId": "answer4",
+      "text": {
+        "mode": "literal",
+        "value": "去吧。下界那边，有东西在等你。\n（学者的声音低了下去，像是在自言自语）"
+      },
+      "choices": [
+        {
+          "choiceId": "close",
+          "text": {
+            "mode": "literal",
+            "value": "离开"
+          },
+          "actions": [
+            {
+              "type": "close"
+            },
+            {
+              "type": "notify_interact",
+              "targetId": "kubejs:scholar"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

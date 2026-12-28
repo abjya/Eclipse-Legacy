@@ -1,0 +1,13 @@
+
+[client]
+	#Display Nexus' blood cells
+	MaxAmout = true
+	#Do you want to enable the post rendering system
+	Shader_ = false
+	#在不佩戴噩梦基座的情况下显示噩梦物品的描述
+	showDisplayNightmareTip = false
+	#显示物品的GUI叠加层（发光）
+	ItemGui_ = false
+	#启用模组的自定义模型（对于佩戴在身上可以显示的类型）
+	entityModel = false
+

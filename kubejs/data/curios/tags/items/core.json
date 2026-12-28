@@ -1,0 +1,6 @@
+{
+  "replace": false,
+  "values": [
+    "kubejs:eclipse_core_base"
+  ]
+}

@@ -1,0 +1,3054 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "16CD1144398CD1F3"
+	group: "5131743F3E98F5BB"
+	icon: "moonstone:nightmare_base_start_power"
+	id: "16CD1144398CD1F3"
+	order_index: 4
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [{
+		id: "7F97F216E2739C6D"
+		linked_quest: "7954BF8754C74C31"
+		x: -17.0d
+		y: -9.5d
+	}]
+	quests: [
+		{
+			dependencies: ["50ED4B4FA2A9C707"]
+			description: [
+				"在这个世界上千年的历史中诞生了无数天才。"
+				"几乎可以说，他们的共性是为后人留下了强大的饰物，这些物件或是由巫术炼化而成，或因科技进步诞生，更有甚者和影蚀有着密不可分的关系。由于它们的由来，故统称为“遗物”。"
+				"很不幸，几乎所有的遗物均被影蚀所感染，或许这也是影蚀存在意识的证据之一？"
+				"因为这件事，背负不同影蚀感染类型的人，也只能使用不同的遗物。"
+				"{@pagebreak}"
+				"本章有的遗物可能排列成一条线，但这并不意味着它们有先后关系，也可能只是依赖线重合了。"
+				"建议点击左上角小三角查看真正的依赖关系。"
+				"{image:kubejs:textures/images/xsj.png width:225 height:99 align:center fit:true}"
+				"{@pagebreak}"
+				"所有饰品都有背景介绍，在第二页，第一页为获取方式，有兴趣可以去看第二页欣赏意义不大的文笔。"
+				"遗物章节不包含所有饰品，仅用于制作路线参考，还有大量的饰品可以通过JEI查阅制作。"
+			]
+			id: "0B1BCA70183307FC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "31396C17FF0F1B67"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			subtitle: "在ftb任务界面按下按键（默认K）可显示此章节中尚未制作的饰品，仅支持工作台配方，虽然会标注出需要击杀的BOSS，但可能出现错误，仅供参考"
+			tasks: [{
+				icon: "minecraft:clock"
+				id: "68B2AE51BF04EE32"
+				title: "自动完成"
+				type: "custom"
+			}]
+			title: "往日的遗物"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0B1BCA70183307FC"]
+			description: [
+				"此路线的所有遗物均需要&4噩梦之霍乱&f来制作。"
+				"只有被侵蚀之种所认可的人才有6%概率在击杀&4生于混沌生物&f时获得&4噩梦之霍乱。"
+				"{@pagebreak}"
+				"饰品合成线没有先后顺序，噩梦饰品原获取方式已经全部删除。"
+			]
+			id: "1CDB322B705B3211"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "24466C3C87148D27"
+				table_id: 844480601007623722L
+				type: "random"
+			}]
+			tasks: [{
+				id: "29AA0A6BAD959312"
+				title: "侵蚀之种"
+				type: "checkmark"
+			}]
+			x: -3.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["0B1BCA70183307FC"]
+			description: [
+				"此路线的所有遗物均需要&5上古果实&f来制作。"
+				"只有被&5吞噬之核&f所认可的人有7%概率在击杀&5尸鬼&f时获得&5上古果实。"
+				"{@pagebreak}"
+				"饰品合成线没有先后顺序，大部分深渊饰品获取方式已经过修改。"
+			]
+			id: "2FA1EFA33C3EA0CF"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "13B3CE1D6A64B31F"
+				table_id: 844480601007623722L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7B41A1A08E4D23FD"
+				title: "吞噬之核"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["0B1BCA70183307FC"]
+			id: "7DB53F1E65B22B25"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "68F85F09F7420984"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0BD6B1AB128726AB"
+				item: {
+					Count: 1
+					id: "kubejs:void_ember"
+					tag: {
+						Enchantments: [{
+							id: "minecraft:binding_curse"
+							lvl: 1
+						}]
+					}
+				}
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["1CDB322B705B3211"]
+			description: [
+				"&4使你免疫黑暗和失明"
+				"&4造成严重的视力障碍"
+			]
+			icon: "moonstone:nightmare_base_black_eye"
+			id: "54C4B88C3CD7F6ED"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5F632E7535275EC4"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1E14573A2DB4CEA9"
+				title: "完成标记"
+				type: "checkmark"
+			}]
+			title: "&c邪念之窥眸"
+			x: -5.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1CDB322B705B3211"]
+			description: [
+				"&4损失生命获得收益"
+				"&4严重的最大生命值惩罚"
+			]
+			icon: "moonstone:nightmare_base_stone"
+			id: "3D4339BE399EB17E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4AF34D6A28D30AC3"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "33B4D5C0D359BA8D"
+				title: "完成标记"
+				type: "checkmark"
+			}]
+			title: "&c死兆方尖碑"
+			x: -7.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1CDB322B705B3211"]
+			description: [
+				"&4复活时进入10秒无敌"
+				"&4复活时全属性大幅降低并以每秒4%的速度恢复"
+			]
+			icon: "moonstone:nightmare_base_reversal"
+			id: "033053B2CA27CF2C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "67CCA088A27BDBF2"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "064C7D3958DC5D89"
+				title: "完成标记"
+				type: "checkmark"
+			}]
+			title: "&c颠倒之物"
+			x: -9.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1CDB322B705B3211"]
+			description: ["&4增加10点最大生命值，护甲值，攻击伤害"]
+			icon: "moonstone:nightmare_base_redemption"
+			id: "3BC0221D41D240D8"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "62C7B229FDF85DD3"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1878D11052DE22BA"
+				title: "完成标记"
+				type: "checkmark"
+			}]
+			title: "&c“救赎”"
+			x: -11.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1CDB322B705B3211"]
+			description: [
+				"&4时运、抢夺等级+2"
+				"&4佩戴更多饰品的代价越来越高昂"
+			]
+			icon: "moonstone:nightmare_base_fool"
+			id: "0115F1E6925B6ED2"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "52ABC7C7BED69FF5"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "253DFA9B2964FBEC"
+				title: "完成标记"
+				type: "checkmark"
+			}]
+			title: "&c愚者之危"
+			x: -13.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1CDB322B705B3211"]
+			description: [
+				"&4经验掉落量提高100%"
+				"&4附魔能力下降"
+			]
+			icon: "moonstone:nightmare_base_insight"
+			id: "7BBAB1EBB0C0735A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7672B885E0100982"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "57B3E39EB1D14D57"
+				title: "完成标记"
+				type: "checkmark"
+			}]
+			title: "&c噩梦洞悉者"
+			x: -15.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1CDB322B705B3211"]
+			description: [
+				"&4治疗能力提高50%"
+				"&4你的护甲失去效用"
+				"&4生命值大于10点时，每次受伤都会额外多受到1点伤害"
+			]
+			icon: "moonstone:nightmare_base_start"
+			id: "0B2C267CF9A158B8"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "266953C4F668EE34"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7F8CD276A17AC2AF"
+				title: "完成标记"
+				type: "checkmark"
+			}]
+			title: "&c噩梦之起始"
+			x: -17.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["2FA1EFA33C3EA0CF"]
+			hide_dependency_lines: true
+			id: "25D6E329D8779064"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "14AC6991EB91BBFF"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1D7514609B8551DD"
+				item: "moonstone:nightmaretreasure"
+				type: "item"
+			}]
+			x: 4.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["2FA1EFA33C3EA0CF"]
+			hide_dependency_lines: true
+			id: "2C91DC62125A9C37"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7E09EE7DD7B8DA2E"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "27610A00D5A37910"
+				item: "moonstone:nightmare_heart"
+				type: "item"
+			}]
+			x: 3.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["2FA1EFA33C3EA0CF"]
+			hide_dependency_lines: true
+			id: "764777F093CEFBCD"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0C14FA6BE2BA5CA1"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6BD07BBB037245E9"
+				item: "moonstone:nightmarecharm"
+				type: "item"
+			}]
+			x: 5.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["2FA1EFA33C3EA0CF"]
+			id: "0EBF001EACFD4DA5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "42C2219DEC49D567"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "39ED67C8C1BF9F39"
+				item: "moonstone:nightmare_head"
+				type: "item"
+			}]
+			x: 1.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["2FA1EFA33C3EA0CF"]
+			id: "05F8D74EDD778400"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6A56A293E61E1F94"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "369604AC7C7351F8"
+				item: {
+					Count: 1
+					id: "moonstone:nightmarerotten"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: -0.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["2FA1EFA33C3EA0CF"]
+			id: "04B479A312F1E65C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "791586968DE2F132"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "69BDB0CA1CBB5070"
+				item: "moonstone:nightmareanchor"
+				type: "item"
+			}]
+			x: 5.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["2FA1EFA33C3EA0CF"]
+			id: "40BD98E4A4DA0EC9"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "73D241CBB1C746E8"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7B90191D3CDCBD88"
+				item: "moonstone:nightmaremoai"
+				type: "item"
+			}]
+			x: 6.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["2FA1EFA33C3EA0CF"]
+			id: "3CE7FD9A3C7D6864"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6FBA1A0C567FE399"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "70AA37C6BBD0EABC"
+				item: "moonstone:nightmare_axe"
+				type: "item"
+			}]
+			x: 3.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["2FA1EFA33C3EA0CF"]
+			hide_dependency_lines: true
+			id: "5FE4B8AAE03828C9"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3D43A2959956D6BE"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6AB416CD169BF46A"
+				item: "moonstone:nightmarestone"
+				type: "item"
+			}]
+			x: 3.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["2FA1EFA33C3EA0CF"]
+			hide_dependency_lines: true
+			id: "4B1A8D1CBFFDF240"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5EA986A9F2C95011"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "063453FF34F7DE87"
+				item: "moonstone:nightmare_orb"
+				type: "item"
+			}]
+			x: 3.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["2FA1EFA33C3EA0CF"]
+			hide_dependency_lines: true
+			id: "098B59915A9D4DCA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "332ABE16B0C4B8C2"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4B13B8EB138BD1F2"
+				item: "moonstone:nightmare_cube"
+				type: "item"
+			}]
+			x: 1.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["0B1BCA70183307FC"]
+			description: [
+				"侵蚀线可通过影蚀叩问制作："
+				"哲学之源：死亡酒桶"
+				"附加材料：巫术碎片，噩梦之霍乱，恐惧碎片"
+			]
+			hide_dependency_lines: true
+			id: "7954BF8754C74C31"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "46C53EDAD7AB4E9C"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			subtitle: "此遗物无&5上古果实&7也可制作\\n可通过&5影蚀叩问&r制作，详见第二页"
+			tasks: [{
+				id: "080DEEB0A4E112C8"
+				item: "moonstone:nightmarewater"
+				type: "item"
+			}]
+			x: 2.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["54C4B88C3CD7F6ED"]
+			hide_dependency_lines: true
+			id: "02F47FB7A7D29D0D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2DDAE1CD4B1B3530"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1CBF1B752F02AF1C"
+				item: "moonstone:tricky_puppets"
+				type: "item"
+			}]
+			x: -5.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["54C4B88C3CD7F6ED"]
+			hide_dependency_lines: true
+			id: "173E7A88CEB90DC1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1EDF05164E983890"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "453E292B1A86BBC3"
+				item: "moonstone:nightmare_base_black_eye_red"
+				type: "item"
+			}]
+			x: -5.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["54C4B88C3CD7F6ED"]
+			hide_dependency_lines: true
+			id: "0F7AE0CA5CB65F89"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4BD03AF55FD71D92"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "10886BF76C50642D"
+				item: {
+					Count: 1
+					id: "moonstone:nightmare_base_black_eye_eye"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: -5.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["54C4B88C3CD7F6ED"]
+			hide_dependency_lines: true
+			id: "6A84CAFE4D7E7D57"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "45E008CCADFBF94C"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2029A8AA459D187E"
+				item: "moonstone:nightmare_base_black_eye_heart"
+				type: "item"
+			}]
+			x: -5.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["3D4339BE399EB17E"]
+			hide_dependency_lines: true
+			id: "542571E7FF087A3C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4E2D13F64CCC4672"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "40EE2340C275FC47"
+				item: "moonstone:end_bone"
+				type: "item"
+			}]
+			x: -7.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["3D4339BE399EB17E"]
+			description: [
+				"{@pagebreak}"
+				"哲学之源：监守者之魂"
+				"附加材料：熔岩动力电池，守卫者护手，噩梦之霍乱"
+			]
+			hide_dependency_lines: true
+			id: "4435BA620B508341"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "624B62F0157C9DC1"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			subtitle: "可通过&5影蚀叩问&r制作，详见第二页"
+			tasks: [{
+				id: "1CE48D54A289F655"
+				item: "moonstone:nightmare_base_stone_brain"
+				type: "item"
+			}]
+			x: -7.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["3D4339BE399EB17E"]
+			hide_dependency_lines: true
+			id: "1E2A44ACEBA61159"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "692FF4F43C8C8119"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2D00C521CF4C5330"
+				item: "moonstone:nightmare_base_stone_meet"
+				type: "item"
+			}]
+			x: -7.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["3D4339BE399EB17E"]
+			hide_dependency_lines: true
+			id: "6009D0C51C7D35EB"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "67EC5C975B02D27B"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "58708EF1857A58F1"
+				item: "moonstone:nightmare_base_stone_virus"
+				type: "item"
+			}]
+			x: -7.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["033053B2CA27CF2C"]
+			hide_dependency_lines: true
+			id: "4D0CD0CEA5B1A624"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "25144643C4671AD6"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "24196286C92F38C4"
+				item: "moonstone:nightmare_base_reversal_orb"
+				type: "item"
+			}]
+			x: -9.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["033053B2CA27CF2C"]
+			hide_dependency_lines: true
+			id: "72C20B1AD573B9A1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0D683F1A1B519378"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "256905DDDE163A62"
+				item: "moonstone:nightmare_base_reversal_card"
+				type: "item"
+			}]
+			x: -9.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["033053B2CA27CF2C"]
+			hide_dependency_lines: true
+			id: "1874A07ABC3098F2"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "06DE7079AAD47684"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1056F637F3476E6D"
+				item: "moonstone:nightmare_base_reversal_mysterious"
+				type: "item"
+			}]
+			x: -9.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["033053B2CA27CF2C"]
+			hide_dependency_lines: true
+			id: "6ED77AFD5558F5A0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "07CA067BD57E1CBA"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1E74D7EBB9DBADFD"
+				item: "moonstone:candle"
+				type: "item"
+			}]
+			x: -9.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["3BC0221D41D240D8"]
+			hide_dependency_lines: true
+			id: "7A2420C5EB10D7FA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "712B3EC8BE09056D"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "723F89B548F9CCB2"
+				item: "moonstone:nightmare_base_redemption_deception"
+				type: "item"
+			}]
+			x: -11.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["3BC0221D41D240D8"]
+			hide_dependency_lines: true
+			id: "4CF1661970417733"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3515D71CA59B60C3"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "70A506D797669525"
+				item: "moonstone:nightmare_base_redemption_degenerate"
+				type: "item"
+			}]
+			x: -11.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["3BC0221D41D240D8"]
+			description: [
+				"{@pagebreak}"
+				"哲学之源：固化符文"
+				"附加材料：混乱水晶，反转球体，噩梦之霍乱"
+			]
+			hide_dependency_lines: true
+			id: "05BC5F8B58FECAE6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0B15344F5FF521B8"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			subtitle: "可通过&5影蚀叩问&r制作，详见第二页"
+			tasks: [{
+				id: "7BBC98B544142132"
+				item: "moonstone:nightmare_base_redemption_down_and_out"
+				type: "item"
+			}]
+			x: -11.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["3BC0221D41D240D8"]
+			hide_dependency_lines: true
+			id: "5059BB17D6289FBB"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2FFF18477F283C65"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "66E2E1690F050D97"
+				item: "moonstone:hypocritical_self_esteem"
+				type: "item"
+			}]
+			x: -11.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["0115F1E6925B6ED2"]
+			hide_dependency_lines: true
+			id: "7BC33F4A4582432C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5B0C41B2023448CA"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0BACE56C2EA2B100"
+				item: "moonstone:nightmare_base_fool_betray"
+				type: "item"
+			}]
+			x: -13.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["0115F1E6925B6ED2"]
+			hide_dependency_lines: true
+			id: "71CC8CD9BBBDA80B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6D78ECD893A91F5A"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6F0A7FEDF5D1E4D6"
+				item: "moonstone:nightmare_base_fool_bone"
+				type: "item"
+			}]
+			x: -13.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["0115F1E6925B6ED2"]
+			hide_dependency_lines: true
+			id: "4E7E964B722EA7F4"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6ACE69A03635F3E7"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "41890170191FC3B4"
+				item: "moonstone:nightmare_base_fool_soul"
+				type: "item"
+			}]
+			x: -13.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["0115F1E6925B6ED2"]
+			hide_dependency_lines: true
+			id: "434C770BE77CD8D3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4177ACD615B62D57"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "524E3CE606C22028"
+				item: "moonstone:apple"
+				type: "item"
+			}]
+			x: -13.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["7BBAB1EBB0C0735A"]
+			hide_dependency_lines: true
+			id: "1758F79711C3A38B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7BA445B814184039"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2122C32A69B36775"
+				item: "moonstone:nightmare_base_insight_drug"
+				type: "item"
+			}]
+			x: -15.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["7BBAB1EBB0C0735A"]
+			hide_dependency_lines: true
+			id: "0233B72E248294A7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2D275CC8B432C63F"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7C121F6F0BEA6744"
+				item: "moonstone:nightmare_base_insight_insane"
+				type: "item"
+			}]
+			x: -15.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["7BBAB1EBB0C0735A"]
+			hide_dependency_lines: true
+			id: "7B84E504E70195F4"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "577FBEC286A5DB74"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4F9CFB4B87B4216F"
+				item: "moonstone:nightmare_base_insight_collapse"
+				type: "item"
+			}]
+			x: -15.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["7BBAB1EBB0C0735A"]
+			description: [
+				"{@pagebreak}"
+				"哲学之源：下界戒指"
+				"附加材料：冥焰立方锭，力量戒指（terramity），噩梦之霍乱"
+			]
+			hide_dependency_lines: true
+			id: "53F35B7E43E94219"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "57F6109F13FD9846"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			subtitle: "可通过&5影蚀叩问&r制作，详见第二页"
+			tasks: [{
+				id: "74C9D1912B9AF0E5"
+				item: "moonstone:ring"
+				type: "item"
+			}]
+			x: -15.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["7BBAB1EBB0C0735A"]
+			hide_dependency_lines: true
+			id: "264284F3533EF9F6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0822604E81641C86"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5024C095A5F107F2"
+				item: "moonstone:hidden_blade"
+				type: "item"
+			}]
+			x: -15.0d
+			y: -9.5d
+		}
+		{
+			dependencies: ["0B2C267CF9A158B8"]
+			hide_dependency_lines: true
+			id: "49FCD69E765D8AF3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0B0DC724BF0D0E02"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "414D10A4470080D4"
+				item: "moonstone:nightmare_base_start_pod"
+				type: "item"
+			}]
+			x: -17.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["0B2C267CF9A158B8"]
+			hide_dependency_lines: true
+			id: "3B07A6638F7EF7AC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2C39313F5E7A340A"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "256A3C92E1D3638D"
+				item: "moonstone:nightmare_base_start_egg"
+				type: "item"
+			}]
+			x: -17.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["0B2C267CF9A158B8"]
+			description: [
+				"{@pagebreak}"
+				"哲学之源：棱镜手套"
+				"附加材料：噩梦之霍乱，深渊之卵，下界之星"
+			]
+			hide_dependency_lines: true
+			id: "7A36B1F2964DCE5A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "504FC3825998108C"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			subtitle: "可通过&5影蚀叩问&r制作，详见第二页"
+			tasks: [{
+				id: "275660B28015B4FA"
+				item: "moonstone:nightmare_base_start_power"
+				type: "item"
+			}]
+			x: -17.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["0B2C267CF9A158B8"]
+			hide_dependency_lines: true
+			id: "72E7F6BC3AB2B014"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "56A5D3B6300213D2"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0055837AB8DA519B"
+				item: "moonstone:wolf"
+				type: "item"
+			}]
+			x: -17.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["1CDB322B705B3211"]
+			description: [
+				"塔罗牌系列遗物在噩梦影响下的形态。"
+				"原本是一位伟大的巫师所制，如今在原有基础上对使用者有着负面影响。"
+			]
+			id: "666B10D1329EDD2B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "71BC042F5AFF896B"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6DE55815EF2DB86F"
+				type: "checkmark"
+			}]
+			title: "⌈噩梦⌋ 的塔罗"
+			x: -4.0d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"50ED4B4FA2A9C707"
+				"1CDB322B705B3211"
+			]
+			hide_dependency_lines: true
+			id: "04B6F8AD2A1D4DCF"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "612A26603893BB28"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "63F55C343461484B"
+				item: {
+					Count: 1
+					id: "tarotcards:the_fool"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: -6.0d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"50ED4B4FA2A9C707"
+				"1CDB322B705B3211"
+			]
+			hide_dependency_lines: true
+			id: "69C352AE97034184"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "05D769F8FA70F60B"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "26D4E3F0D5475B5B"
+				item: {
+					Count: 1
+					id: "tarotcards:the_emperor"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: -8.0d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"50ED4B4FA2A9C707"
+				"1CDB322B705B3211"
+			]
+			hide_dependency_lines: true
+			id: "3C80B9EEFF120DC7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "41601F59AAC96E1E"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6D475FD64663AB22"
+				item: {
+					Count: 1
+					id: "tarotcards:the_chariot"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: -10.0d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"50ED4B4FA2A9C707"
+				"1CDB322B705B3211"
+			]
+			hide_dependency_lines: true
+			id: "6EA433B1E4C1BBC6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1AE639EEFFEC2B7A"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "57F7D2FBA57FDB3F"
+				item: {
+					Count: 1
+					id: "tarotcards:the_high_priestess"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: -12.0d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"50ED4B4FA2A9C707"
+				"1CDB322B705B3211"
+			]
+			hide_dependency_lines: true
+			id: "6AE2CDADBB4EE34C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3D8CB0489D5AF52F"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "39AFDC52B278554A"
+				item: {
+					Count: 1
+					id: "tarotcards:the_hierophant"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: -14.0d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"50ED4B4FA2A9C707"
+				"1CDB322B705B3211"
+			]
+			hide_dependency_lines: true
+			id: "6D020DA034C2E814"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "27DFC0CF936D86C8"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3554ACC4BBB99C38"
+				item: {
+					Count: 1
+					id: "tarotcards:the_magician"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: -16.0d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"50ED4B4FA2A9C707"
+				"1CDB322B705B3211"
+			]
+			hide_dependency_lines: true
+			id: "7897E26F7B0D5E43"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1B21A8E65B67F69B"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0830F285FC65C5E4"
+				item: {
+					Count: 1
+					id: "tarotcards:wheel_of_fortune"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: -18.0d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"50ED4B4FA2A9C707"
+				"1CDB322B705B3211"
+			]
+			hide_dependency_lines: true
+			id: "458B13462592A67B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5DCC03C65A1EC197"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2035BE34CC8144BC"
+				item: {
+					Count: 1
+					id: "tarotcards:the_empress"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: -20.0d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"50ED4B4FA2A9C707"
+				"1CDB322B705B3211"
+			]
+			hide_dependency_lines: true
+			id: "2753E0A6C5700E78"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0F13AF43B0C0B5C6"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "491E09D702FD64D8"
+				item: {
+					Count: 1
+					id: "tarotcards:temperance"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: -22.0d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"6EA433B1E4C1BBC6"
+				"6D020DA034C2E814"
+				"7897E26F7B0D5E43"
+				"04B6F8AD2A1D4DCF"
+				"69C352AE97034184"
+				"3C80B9EEFF120DC7"
+				"6AE2CDADBB4EE34C"
+				"458B13462592A67B"
+				"2753E0A6C5700E78"
+			]
+			id: "2D79207403B058EF"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6A079ED5E327541E"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6B26151736D1487E"
+				item: "tarotcards:tarot_deck"
+				type: "item"
+			}]
+			x: -14.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1CDB322B705B3211"]
+			id: "63478279D6D516F8"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "71C363182069D4AD"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0F9EA2C1C1F3CA04"
+				item: "terramity:ring_of_luck"
+				type: "item"
+			}]
+			x: -19.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["63478279D6D516F8"]
+			id: "61F984EA496CFFB8"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6EE6C73370D0182B"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "75A8B065BE44BC87"
+				item: "terramity:ring_of_luck_plus"
+				type: "item"
+			}]
+			x: -19.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["61F984EA496CFFB8"]
+			id: "54DA416E7F86D2F9"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "20362D7B71043BA4"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "77C0B6A40DF6AF3C"
+				item: "moonstone:luck_ring"
+				type: "item"
+			}]
+			x: -19.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["1CDB322B705B3211"]
+			id: "1E0B29B69C039EAD"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "44F19751DBF41215"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "04884E24F8D50566"
+				item: "moonstone:ectoplasmstar"
+				type: "item"
+			}]
+			x: -21.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1E0B29B69C039EAD"]
+			id: "33881693B272B453"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "31E852670DFFEAD7"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "29D9D5BE62EEE804"
+				item: "terramity:lucky_dice"
+				type: "item"
+			}]
+			x: -21.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["1CDB322B705B3211"]
+			description: ["如果说我被加强了呢"]
+			id: "7CE37CC942FC9ACD"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "08DB35530C4C9676"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "424B3ADE2576F1B0"
+				title: "绿宝石饰品"
+				type: "checkmark"
+			}]
+			x: -23.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["7CE37CC942FC9ACD"]
+			id: "334C77851211B3B3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "22F4AD61370272AE"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5B68FCCAD1846D16"
+				item: "celestial_artifacts:emerald_necklace"
+				type: "item"
+			}]
+			x: -23.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["7CE37CC942FC9ACD"]
+			id: "0824D4AB14D5424F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "30582FCCF8B4724C"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "684FE809FC9F7EE7"
+				item: "celestial_artifacts:emerald_bracelet"
+				type: "item"
+			}]
+			x: -22.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["7CE37CC942FC9ACD"]
+			id: "49A604EDC830EDE1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "03DC89DE2E5B305B"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "618CC11DD51DA01F"
+				item: "celestial_artifacts:emerald_ring"
+				type: "item"
+			}]
+			x: -24.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["1CDB322B705B3211"]
+			description: ["是谁没有被加强？"]
+			id: "5A9EF0F5A7E86F18"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "38AB0455AD60D110"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "576F55A06D162656"
+				title: "三色符石"
+				type: "checkmark"
+			}]
+			x: -27.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5A9EF0F5A7E86F18"]
+			id: "0785E3776481897B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7FB251867366E2B7"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2E845D99CD96582C"
+				item: "moonstone:blueamout"
+				type: "item"
+			}]
+			x: -26.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["5A9EF0F5A7E86F18"]
+			id: "42230F28C2DC9CEB"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "17E53509238CE4EE"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0B17A13856375D66"
+				item: "moonstone:greedamout"
+				type: "item"
+			}]
+			x: -27.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["5A9EF0F5A7E86F18"]
+			id: "6E537EB2A9B192FE"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2064F16D59E946D2"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "203166AB7FD841B3"
+				item: "moonstone:redamout"
+				type: "item"
+			}]
+			x: -28.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"0785E3776481897B"
+				"42230F28C2DC9CEB"
+				"6E537EB2A9B192FE"
+			]
+			id: "62A783BE12BE46E0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2CBB5017B76F3B14"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "393E7FC843F2EBAE"
+				item: "moonstone:maxamout"
+				type: "item"
+			}]
+			x: -27.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["0B1BCA70183307FC"]
+			description: [
+				"或许不能算是遗物，因为我们尚不知晓不死者护符的起源是否是人类。"
+				"现在能找到的不死者护符都是仿制品，拥有180秒的冷却，但以此为基础可以制作出其他对生死有影响的遗物。"
+			]
+			id: "602427EF283E22BC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "31EDB7702D15CF1A"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "350781577F146928"
+				item: "celestial_artifacts:undead_charm"
+				type: "item"
+			}]
+			title: "恢复生机的力量"
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["1CDB322B705B3211"]
+			description: ["但侵蚀之种路线无法制作终结者头骨。"]
+			id: "3CF1AE5D108F8AEB"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1BC4DC365667A5E1"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			subtitle: "配合终结者头骨有额外加成"
+			tasks: [{
+				id: "7F2E5314432D2157"
+				item: "celestial_artifacts:destroyer_badge"
+				type: "item"
+			}]
+			x: -3.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["602427EF283E22BC"]
+			id: "3618C753CC945273"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3A9EC36167D60853"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4AC1F49B0D8C412A"
+				item: "celestial_artifacts:sacrificial_object"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["1CDB322B705B3211"]
+			id: "4519AA0F87AD3FB3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "61D559620862FAC9"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			subtitle: "三条线均可获得"
+			tasks: [{
+				id: "53E3A77B87792039"
+				item: "celestial_artifacts:unowned_pendant"
+				type: "item"
+			}]
+			x: -30.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4519AA0F87AD3FB3"]
+			id: "60F8AA2843F633CB"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0394EB5F5841D7AC"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			subtitle: "侵蚀和吞噬线均可获得"
+			tasks: [{
+				id: "389166C4567919A2"
+				item: "celestial_artifacts:shadow_pendant"
+				type: "item"
+			}]
+			x: -30.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["60F8AA2843F633CB"]
+			id: "686EEF306FEC6143"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "211FB313B71E8D63"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "50CFDFEDE102BEC8"
+				item: "celestial_artifacts:cursed_talisman"
+				type: "item"
+			}]
+			x: -30.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["2FA1EFA33C3EA0CF"]
+			description: [
+				"这些以星月材质铸成的遗物似乎没有受噩梦影响......"
+				"当然，也可能是因为有什么捷足先登了。"
+			]
+			id: "3C2B9874D6FA0500"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "72E1B4FB2C201A88"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "29DFFF5E3787B01A"
+				title: "未受噩梦影响的星月遗物"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3C2B9874D6FA0500"]
+			id: "58BB6E4CA3F294A1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "67900B9AF516FBED"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2E349D1DAE41CCC6"
+				item: "celestial_artifacts:deers_mercy_amulet"
+				type: "item"
+			}]
+			x: 7.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["1CDB322B705B3211"]
+			id: "103050118AA9A7E3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6BE923934A8FB2DB"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			subtitle: "此遗物无&4噩梦之霍乱&7也可合成"
+			tasks: [{
+				id: "34A7543D67215C97"
+				item: "celestial_artifacts:nostalgic_butterfly_ring"
+				type: "item"
+			}]
+			x: -32.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["58BB6E4CA3F294A1"]
+			id: "17BF9F305250CE1A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "27B6649976181A10"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			subtitle: "超标这一块"
+			tasks: [
+				{
+					id: "09F094169C31742B"
+					item: "celestial_artifacts:nostalgic_butterfly_ring"
+					type: "item"
+				}
+				{
+					id: "30756E28EB3F472F"
+					item: "celestial_artifacts:deer_inscribed_amulet"
+					type: "item"
+				}
+			]
+			title: "眷蝶之戒与悯鹿护符"
+			x: 7.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["3C2B9874D6FA0500"]
+			id: "6A51164F2E5E877D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "36B6CAFE40BEB3BE"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "32A3A6B3C9157400"
+				item: "celestial_artifacts:twisted_scroll"
+				type: "item"
+			}]
+			x: 9.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3C2B9874D6FA0500"]
+			id: "469BE599870B8D5F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "372EB30C0C6E8963"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7666B78AE24A916D"
+				item: "celestial_artifacts:iron_scabbard"
+				type: "item"
+			}]
+			x: 12.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"469BE599870B8D5F"
+				"6A51164F2E5E877D"
+			]
+			id: "5B90EDF09995F5E8"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1D63ABC817953F71"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "091239FFDE6C1F16"
+				item: "celestial_artifacts:twisted_scabbard"
+				type: "item"
+			}]
+			x: 10.75d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"469BE599870B8D5F"
+				"0D0B9326F92D57F7"
+			]
+			id: "3328F57F1F5A8EE7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4403795825618FFF"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0C54C3A5570BBB09"
+				item: "celestial_artifacts:titan_scabbard"
+				type: "item"
+			}]
+			x: 13.2d
+			y: -3.0d
+		}
+		{
+			dependencies: ["3C2B9874D6FA0500"]
+			id: "7214A7A7BE75D62F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3AB42A7D222AC40D"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0D2D0B840E087333"
+				item: "celestial_artifacts:leech_scabbard"
+				type: "item"
+			}]
+			x: 14.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["1CDB322B705B3211"]
+			id: "08545B98D842037A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "400F5EDBD204CA05"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "646420CFBE3A1840"
+				item: "celestial_artifacts:leech_scabbard"
+				type: "item"
+			}]
+			x: -35.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5C35772156295D9E"]
+			id: "486A3553581C7EBB"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "62DD70C5209F25A3"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			subtitle: "奇怪的东西"
+			tasks: [{
+				id: "43D737BD42D5C957"
+				item: "celestial_artifacts:hidden_bracelet"
+				type: "item"
+			}]
+			x: -1.5d
+			y: -14.5d
+		}
+		{
+			dependencies: ["3C2B9874D6FA0500"]
+			id: "5CA61FBA34A934E0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5BDBCD55EC1BBA4C"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			subtitle: "绝不是因为配色差不多才放一起"
+			tasks: [{
+				id: "6AAFC7AB0C43A957"
+				type: "checkmark"
+			}]
+			title: "被诅咒的遗物"
+			x: 17.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["5CA61FBA34A934E0"]
+			id: "1748D782C8FF50A1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "737DBBD0681330F2"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "14060E00CEE46499"
+				item: "celestial_artifacts:cursed_totem"
+				type: "item"
+			}]
+			x: 17.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["5CA61FBA34A934E0"]
+			id: "68B25353627C59AD"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "12AD72A10CB3DF9C"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4FD4887D3EAE43D6"
+				item: "celestial_artifacts:cursed_protector"
+				type: "item"
+			}]
+			x: 16.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5CA61FBA34A934E0"]
+			id: "148F49A7DAD2B633"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6363221ADBBC0D17"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1B2129BCC97B243E"
+				item: "celestial_artifacts:cursed_talisman"
+				type: "item"
+			}]
+			x: 18.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3C2B9874D6FA0500"]
+			description: ["压力一条任务线？"]
+			id: "036731E98B4A78FB"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "70F55AFBA22C0FC6"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			subtitle: "侵蚀和吞噬线均可获得"
+			tasks: [{
+				id: "166B41B69C98FC49"
+				item: "celestial_artifacts:shadow_pendant"
+				type: "item"
+			}]
+			x: 4.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["33881693B272B453"]
+			id: "040E815246E66DDC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "72E84BF1C2F93217"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7E78CC578A5BE0ED"
+				item: "terramity:die_of_revival"
+				type: "item"
+			}]
+			x: -21.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["1CDB322B705B3211"]
+			id: "00DAAA71A6702F44"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "21984BAE266822EE"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "61F0A07AF06E304B"
+				item: "celestial_artifacts:twisted_heart"
+				type: "item"
+			}]
+			x: -3.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["3C2B9874D6FA0500"]
+			id: "1378E788BD45A71B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "04FE793BF612BFA0"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "69C8C25647019F95"
+				item: "celestial_artifacts:heart_of_revenge"
+				type: "item"
+			}]
+			x: 7.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["3C2B9874D6FA0500"]
+			id: "08F6FFCF526BB478"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "52478CAFB746A1A9"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "77D448760D23E030"
+				item: "celestial_artifacts:demon_heart"
+				type: "item"
+			}]
+			x: 9.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["3C2B9874D6FA0500"]
+			id: "3E3120DA2F99781C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "659C61B690325AB2"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "631D89B7D28AD996"
+				item: "celestial_artifacts:soul_box"
+				type: "item"
+			}]
+			x: 12.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["3C2B9874D6FA0500"]
+			id: "0C313551D28EB4D7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6FEAD9459A468713"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6B0102A78DAF2788"
+				item: "celestial_artifacts:holy_talisman"
+				type: "item"
+			}]
+			x: 14.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["7D1FC3EA9655BE5E"]
+			id: "712B8E24622A86F6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3C70A5E525A507BA"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "558D10D0C93D8014"
+				item: "celestial_artifacts:war_dead_badge"
+				type: "item"
+			}]
+			x: 24.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["3C2B9874D6FA0500"]
+			id: "58D8EB1823C6F72A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2B2CCFA25FA273B5"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "581CBC9C1DA935E9"
+				item: "celestial_artifacts:demon_curse"
+				type: "item"
+			}]
+			x: 17.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["5C5ECAC4B380783A"]
+			id: "4DE930B6E45CB800"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "23D7C3458410AA6A"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			subtitle: "飞起来！"
+			tasks: [{
+				id: "58C68527A654C351"
+				item: "celestial_artifacts:flight_ring"
+				type: "item"
+			}]
+			x: 19.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C2B9874D6FA0500"]
+			id: "5C5ECAC4B380783A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "21B91A07B98235FD"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1C8193489B03ED12"
+				item: "celestial_artifacts:amethyst_ring"
+				type: "item"
+			}]
+			x: 19.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["300B2B9AD26C77AD"]
+			id: "7F667C8D9A60E807"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "780F7BF6C63CED5D"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "665CC9E67EFED706"
+				item: "celestial_artifacts:holy_sword"
+				type: "item"
+			}]
+			x: 22.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["5C5ECAC4B380783A"]
+			id: "69C1485AED4D1EEC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "06304B1B5AF7F5F1"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1FF0AF25CB26BDBC"
+				item: "celestial_artifacts:spirit_bracelet"
+				type: "item"
+			}]
+			x: 18.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["5C5ECAC4B380783A"]
+			id: "7A58389572A54D63"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "303F7C01CB9092D5"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7F8F7BDFD90007EC"
+				item: "celestial_artifacts:spirit_crown"
+				type: "item"
+			}]
+			x: 19.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["5C5ECAC4B380783A"]
+			id: "46C4CEDB28320FFE"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "68C91F4F247A3068"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4C1388DF01C61C27"
+				item: "celestial_artifacts:spirit_arrow_bag"
+				type: "item"
+			}]
+			x: 20.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["5C5ECAC4B380783A"]
+			id: "7A87BE5B8CA52D20"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1DC33FB33E8F3BA6"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "369141CE1B4C86BC"
+				item: "celestial_artifacts:spirit_necklace"
+				type: "item"
+			}]
+			x: 21.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["3C2B9874D6FA0500"]
+			id: "39C76DAA7D436DC8"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7DF687EC5907B972"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4F7B3DADF465ABE9"
+				item: "celestial_artifacts:prayer_crown"
+				type: "item"
+			}]
+			x: 19.5d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"05F8D74EDD778400"
+				"3CE7FD9A3C7D6864"
+				"0EBF001EACFD4DA5"
+				"04B479A312F1E65C"
+				"40BD98E4A4DA0EC9"
+			]
+			dependency_requirement: "one_started"
+			description: [
+				"&5在对所接受的影蚀根源更进一步了解后，"
+				"&5你终于可以触及这股力量最深处的事物，借助它来成为更强大的存在。"
+			]
+			id: "5B2230BA13D640A3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "066A6A71EF7467C7"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "68F290253E9F2028"
+				title: "深渊的意志"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["5B2230BA13D640A3"]
+			description: [
+				""
+				"{@pagebreak}"
+				"哲学之源：混沌刻蚀板"
+				"附加材料：上古果实，炽热的太阳风，监守者骨片"
+			]
+			id: "7436E5E6F8589AA1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6250762C83F4588A"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			subtitle: "可通过&5影蚀叩问&r制作，详见第二页"
+			tasks: [{
+				id: "22C7748D96DFDEC5"
+				item: "celestial_artifacts:lock_of_abyss"
+				type: "item"
+			}]
+			x: 3.0d
+			y: -12.0d
+		}
+		{
+			dependencies: ["5B2230BA13D640A3"]
+			id: "73EEFEC7A55C9F77"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "63128A36C17A64B0"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "49F4642C86597170"
+				item: "celestial_artifacts:abyss_will_badge"
+				type: "item"
+			}]
+			x: 1.0d
+			y: -11.5d
+		}
+		{
+			dependencies: ["5B2230BA13D640A3"]
+			id: "3E2EF1E5C16EEC0E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4A2613B81B59889E"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "437CE476C69F8BB3"
+				item: "celestial_artifacts:abyss_core"
+				type: "item"
+			}]
+			x: 5.0d
+			y: -11.5d
+		}
+		{
+			dependencies: ["3C2B9874D6FA0500"]
+			id: "300B2B9AD26C77AD"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2A04CCDE164E9C32"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "648D87B9AC592C57"
+				item: "terramity:archangel_halo"
+				type: "item"
+			}]
+			x: 22.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["300B2B9AD26C77AD"]
+			id: "7E99D3B4615EA12D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5F3EDA66F231E472"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "006F01A5BAF1873B"
+				item: "celestial_artifacts:angel_heart"
+				type: "item"
+			}]
+			x: 22.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["3C2B9874D6FA0500"]
+			id: "7D1FC3EA9655BE5E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "694A686A799AC086"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "417FF5D8142FA7D0"
+				item: "celestial_artifacts:red_ruby_bracelet"
+				type: "item"
+			}]
+			x: 24.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["7D1FC3EA9655BE5E"]
+			id: "4A6765DDC554C676"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "272EC674EEF5452F"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "29C09F1AF6707708"
+				item: "celestial_artifacts:scarlet_bracelet"
+				type: "item"
+			}]
+			x: 24.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["3C2B9874D6FA0500"]
+			id: "414B90EB7B54F83F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "395D9F875A1B6DDC"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			subtitle: "无需&5上古果实&7也可制作获得"
+			tasks: [{
+				id: "5A8E80CF7595698B"
+				item: "celestial_artifacts:life_bracelet"
+				type: "item"
+			}]
+			x: 27.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["414B90EB7B54F83F"]
+			id: "7D507E7EE3219C2E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "621FF618E96DE332"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "60FF834AEDF26F94"
+				item: "celestial_artifacts:charming_bracelet"
+				type: "item"
+			}]
+			x: 27.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["3C2B9874D6FA0500"]
+			id: "63571180BB8200BC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "615D17C12B511C46"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4681234C13097196"
+				item: "celestial_artifacts:cross_necklace"
+				type: "item"
+			}]
+			x: 32.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3C2B9874D6FA0500"]
+			hide_dependency_lines: true
+			id: "765B8CA999EEC63F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4E8038914EF116D7"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0417D58D3A1C50AC"
+				item: "celestial_artifacts:fang_necklace"
+				type: "item"
+			}]
+			x: 29.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["63571180BB8200BC"]
+			id: "7F4D6F8FB81972AA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5A8380693E841359"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7BED7CEF40B93310"
+				item: "celestial_artifacts:holy_necklace"
+				type: "item"
+			}]
+			x: 32.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["50ED4B4FA2A9C707"]
+			description: ["这些饰品不需要任何影蚀相关物品也可制作。"]
+			id: "5C35772156295D9E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4D94B5F34B153D66"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			subtitle: "比起遗物要逊色几分的饰物"
+			tasks: [{
+				id: "271BACD929DBCFB2"
+				title: "饰品"
+				type: "checkmark"
+			}]
+			x: -3.0d
+			y: -13.0d
+		}
+		{
+			dependencies: ["5C35772156295D9E"]
+			id: "59EF79FDB1B4C230"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "05FB536911B39DAE"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6ED22C64F556A29F"
+				item: "celestial_artifacts:sakura_hairpin"
+				type: "item"
+			}]
+			x: -4.5d
+			y: -14.5d
+		}
+		{
+			dependencies: ["5C35772156295D9E"]
+			id: "616E6CFEB9CB07C1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "17B9EA9CF676F4A4"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			subtitle: "无需&5上古果实&7也可获得"
+			tasks: [{
+				id: "01A3311918FFE6B0"
+				item: "celestial_artifacts:red_heart_necklace"
+				type: "item"
+			}]
+			x: -3.0d
+			y: -15.0d
+		}
+		{
+			dependencies: ["3C2B9874D6FA0500"]
+			id: "7B7C9C683AA6640C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1FB54D19EED2E3FC"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			subtitle: "配合终结者头骨有额外加成"
+			tasks: [{
+				id: "523CD3A8A934DC9F"
+				item: "celestial_artifacts:destroyer_badge"
+				type: "item"
+			}]
+			x: 34.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["7B7C9C683AA6640C"]
+			id: "14FB4D56751BA395"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1305DB2CE9E3AEB5"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			subtitle: "已加强"
+			tasks: [{
+				id: "67F97A1363851C7B"
+				item: "moonstone:killer"
+				type: "item"
+			}]
+			x: 34.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["0B1BCA70183307FC"]
+			id: "7C5881250BA1DA2B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "107CAB1D08C4C805"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "55FF683E7D30C9F8"
+				item: "kubejs:eclipse_core_base"
+				type: "item"
+			}]
+			x: -1.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["7C5881250BA1DA2B"]
+			id: "40CAD165211DF121"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "25004D1F97B8E655"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4A70B99A5911FE05"
+				item: "kubejs:eclipse_core_fate_1"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["40CAD165211DF121"]
+			id: "12E660BB5EF2E045"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0DA1CD25A7A021E5"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5F5E5FC3BD4D165A"
+				item: "kubejs:eclipse_core_fate_2"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["12E660BB5EF2E045"]
+			id: "1D82323B3BED50CA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "48D178B10D5A56E0"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "041A9F6CBFC5A886"
+				item: "kubejs:eclipse_core_fate_3"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["5C35772156295D9E"]
+			id: "3D60CC931A6A9ECE"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "61EC15F8E28D201F"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "18D605CDF2B24AE6"
+				item: "celestial_artifacts:nostalgic_butterfly_ring"
+				type: "item"
+			}]
+			x: -3.0d
+			y: -11.0d
+		}
+		{
+			dependencies: ["5B90EDF09995F5E8"]
+			id: "0D0B9326F92D57F7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1843D296735B366E"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1169B3BE13EE062C"
+				item: "kubejs:abyss_titan_scabbard"
+				type: "item"
+			}]
+			x: 12.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["0B1BCA70183307FC"]
+			description: [
+				"所有刻蚀板均无法以原方式获取，必须合成获得。"
+				"制作出七个刻蚀板后可以制作出最终的物品。"
+			]
+			id: "39C905A069127622"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0260A443D6C4DB2E"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			subtitle: "百病缠身"
+			tasks: [{
+				id: "4A532205F5931506"
+				title: "灾厄之册"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"39C905A069127622"
+				"07902244A20B9B7D"
+			]
+			id: "1C9112C7A683EB7F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "11E95A3F683EDC59"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7D50FC40CD0D2A21"
+				item: "celestial_artifacts:chaotic_etching"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"39C905A069127622"
+				"07902244A20B9B7D"
+			]
+			id: "037C4079F007C3AF"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1A8EB8DC4E823717"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "100670A0307B4AF9"
+				item: "celestial_artifacts:origin_etching"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"39C905A069127622"
+				"07902244A20B9B7D"
+			]
+			id: "3AA1E12538670984"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0FD0735908AA36C6"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "466BF0085D531AB0"
+				item: "celestial_artifacts:life_etching"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"39C905A069127622"
+				"07902244A20B9B7D"
+			]
+			id: "3567021D244F1F20"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7F83DBDAAF642AD9"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4CE9E2FEAAA3A8DA"
+				item: "celestial_artifacts:truth_etching"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"39C905A069127622"
+				"07902244A20B9B7D"
+			]
+			id: "00C5C6F0C47B09A6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "417E9C104BF5FF79"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2351A28C0152FE99"
+				item: "celestial_artifacts:desire_etching"
+				type: "item"
+			}]
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"39C905A069127622"
+				"07902244A20B9B7D"
+			]
+			id: "0B33F2F817A3E5DC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5EAD4F2EAE8308D3"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "22BC44B5B65B1965"
+				item: "celestial_artifacts:nihility_etching"
+				type: "item"
+			}]
+			x: 7.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"39C905A069127622"
+				"07902244A20B9B7D"
+			]
+			id: "7DCE52D467FBA9BC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "59CD66AA11B57E73"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3DF2E63C0E1E1F1A"
+				item: "celestial_artifacts:end_etching"
+				type: "item"
+			}]
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			description: [
+				"哲学之源：灾厄之心（JEI可查询）"
+				"附加材料：纵横影蚀核心，天启魔核，影焰石"
+			]
+			id: "07902244A20B9B7D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "734634C82F0ABB4C"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			subtitle: "此遗物只能通过&5影蚀叩问&7制作\\n并没有反转效果"
+			tasks: [{
+				id: "57FD3975AE11DAB0"
+				item: "kubejs:eclipse_cata"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["1CDB322B705B3211"]
+			hide_dependency_lines: true
+			id: "37B9E7504D3047FE"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6B4D8D687EFE01B2"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1F791699829F06E7"
+				item: "moonstone:disintegrating_stone"
+				type: "item"
+			}]
+			x: -13.0d
+			y: -9.5d
+		}
+		{
+			dependencies: ["1CDB322B705B3211"]
+			hide_dependency_lines: true
+			id: "386D880E3CC2AC28"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "28F0C50DA1E23FA8"
+				table_id: 6485402438437413162L
+				type: "random"
+			}]
+			tasks: [{
+				id: "735DC09494BEB13D"
+				item: "moonstone:immortal"
+				type: "item"
+			}]
+			x: -11.0d
+			y: -9.5d
+		}
+	]
+	title: "遗物"
+}

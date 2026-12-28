@@ -1,0 +1,11 @@
+{
+  "blocks": [
+    {
+      "block": "minecraft:nether_quartz_ore",
+      "weight": 4
+    }
+  ],
+  "max_length": 4,
+  "size_variation": 0.5,
+  "weight": 3
+}

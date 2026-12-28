@@ -1,0 +1,19 @@
+{
+	id: "5A00C7281883A12A"
+	loot_size: 1
+	order_index: 1
+	rewards: [
+		{ item: "gobber2:gobber2_globette" }
+		{ count: 3, item: "minecraft:cooked_beef", weight: 10.0f }
+		{
+			type: "xp"
+			weight: 7.0f
+			xp: 250
+		}
+		{ item: "kubejs:goblin_coin", weight: 12.0f }
+		{ count: 2, item: "minecraft:iron_ingot", weight: 8.0f }
+		{ item: "minecraft:diamond", weight: 4.0f }
+		{ item: "celestial_core:treasure_fragment", weight: 2.5f }
+	]
+	title: "低级奖励"
+}

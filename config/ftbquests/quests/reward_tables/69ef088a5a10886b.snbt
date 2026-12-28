@@ -1,0 +1,11 @@
+{
+	id: "69EF088A5A10886B"
+	loot_size: 1
+	order_index: 2
+	rewards: [
+		{ count: 2, item: "kubejs:goblin_coin", weight: 3.0f }
+		{ count: 4, item: "kubejs:goblin_coin", weight: 2.0f }
+		{ count: 6, item: "kubejs:goblin_coin" }
+	]
+	title: "图鉴解锁奖励"
+}

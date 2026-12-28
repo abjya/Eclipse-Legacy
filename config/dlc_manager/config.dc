@@ -1,0 +1,14 @@
+[paths]
+dlcRoot = "DLC"
+resourcepackRoot = "resourcepacks"
+datapackRoot = "datapacks"
+taczRoot = "tacz"
+
+[ui]
+isUpdateManagerOn = true
+isUButtomShown = true
+isSelfUpdateAutoCheckOn = true
+isPresetFuncOn = true
+ShowOnFirstRun = false
+updateGithubRepo = "https://github.com/abjya/Eclipse-Legacy"
+modpackUrl = "https://github.com/abjya/Eclipse-Legacy"

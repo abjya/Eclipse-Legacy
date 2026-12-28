@@ -1,0 +1,840 @@
+{
+  "shopId": "el:smith_shop",
+  "displayName": {
+    "mode": "literal",
+    "value": "铁匠的秘宝"
+  },
+  "description": {
+    "mode": "literal",
+    "value": "铁匠的收藏，即使在概念的世界中仍然被妥善保管。"
+  },
+  "openCondition": {
+    "condition": "chronicle_engine:always"
+  },
+  "categories": [
+    {
+      "categoryId": "general",
+      "displayName": {
+        "mode": "literal",
+        "value": "枪机"
+      },
+      "sortOrder": 0,
+      "formatting": "WHITE"
+    },
+    {
+      "categoryId": "ammo",
+      "displayName": {
+        "mode": "literal",
+        "value": "弹药"
+      },
+      "sortOrder": 1,
+      "formatting": "WHITE"
+    }
+  ],
+  "entries": {
+    "bolt": {
+      "entryId": "bolt",
+      "displayName": {
+        "mode": "literal",
+        "value": "手枪枪机零件"
+      },
+      "costs": [
+        {
+          "type": "item",
+          "itemId": "kubejs:goblin_coin",
+          "count": 10
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "itemId": "kubejs:pistol_slide",
+          "count": 1
+        }
+      ],
+      "category": "general",
+      "visibleCondition": {
+        "condition": "chronicle_engine:always"
+      },
+      "sortOrder": 0
+    },
+    "smg_bolt": {
+      "entryId": "smg_bolt",
+      "displayName": {
+        "mode": "literal",
+        "value": "冲锋枪枪机零件"
+      },
+      "costs": [
+        {
+          "type": "item",
+          "itemId": "kubejs:goblin_coin",
+          "count": 10
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "itemId": "kubejs:smg_bolt",
+          "count": 1
+        }
+      ],
+      "category": "general",
+      "visibleCondition": {
+        "condition": "chronicle_engine:always"
+      },
+      "sortOrder": 1
+    },
+    "sniper_bolt": {
+      "entryId": "sniper_bolt",
+      "displayName": {
+        "mode": "literal",
+        "value": "狙击枪枪机零件"
+      },
+      "costs": [
+        {
+          "type": "item",
+          "itemId": "kubejs:goblin_coin",
+          "count": 10
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "itemId": "kubejs:sniper_bolt",
+          "count": 1
+        }
+      ],
+      "category": "general",
+      "visibleCondition": {
+        "condition": "chronicle_engine:always"
+      },
+      "sortOrder": 2
+    },
+    "shotgun_bolt": {
+      "entryId": "shotgun_bolt",
+      "displayName": {
+        "mode": "literal",
+        "value": "霰弹枪枪机零件"
+      },
+      "costs": [
+        {
+          "type": "item",
+          "itemId": "kubejs:goblin_coin",
+          "count": 10
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "itemId": "kubejs:shotgun_bolt",
+          "count": 1
+        }
+      ],
+      "category": "general",
+      "visibleCondition": {
+        "condition": "chronicle_engine:always"
+      },
+      "sortOrder": 3
+    },
+    "rifle_bolt": {
+      "entryId": "rifle_bolt",
+      "displayName": {
+        "mode": "literal",
+        "value": "步枪枪机零件"
+      },
+      "costs": [
+        {
+          "type": "item",
+          "itemId": "kubejs:goblin_coin",
+          "count": 10
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "itemId": "kubejs:rifle_bolt",
+          "count": 1
+        }
+      ],
+      "category": "general",
+      "visibleCondition": {
+        "condition": "chronicle_engine:always"
+      },
+      "sortOrder": 4
+    },
+    "machine_gun_bolt": {
+      "entryId": "machine_gun_bolt",
+      "displayName": {
+        "mode": "literal",
+        "value": "机枪枪机零件"
+      },
+      "costs": [
+        {
+          "type": "item",
+          "itemId": "kubejs:goblin_coin",
+          "count": 10
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "itemId": "kubejs:machine_gun_bolt",
+          "count": 1
+        }
+      ],
+      "category": "general",
+      "visibleCondition": {
+        "condition": "chronicle_engine:always"
+      },
+      "sortOrder": 5
+    },
+    "ammo_12g": {
+      "entryId": "ammo_12g",
+      "displayName": {
+        "mode": "literal",
+        "value": "§912 号口径霰弹"
+      },
+      "costs": [
+        {
+          "type": "item",
+          "itemId": "kubejs:goblin_coin",
+          "count": 4
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "itemId": "tacz:ammo",
+          "count": 7,
+          "nbt": "{AmmoId:\"tacz:12g\"}"
+        }
+      ],
+      "category": "ammo",
+      "visibleCondition": {
+        "condition": "chronicle_engine:always"
+      },
+      "sortOrder": 0
+    },
+    "ammo_22wmr": {
+      "entryId": "ammo_22wmr",
+      "displayName": {
+        "mode": "literal",
+        "value": "§a.22 温彻斯特 马格南 步枪弹"
+      },
+      "costs": [
+        {
+          "type": "item",
+          "itemId": "kubejs:goblin_coin",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "itemId": "tacz:ammo",
+          "count": 7,
+          "nbt": "{AmmoId:\"tacz:22wmr\"}"
+        }
+      ],
+      "category": "ammo",
+      "visibleCondition": {
+        "condition": "chronicle_engine:always"
+      },
+      "sortOrder": 1
+    },
+    "ammo_308": {
+      "entryId": "ammo_308",
+      "displayName": {
+        "mode": "literal",
+        "value": "§b.308 温彻斯特 步枪弹"
+      },
+      "costs": [
+        {
+          "type": "item",
+          "itemId": "kubejs:goblin_coin",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "itemId": "tacz:ammo",
+          "count": 7,
+          "nbt": "{AmmoId:\"tacz:308\"}"
+        }
+      ],
+      "category": "ammo",
+      "visibleCondition": {
+        "condition": "chronicle_engine:always"
+      },
+      "sortOrder": 2
+    },
+    "ammo_30_06": {
+      "entryId": "ammo_30_06",
+      "displayName": {
+        "mode": "literal",
+        "value": "§c.30-06 春田 步枪弹"
+      },
+      "costs": [
+        {
+          "type": "item",
+          "itemId": "kubejs:goblin_coin",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "itemId": "tacz:ammo",
+          "count": 7,
+          "nbt": "{AmmoId:\"tacz:30_06\"}"
+        }
+      ],
+      "category": "ammo",
+      "visibleCondition": {
+        "condition": "chronicle_engine:always"
+      },
+      "sortOrder": 3
+    },
+    "ammo_338": {
+      "entryId": "ammo_338",
+      "displayName": {
+        "mode": "literal",
+        "value": "§c.338 拉普马格南 机枪弹"
+      },
+      "costs": [
+        {
+          "type": "item",
+          "itemId": "kubejs:goblin_coin",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "itemId": "tacz:ammo",
+          "count": 7,
+          "nbt": "{AmmoId:\"tacz:338\"}"
+        }
+      ],
+      "category": "ammo",
+      "visibleCondition": {
+        "condition": "chronicle_engine:always"
+      },
+      "sortOrder": 4
+    },
+    "ammo_357mag": {
+      "entryId": "ammo_357mag",
+      "displayName": {
+        "mode": "literal",
+        "value": "§c.357 马格南 手枪弹"
+      },
+      "costs": [
+        {
+          "type": "item",
+          "itemId": "kubejs:goblin_coin",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "itemId": "tacz:ammo",
+          "count": 10,
+          "nbt": "{AmmoId:\"tacz:357mag\"}"
+        }
+      ],
+      "category": "ammo",
+      "visibleCondition": {
+        "condition": "chronicle_engine:always"
+      },
+      "sortOrder": 5
+    },
+    "ammo_40mm": {
+      "entryId": "ammo_40mm",
+      "displayName": {
+        "mode": "literal",
+        "value": "§d40mm 榴弹"
+      },
+      "costs": [
+        {
+          "type": "item",
+          "itemId": "kubejs:goblin_coin",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "itemId": "tacz:ammo",
+          "count": 7,
+          "nbt": "{AmmoId:\"tacz:40mm\"}"
+        }
+      ],
+      "category": "ammo",
+      "visibleCondition": {
+        "condition": "chronicle_engine:always"
+      },
+      "sortOrder": 6
+    },
+    "ammo_45acp": {
+      "entryId": "ammo_45acp",
+      "displayName": {
+        "mode": "literal",
+        "value": "§a.45 ACP 手枪弹"
+      },
+      "costs": [
+        {
+          "type": "item",
+          "itemId": "kubejs:goblin_coin",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "itemId": "tacz:ammo",
+          "count": 10,
+          "nbt": "{AmmoId:\"tacz:45acp\"}"
+        }
+      ],
+      "category": "ammo",
+      "visibleCondition": {
+        "condition": "chronicle_engine:always"
+      },
+      "sortOrder": 7
+    },
+    "ammo_45_70": {
+      "entryId": "ammo_45_70",
+      "displayName": {
+        "mode": "literal",
+        "value": "§c.45-70 政府型步枪弹"
+      },
+      "costs": [
+        {
+          "type": "item",
+          "itemId": "kubejs:goblin_coin",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "itemId": "tacz:ammo",
+          "count": 7,
+          "nbt": "{AmmoId:\"tacz:45_70\"}"
+        }
+      ],
+      "category": "ammo",
+      "visibleCondition": {
+        "condition": "chronicle_engine:always"
+      },
+      "sortOrder": 8
+    },
+    "ammo_46x30": {
+      "entryId": "ammo_46x30",
+      "displayName": {
+        "mode": "literal",
+        "value": "§64.6x30mm 穿甲弹"
+      },
+      "costs": [
+        {
+          "type": "item",
+          "itemId": "kubejs:goblin_coin",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "itemId": "tacz:ammo",
+          "count": 7,
+          "nbt": "{AmmoId:\"tacz:46x30\"}"
+        }
+      ],
+      "category": "ammo",
+      "visibleCondition": {
+        "condition": "chronicle_engine:always"
+      },
+      "sortOrder": 9
+    },
+    "ammo_500mag": {
+      "entryId": "ammo_500mag",
+      "displayName": {
+        "mode": "literal",
+        "value": "§c.500 马格南 手枪弹"
+      },
+      "costs": [
+        {
+          "type": "item",
+          "itemId": "kubejs:goblin_coin",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "itemId": "tacz:ammo",
+          "count": 10,
+          "nbt": "{AmmoId:\"tacz:500mag\"}"
+        }
+      ],
+      "category": "ammo",
+      "visibleCondition": {
+        "condition": "chronicle_engine:always"
+      },
+      "sortOrder": 10
+    },
+    "ammo_50ae": {
+      "entryId": "ammo_50ae",
+      "displayName": {
+        "mode": "literal",
+        "value": "§c.50 AE 手枪弹"
+      },
+      "costs": [
+        {
+          "type": "item",
+          "itemId": "kubejs:goblin_coin",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "itemId": "tacz:ammo",
+          "count": 10,
+          "nbt": "{AmmoId:\"tacz:50ae\"}"
+        }
+      ],
+      "category": "ammo",
+      "visibleCondition": {
+        "condition": "chronicle_engine:always"
+      },
+      "sortOrder": 11
+    },
+    "ammo_50bmg": {
+      "entryId": "ammo_50bmg",
+      "displayName": {
+        "mode": "literal",
+        "value": "§c.50 BMG 机枪弹"
+      },
+      "costs": [
+        {
+          "type": "item",
+          "itemId": "kubejs:goblin_coin",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "itemId": "tacz:ammo",
+          "count": 7,
+          "nbt": "{AmmoId:\"tacz:50bmg\"}"
+        }
+      ],
+      "category": "ammo",
+      "visibleCondition": {
+        "condition": "chronicle_engine:always"
+      },
+      "sortOrder": 12
+    },
+    "ammo_545x39": {
+      "entryId": "ammo_545x39",
+      "displayName": {
+        "mode": "literal",
+        "value": "§e5.45x39mm 步枪弹"
+      },
+      "costs": [
+        {
+          "type": "item",
+          "itemId": "kubejs:goblin_coin",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "itemId": "tacz:ammo",
+          "count": 7,
+          "nbt": "{AmmoId:\"tacz:545x39\"}"
+        }
+      ],
+      "category": "ammo",
+      "visibleCondition": {
+        "condition": "chronicle_engine:always"
+      },
+      "sortOrder": 13
+    },
+    "ammo_556x45": {
+      "entryId": "ammo_556x45",
+      "displayName": {
+        "mode": "literal",
+        "value": "§e5.56x45mm 步枪弹"
+      },
+      "costs": [
+        {
+          "type": "item",
+          "itemId": "kubejs:goblin_coin",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "itemId": "tacz:ammo",
+          "count": 7,
+          "nbt": "{AmmoId:\"tacz:556x45\"}"
+        }
+      ],
+      "category": "ammo",
+      "visibleCondition": {
+        "condition": "chronicle_engine:always"
+      },
+      "sortOrder": 14
+    },
+    "ammo_57x28": {
+      "entryId": "ammo_57x28",
+      "displayName": {
+        "mode": "literal",
+        "value": "§65.7x28mm 穿甲弹"
+      },
+      "costs": [
+        {
+          "type": "item",
+          "itemId": "kubejs:goblin_coin",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "itemId": "tacz:ammo",
+          "count": 7,
+          "nbt": "{AmmoId:\"tacz:57x28\"}"
+        }
+      ],
+      "category": "ammo",
+      "visibleCondition": {
+        "condition": "chronicle_engine:always"
+      },
+      "sortOrder": 15
+    },
+    "ammo_58x42": {
+      "entryId": "ammo_58x42",
+      "displayName": {
+        "mode": "literal",
+        "value": "§e5.8x42mm 步枪弹"
+      },
+      "costs": [
+        {
+          "type": "item",
+          "itemId": "kubejs:goblin_coin",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "itemId": "tacz:ammo",
+          "count": 7,
+          "nbt": "{AmmoId:\"tacz:58x42\"}"
+        }
+      ],
+      "category": "ammo",
+      "visibleCondition": {
+        "condition": "chronicle_engine:always"
+      },
+      "sortOrder": 16
+    },
+    "ammo_68x51fury": {
+      "entryId": "ammo_68x51fury",
+      "displayName": {
+        "mode": "literal",
+        "value": "§b6.8x51mm 步枪弹"
+      },
+      "costs": [
+        {
+          "type": "item",
+          "itemId": "kubejs:goblin_coin",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "itemId": "tacz:ammo",
+          "count": 7,
+          "nbt": "{AmmoId:\"tacz:68x51fury\"}"
+        }
+      ],
+      "category": "ammo",
+      "visibleCondition": {
+        "condition": "chronicle_engine:always"
+      },
+      "sortOrder": 17
+    },
+    "ammo_762x25": {
+      "entryId": "ammo_762x25",
+      "displayName": {
+        "mode": "literal",
+        "value": "§a7.62x25mm 手枪弹"
+      },
+      "costs": [
+        {
+          "type": "item",
+          "itemId": "kubejs:goblin_coin",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "itemId": "tacz:ammo",
+          "count": 10,
+          "nbt": "{AmmoId:\"tacz:762x25\"}"
+        }
+      ],
+      "category": "ammo",
+      "visibleCondition": {
+        "condition": "chronicle_engine:always"
+      },
+      "sortOrder": 18
+    },
+    "ammo_762x39": {
+      "entryId": "ammo_762x39",
+      "displayName": {
+        "mode": "literal",
+        "value": "§e7.62x39mm 步枪弹"
+      },
+      "costs": [
+        {
+          "type": "item",
+          "itemId": "kubejs:goblin_coin",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "itemId": "tacz:ammo",
+          "count": 7,
+          "nbt": "{AmmoId:\"tacz:762x39\"}"
+        }
+      ],
+      "category": "ammo",
+      "visibleCondition": {
+        "condition": "chronicle_engine:always"
+      },
+      "sortOrder": 19
+    },
+    "ammo_762x54": {
+      "entryId": "ammo_762x54",
+      "displayName": {
+        "mode": "literal",
+        "value": "§b7.62x54mm 步枪弹"
+      },
+      "costs": [
+        {
+          "type": "item",
+          "itemId": "kubejs:goblin_coin",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "itemId": "tacz:ammo",
+          "count": 7,
+          "nbt": "{AmmoId:\"tacz:762x54\"}"
+        }
+      ],
+      "category": "ammo",
+      "visibleCondition": {
+        "condition": "chronicle_engine:always"
+      },
+      "sortOrder": 20
+    },
+    "ammo_792x57": {
+      "entryId": "ammo_792x57",
+      "displayName": {
+        "mode": "literal",
+        "value": "§b8mm 毛瑟 步枪弹"
+      },
+      "costs": [
+        {
+          "type": "item",
+          "itemId": "kubejs:goblin_coin",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "itemId": "tacz:ammo",
+          "count": 7,
+          "nbt": "{AmmoId:\"tacz:792x57\"}"
+        }
+      ],
+      "category": "ammo",
+      "visibleCondition": {
+        "condition": "chronicle_engine:always"
+      },
+      "sortOrder": 21
+    },
+    "ammo_9mm": {
+      "entryId": "ammo_9mm",
+      "displayName": {
+        "mode": "literal",
+        "value": "§a9mm 手枪弹"
+      },
+      "costs": [
+        {
+          "type": "item",
+          "itemId": "kubejs:goblin_coin",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "itemId": "tacz:ammo",
+          "count": 10,
+          "nbt": "{AmmoId:\"tacz:9mm\"}"
+        }
+      ],
+      "category": "ammo",
+      "visibleCondition": {
+        "condition": "chronicle_engine:always"
+      },
+      "sortOrder": 22
+    },
+    "ammo_rpg_rocket": {
+      "entryId": "ammo_rpg_rocket",
+      "displayName": {
+        "mode": "literal",
+        "value": "§dRPG-7 火箭弹"
+      },
+      "costs": [
+        {
+          "type": "item",
+          "itemId": "kubejs:goblin_coin",
+          "count": 42
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "itemId": "tacz:ammo",
+          "count": 7,
+          "nbt": "{AmmoId:\"tacz:rpg_rocket\"}"
+        }
+      ],
+      "category": "ammo",
+      "visibleCondition": {
+        "condition": "chronicle_engine:always"
+      },
+      "sortOrder": 23
+    }
+  }
+}
