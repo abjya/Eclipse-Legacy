@@ -227,7 +227,10 @@ LevelEvents.tick(event => {
             let players = level.getPlayers();
             players.forEach(player => {
                 player.addEffect(new MobEffectInstance('minecraft:night_vision', 30, 0))
-                player.addEffect(new MobEffectInstance('kubejs:eclipse', 5, 4))
+                let harmless = global.isEquippedSeed(player);
+                let eclipseId = harmless ? 'kubejs:eclipse_harmless' : 'kubejs:eclipse';
+                let eclipseEffect = BuiltInRegistries.MOB_EFFECT.get(new ResourceLocation(eclipseId));
+                player.addEffect(new MobEffectInstance(eclipseEffect, 5, 4, false, !harmless, true))
                 player.addEffect(new MobEffectInstance('minecraft:weakness', 5, 2))
             })
         } else if (cE == 'ghoulTide') {

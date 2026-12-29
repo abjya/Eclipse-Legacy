@@ -8,7 +8,10 @@ PlayerEvents.tick(event => {
     let player = event.player;
     if (!player.isAlive()) return;
     if (player.hasEffect('kubejs:anchor_blessing') || player.hasEffect('kubejs:eclipse_resistance')) return;
-    player.addEffect(new MobEffectInstance('kubejs:eclipse', 40, 0));
+    let harmless = global.isEquippedSeed(player);
+    let eclipseId = harmless ? 'kubejs:eclipse_harmless' : 'kubejs:eclipse';
+    let eclipseEffect = BuiltInRegistries.MOB_EFFECT.get(new ResourceLocation(eclipseId));
+    player.addEffect(new MobEffectInstance(eclipseEffect, 40, 0, false, !harmless, true));
 })
 
 const ANCHOR_BIND_QUEST_ID = '33ECE58890D41A35'

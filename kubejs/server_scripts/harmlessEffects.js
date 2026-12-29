@@ -23,9 +23,19 @@ NativeEvents.onEvent(HarmlessEffectAddedEvent, event => {
     let duration = instance.getDuration()
     let amplifier = instance.getAmplifier()
     let ambient = instance.isAmbient()
-    let visible = instance.isVisible()
-    let showIcon = instance.showIcon()
 
-    player.removeEffect(effect)
-    player.addEffect(new MobEffectInstance(harmless, duration, amplifier, ambient, visible, showIcon))
+    player.addEffect(new MobEffectInstance(harmless, duration, amplifier, ambient, false, true))
+
+    // MobEffectEvent.Added fires before Forge writes the new effect into the
+    // active effects map, so removing it inside this event is a no-op.
+    // Convert the effect, then strip the original on the next tick.
+    let harmfulId = id
+    let server = player.server
+    if (!server) return
+    server.scheduleInTicks(1, () => {
+        if (!player.isAlive()) return
+        if (player.hasEffect(harmfulId)) {
+            player.removeEffect(harmfulId)
+        }
+    })
 })
