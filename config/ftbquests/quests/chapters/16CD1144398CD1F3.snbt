@@ -109,16 +109,7 @@
 			}]
 			tasks: [{
 				id: "0BD6B1AB128726AB"
-				item: {
-					Count: 1
-					id: "kubejs:void_ember"
-					tag: {
-						Enchantments: [{
-							id: "minecraft:binding_curse"
-							lvl: 1
-						}]
-					}
-				}
+				item: "kubejs:void_ember"
 				type: "item"
 			}]
 			x: 0.0d

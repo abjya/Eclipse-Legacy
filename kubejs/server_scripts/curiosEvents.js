@@ -43,26 +43,24 @@ PlayerEvents.tick(event => {
     let player = event.player
     if (!player.isAlive()) return
 
-    let hasHeart = curiosHelper.findFirstCurio(player, 'kubejs:devouring_heart').isPresent()
-    let flagged = player.persistentData.getBoolean('abyssEyeSlot')
+    let handler = curiosHelper.getCuriosHandler(player).orElse(null)
+    if (handler == null) return
 
-    if (hasHeart && !flagged) {
-        let handler = curiosHelper.getCuriosHandler(player).orElse(null)
-        if (handler != null) {
+    let hasHeart = curiosHelper.findFirstCurio(player, 'kubejs:devouring_heart').isPresent()
+    let stacksHandler = handler.getStacksHandler('abyss_eye').orElse(null)
+    let slots = stacksHandler != null ? stacksHandler.getStacks().getSlots() : 0
+
+    if (hasHeart) {
+        if (slots <= 0) {
             try {
-                handler.addTransientSlotModifier('abyss_eye', ABYSS_EYE_UUID, 'devouring_heart_slot', 1.0, SlotOperation.ADDITION)
-                player.persistentData.putBoolean('abyssEyeSlot', true)
+                handler.addPermanentSlotModifier('abyss_eye', ABYSS_EYE_UUID, 'devouring_heart_slot', 1.0, SlotOperation.ADDITION)
             } catch (err) {
             }
         }
-    } else if (!hasHeart && flagged) {
-        let handler = curiosHelper.getCuriosHandler(player).orElse(null)
-        if (handler != null) {
-            try {
-                handler.removeSlotModifier('abyss_eye', ABYSS_EYE_UUID)
-            } catch (err) {
-            }
-            player.persistentData.putBoolean('abyssEyeSlot', false)
+    } else {
+        try {
+            handler.removeSlotModifier('abyss_eye', ABYSS_EYE_UUID)
+        } catch (err) {
         }
     }
 })

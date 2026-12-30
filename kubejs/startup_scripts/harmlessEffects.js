@@ -1,5 +1,9 @@
 // 由 harmful 导出表自动生成：同名、同图标的无害药水效果
-const HarmlessEffectComponent = Java.loadClass('net.minecraft.network.chat.Component')
+const HarmlessEffectName = Java.loadClass('net.minecraft.network.chat.Component')
+// 统一在本地化名称前加“无害化的”，保留原效果名的翻译与颜色
+const HarmlessEffectComponent = {
+    translatable: key => HarmlessEffectName.literal('无害化的').append(HarmlessEffectName.translatable(key))
+}
 StartupEvents.registry('mob_effect', event => {
     event.create('alexscaves:bubbled_harmless')
         .displayName(HarmlessEffectComponent.translatable('effect.alexscaves.bubbled'))

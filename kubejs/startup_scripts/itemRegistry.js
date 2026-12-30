@@ -103,7 +103,7 @@ StartupEvents.registry('item', event => {
         .maxStackSize(64)
         .glow(true)
         .displayName('§5深渊之果')
-        .tooltip('§e材料，佩戴吞噬之核击杀传奇怪物均有5%概率获得。')
+        .tooltip('§e材料，佩戴吞噬之核击杀 Legendary Monsters 生物时，有35%概率额外掉落。')
     event.create('contribution_point')
         .texture('kubejs:item/contribution_point')
         .maxStackSize(64)

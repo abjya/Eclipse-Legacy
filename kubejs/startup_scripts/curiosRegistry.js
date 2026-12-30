@@ -127,7 +127,10 @@ StartupEvents.registry('item', event => {
                     'addition'
                 )
                 .canEquip((slotContext, stack) => true)
-                .canUnequip((slotContext, stack) => true)
+                .canUnequip((slotContext, stack) => {
+                    let wearer = slotContext.getWearer()
+                    return wearer != null && wearer.isPlayer() && wearer.isCreative()
+                })
         )
         .tag('curios:eclipse_root')
     event.create('devouring_heart')
@@ -153,7 +156,10 @@ StartupEvents.registry('item', event => {
                     'addition'
                 )
                 .canEquip((slotContext, stack) => true)
-                .canUnequip((slotContext, stack) => true)
+                .canUnequip((slotContext, stack) => {
+                    let wearer = slotContext.getWearer()
+                    return wearer != null && wearer.isPlayer() && wearer.isCreative()
+                })
         )
         .tag('curios:eclipse_root')
     event.create('void_ember')
@@ -172,7 +178,10 @@ StartupEvents.registry('item', event => {
         .attachCuriosCapability(
             CuriosJSCapabilityBuilder.create()
                 .canEquip((slotContext, stack) => true)
-                .canUnequip((slotContext, stack) => true)
+                .canUnequip((slotContext, stack) => {
+                    let wearer = slotContext.getWearer()
+                    return wearer != null && wearer.isPlayer() && wearer.isCreative()
+                })
         )
         .tag('curios:eclipse_root')
     event.create('eclipse_cata')
