@@ -201,7 +201,7 @@
 		}
 		{
 			dependencies: ["069F3422C676E939"]
-			description: ["不选的话一大堆饰品用不了"]
+			description: ["一直不选的话一大堆饰品用不了"]
 			id: "45B453D2437BE55E"
 			optional: true
 			quest_enhance_disable_scroll_paging: false
@@ -210,7 +210,7 @@
 				item: "celestial_artifacts:catastrophe_scroll"
 				type: "item"
 			}]
-			subtitle: "不选也能通关，真的"
+			subtitle: "不建议开局就领取，此饰品并没有佩戴时长要求，开局就领可能会牢"
 			tasks: [{
 				id: "18E88BA765367A98"
 				title: "灾厄之册（可选）"

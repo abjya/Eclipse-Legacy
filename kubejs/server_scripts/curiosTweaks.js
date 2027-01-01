@@ -89,6 +89,17 @@ function getRight(player) {
     return itemStack;
 }
 
+NativeEvents.onEvent(LivingDamageEvent, event => {
+    let attacker = event.source.actual;
+    if (!attacker || !attacker.isPlayer()) return;
+
+    if (!isEquippedRight(attacker)) return;
+
+    if (attacker.getAttribute('eclipse_legacy:erosion_index') < 0.5) return;
+
+    event.amount *= 1.6;
+})
+
 // 我讨厌空值判断
 PlayerEvents.tick(event => {
     let player = event.player;

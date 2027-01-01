@@ -1,7 +1,7 @@
 {
 	id: "5A00C7281883A12A"
 	loot_size: 1
-	order_index: 1
+	order_index: 0
 	rewards: [
 		{ item: "gobber2:gobber2_globette" }
 		{ count: 3, item: "minecraft:cooked_beef", weight: 10.0f }

@@ -29,7 +29,9 @@ NativeEvents.onEvent(LivingDamageEvent, event => {
     if (!attacker || !attacker.isPlayer()) return;
 
     if (global.isEquippedSeed(attacker)) {
-        event.amount *= 0.3;
+        let mtp = 0;
+        if (attacker.getAttribute('eclipse_legacy:erosion_index') > 0) mtp = Math.abs(attacker.getAttribute('eclipse_legacy:erosion_index'))
+        event.amount *= (0.3 + mtp);
     }
 })
 
@@ -89,7 +91,9 @@ NativeEvents.onEvent(LivingDamageEvent, event => {
 TimelessGunEvents.entityHurtByGunPre(event => {
     if (event.isHeadShot()) {
         if (event.attacker.isPlayer() && global.isEquippedHeart(event.attacker)) {
-            event.setBaseAmount(event.getBaseAmount() + (event.attacker.getMaxHealth() - event.attacker.getHealth()))
+            let mtp = 0;
+            if (event.attacker.getAttribute('eclipse_legacy:erosion_index') < 0) mtp = Math.abs(event.attacker.getAttribute('eclipse_legacy:erosion_index'));
+            event.setBaseAmount(event.getBaseAmount() + (event.attacker.getMaxHealth() - event.attacker.getHealth()) * (1 + mtp))
         }
     }
 })
@@ -125,7 +129,9 @@ NativeEvents.onEvent(LivingDeathEvent, event => {
     let player = source;
     if (!global.isEquippedHeart(player)) return;
 
-    if (Math.random() < 0.6) {
+    let mtp = 0;
+    if (source.getAttribute('eclipse_legacy:erosion_index') < 0) mtp = Math.abs(source.getAttribute('eclipse_legacy:erosion_index'))
+    if (Math.random() < 0.6 - mtp) {
         let maxHealth = player.getMaxHealth();
         let healAmount = maxHealth * 0.08;
         let newHealth = Math.min(maxHealth, player.getHealth() + healAmount);

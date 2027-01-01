@@ -23,7 +23,7 @@ StartupEvents.registry('item', event => {
         .texture('celestial_artifacts:item/curios/back/titan_scabbard')
         .maxStackSize(1)
         .displayName('§b深渊泰坦剑鞘')
-        .tooltip('§3当前生命值越低，你的子弹伤害越高。')
+        .tooltip('§3当前生命值越低，你的子弹伤害越高，此效果受到§5侵蚀指数§3影响。')
         .tooltip('§7可通过§5影蚀叩问§7制作。')
         .attachCuriosCapability(
             CuriosJSCapabilityBuilder.create()
@@ -115,7 +115,7 @@ StartupEvents.registry('item', event => {
         .tooltip('§7这是你选择的影蚀......因此你无法剥离它。')
         .tooltip('§7鉴于你对它的慷慨接纳，它也会为你提供一些...特殊效果。')
         .tooltip('-§c最大生命值 §7+ §615')
-        .tooltip('-§e造成伤害 §7降低 §670%')
+        .tooltip('-§e造成伤害§7降低§670%，降低的倍率受到§5侵蚀指数§7影响，但绝对值越大，倍率越低，可能反转为增伤。')
         .tooltip('-§5任何负面效果均会被它无害化。')
         .tooltip('-&u戴上后，将能获得人心最恐惧之物的力量。')
         .attachCuriosCapability(
@@ -142,10 +142,10 @@ StartupEvents.registry('item', event => {
         .tooltip('-§c最大生命值 §7+ §6120')
         .tooltip('-§e造成伤害 §7降低 §630%')
         .tooltip('-§b受到伤害 §7提高 §630%§7，然而，如果本次受到的伤害在因为此效果叠加后，超过了最大生命值的§650%§7则不叠加')
-        .tooltip('-§e枪械爆头伤害§7提高等同于当前§6已损失生命值§7的伤害。')
+        .tooltip('-§e枪械爆头伤害§7提高等同于当前§6已损失生命值§7的伤害，此效果受到§5侵蚀指数§7影响。')
         .tooltip('-§5你所食用的物品减少§680%§5效用。')
         .tooltip('-§5对于任何伤害都具有等同于已损失生命值百分比的减伤，最大§670%§5。')
-        .tooltip('-§5击杀任意生物均有§660%§5概率令你恢复§68%§5的最大生命值。')
+        .tooltip('-§5击杀任意生物均有§660%§5概率令你恢复§68%§5的最大生命值，概率受到§5侵蚀指数§5影响，但绝对值越大，概率越低。')
         .tooltip('-&g戴上后，获得触及深渊的权利。')
         .attachCuriosCapability(
             CuriosJSCapabilityBuilder.create()

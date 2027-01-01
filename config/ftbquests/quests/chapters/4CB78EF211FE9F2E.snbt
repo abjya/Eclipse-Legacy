@@ -29,6 +29,7 @@
 				"你睁开了眼，浑身酸痛。"
 				"但看着那些自黑暗中不停浮现的怪物，你知道没有时间去弄清自己在这里的原因，你必须尽快活下去。"
 				"就在这时，&5它们&f出现了。"
+				"&o&o进入世界时，你的身边会环绕着它们，对准其一可以查看具体效果，右键以选择。&r"
 				"{@pagebreak}"
 				"&l侵蚀之种"
 				"&o&7-大幅提升你的生命力"
@@ -46,7 +47,7 @@
 				"&o&7-你越虚弱就越是坚韧"
 				"&o&7-触及深渊的奥秘"
 				"{@pagebreak}"
-				"&l虚空余烬（此路线尚未完善，请不要选择）"
+				"&l虚空余烬（此路线尚未完善，暂无法选择）"
 				"&o&7-常能忽视外界带来的干扰"
 				"&o&7-你感到攻击他人毫无意义"
 				"&o&7-生命垂危时你会更加冷静"
@@ -68,7 +69,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "&7选一个吧。（翻页可查看物品信息）"
+			subtitle: "此任务奖励包含重要物品"
 			tasks: [{
 				id: "2C2D5565A5B00578"
 				title: "初醒"
@@ -79,7 +80,10 @@
 		}
 		{
 			dependencies: ["68A09B5BDE028477"]
-			description: ["为了在陌生的地方活下去，你决定先凭借自己不知道哪里来的记忆造点什么......"]
+			description: [
+				"为了在陌生的地方活下去，你决定先凭借自己不知道哪里来的记忆造点什么。"
+				"制作一个工作台以便于之后的事情。"
+			]
 			id: "79730360F54F2808"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -343,6 +347,28 @@
 			}]
 			x: 7.5d
 			y: 2.0d
+		}
+		{
+			description: [
+				""
+				"{\"underlined\":true,\"color\":\"aqua\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"7F379B4FA1727B3E/1\"},\"text\":\"点我跳转到相关介绍\"}"
+			]
+			id: "1FED68BA2F038989"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "1C50B09E4E36C2C3"
+				item: {
+					Count: 1
+					id: "ftbfiltersystem:smart_filter"
+					tag: {
+						"ftbfiltersystem:filter": "or(item_tag(kubejs:knowledge))"
+					}
+				}
+				title: "任意承载有情绪特质的书籍或纸条"
+				type: "item"
+			}]
+			x: 7.5d
+			y: -2.0d
 		}
 	]
 	title: "vol.1 苏醒与扎根"

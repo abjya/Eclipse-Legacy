@@ -126,6 +126,7 @@ ItemEvents.tooltip(event => {
         Text.of('&u每次复活后都将获得二十分钟的影蚀抗性。')
     ])
     event.add('moonstone:nightmare_base_start_power', [
+        Text.of('&u侵蚀指数大于于或等于+0.5时，最终伤害提高60%。'),
         Text.of('&u所有正面药水效果（包括抗性提升）等级变为1，且等级保持相同。'),
         Text.of('&u佩戴时，你获得过的所有负面效果都会被记录下，每获得过（无需持续）两个不重复的负面效果，你身上的正面效果（不包括抗性提升）等级+1')
     ])

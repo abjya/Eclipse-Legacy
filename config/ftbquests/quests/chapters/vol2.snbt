@@ -234,7 +234,7 @@
 			icon: "cataclysm:void_eye"
 			id: "2AE19BD113683204"
 			quest_enhance_disable_scroll_paging: false
-			subtitle: "此生物拥有回忆：&e终垒"
+			subtitle: "此生物拥有回忆：&e终垒\\n&7注意，用于击杀末影守卫的武器请不要丢弃，后面会有用"
 			tasks: [{
 				entity: "cataclysm:ender_guardian"
 				id: "3F9E8860B8EA4A7A"

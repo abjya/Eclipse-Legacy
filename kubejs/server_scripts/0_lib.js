@@ -122,6 +122,24 @@ function isEquippedAbyss(entity) {
 // 谁是墓碑
 ServerEvents.tags('item', event => {
     event.add('kubejs:gravestone', /.*gravestone.*/);
+    // 有情绪特质的书籍与纸条
+    event.add('kubejs:knowledge', 'kubejs:lore_research_notes');
+    event.add('kubejs:knowledge', 'kubejs:lore_wall_log');
+    event.add('kubejs:knowledge', 'kubejs:lore_heretic_notes');
+    event.add('kubejs:knowledge', 'kubejs:lore_soldier_letter');
+    event.add('kubejs:knowledge', 'kubejs:lore_blacksmith_letter');
+    event.add('kubejs:knowledge', 'kubejs:lore_last_chant');
+    event.add('kubejs:knowledge', 'kubejs:lore_medic_log');
+    event.add('kubejs:knowledge', 'kubejs:lore_secret_letter');
+    event.add('kubejs:knowledge', 'kubejs:lore_deserter_note');
+    event.add('kubejs:knowledge', 'kubejs:lore_last_chant_two');
+    event.add('kubejs:knowledge', 'kubejs:lore_fastfood_menu');
+    event.add('kubejs:knowledge', 'kubejs:lore_engineer_notes');
+    event.add('kubejs:knowledge', 'kubejs:lore_noble_love_letter');
+    event.add('kubejs:knowledge', 'kubejs:lore_captain_log');
+    event.add('kubejs:knowledge', 'kubejs:lore_bloody_message');
+    event.add('kubejs:knowledge', 'kubejs:lore_tom_doodle');
+    event.add('kubejs:knowledge', 'kubejs:lore_crumpled_paper');
     event.add('kubejs:hammer', /.*gobber2:gobber2_hammer.*/);
     event.add('kubejs:pixie_jar', /.*pixie_jar_(?!empty).*/);
     event.add('curios:scabbard', /.*scabbard.*/)
@@ -152,4 +170,3 @@ global.isHarmfulEffect = function(effect) {
     if (!mobEffect || !mobEffect.getCategory) return false
     return mobEffect.getCategory() === MobEffectCategory.HARMFUL
 }
-

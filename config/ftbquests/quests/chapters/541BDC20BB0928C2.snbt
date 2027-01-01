@@ -13,6 +13,8 @@
 			dependencies: ["50ED4B4FA2A9C707"]
 			description: [
 				"本包的精致存储对于64k磁盘的制作作了专门简化处理。"
+				"本包的枪械制作通常和BOSS强相关，建议对BOSS掉落物按默认U键来查看其可制作的枪械。"
+				"一把高dps的枪械对战斗至关重要，有一些枪械可以被涂装。"
 				"{@pagebreak}"
 				"说到底你只是对那些技术有点兴趣的普通人..."
 				"因此不一定能完全复现文明社会的工业，只能说勉强满足需求就好。"
@@ -1128,6 +1130,30 @@
 			title: "狂风吹拂"
 			x: 0.5d
 			y: -4.0d
+		}
+		{
+			dependencies: ["22499DD266A08103"]
+			description: [
+				"在背包中拿起虹彩钻石右键消耗一个并将可涂装的枪械涂装为对应的样式，再次右键可以恢复。涂装对枪械数值没有影响，仅影响外观。"
+				"目前可涂装的枪械如下："
+				"M4A1 卡宾枪 -- Et Omnia Vanitas（梓）"
+				"HK-416A5 突击步枪 -- FOX-416式突击步枪（雪乃）"
+				"UMP45 冲锋枪 -- FOX-45式冲锋枪（胡桃）"
+				"UZI 冲锋枪 -- 超越沉思（夏）"
+				"M870 霰弹枪 -- FOX-870式霰弹枪（妮可）"
+				"M134 转管机枪 -- 小型机关枪V（野宫）"
+			]
+			id: "0DBA85974C0916B6"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "“私货图鉴”"
+			tasks: [{
+				id: "01D1D1A4EF593E35"
+				item: "terramity:iridescent_shard"
+				type: "item"
+			}]
+			title: "枪械涂装"
+			x: 3.0d
+			y: -2.5d
 		}
 	]
 	title: "造点什么"
