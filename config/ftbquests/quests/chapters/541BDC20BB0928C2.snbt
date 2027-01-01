@@ -10,7 +10,6 @@
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["50ED4B4FA2A9C707"]
 			description: [
 				"本包的精致存储对于64k磁盘的制作作了专门简化处理。"
 				"本包的枪械制作通常和BOSS强相关，建议对BOSS掉落物按默认U键来查看其可制作的枪械。"
