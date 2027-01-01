@@ -23,7 +23,7 @@
 				"&e欢迎来到《遗迹契约：蚀日重生》的世界！"
 				"&b这是我的第一个整合包，几乎所有知识都是靠向他人提问和自己一点点摸索得到的，因此，无论是剧情、设定、游戏性上，比起那些优秀的整合包还有非常大的一段距离。"
 				"我深知这一点，因此也欢迎大家加入我们的QQ群，为我们提供宝贵的建议！此外，即使你没有要提的建议，也可以来群里愉快地聊天！"
-				"&9QQ群号：1106458760"
+				"&9QQ群号：NaN"
 			]
 			id: "4FF6A2AB57D0BE74"
 			quest_enhance_disable_scroll_paging: false
@@ -228,6 +228,7 @@
 			id: "7C9342222169F090"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
+				auto: "enabled"
 				command: "/gamerule darknessUpdate 0"
 				elevate_perms: true
 				id: "1F60686F6674FD43"
