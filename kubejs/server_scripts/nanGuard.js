@@ -29,6 +29,7 @@ function nanGuardFix(entity) {
 }
 
 NativeEvents.onEvent('lowest', false, LivingHurtEvent, event => {
+    if (event.source.is(DamageTypes.GENERIC_KILL)) return; // /kill 的伤害是 generic_kill + Float.MAX_VALUE，不能被 NaN 守卫归零
     let entity = event.entity;
     if (!entity || !entity.isLiving()) return;
 
@@ -41,6 +42,7 @@ NativeEvents.onEvent('lowest', false, LivingHurtEvent, event => {
 })
 
 NativeEvents.onEvent('lowest', false, LivingDamageEvent, event => {
+    if (event.source.is(DamageTypes.GENERIC_KILL)) return;
     let entity = event.entity;
     if (!entity || !entity.isLiving()) return;
 

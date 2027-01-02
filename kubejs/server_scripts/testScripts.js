@@ -30,7 +30,6 @@ PlayerEvents.chat(event => {
         if (!server) return;
 
         let spD = server.persistentData;
-        let cE = spD.getString('currentEvent');
         let condition = spD.getString('eventCondition');
 
         if (condition === 'process') {
@@ -39,42 +38,11 @@ PlayerEvents.chat(event => {
         }
 
         spD.putString('eventCondition', 'process');
-        spD.putString('currentEvent', 'bloodMoon');
-        level.tell('§4正在发生血潮！');
-
-        let players = level.getPlayers();
-        if (players.size() === 0) return;
-
-        let playere = players[Math.floor(Math.random() * players.size())];
-
-        server.scheduleInTicks(1, () => {
-            let level = server.getLevel(playere.level.dimension); 
-            if (!level) return;
-
-            let bs = level.createEntity('kubejs:blight_sovereign');
-            if (!bs) return;
-
-            let pos = findSafePosition(playere);
-
-            if (!pos) {
-                player.tell('§c无法找到安全位置生成血潮Boss！');
-                spD.putString('eventCondition', 'normal');
-                return;
-            }
-
-            let { x, y, z } = pos;
-
-            bs.setPos(x, y, z);
-            bs.setNoGravity(true)
-            spD.putFloat('bsx', x);
-            spD.putFloat('bsy', y);
-            spD.putFloat('bsz', z);
-
-            bs.spawn();
-
-            spD.putString('bmUUID', bs.getUuid().toString());
-            player.tell('§a血潮事件已成功触发！');
-        })
+        spD.putString('currentEvent', 'ghoulTide');
+        spD.putLong('eventEndTime', level.time + 16 * 60 * 20);
+        level.tell('§1腐臭味充斥在空气中......');
+        level.tell('§1正在发生尸鬼潮！');
+        player.tell('§a尸鬼潮事件已成功触发！');
     }
     if (message == '旧日回响事件111') {
         let server = event.server;

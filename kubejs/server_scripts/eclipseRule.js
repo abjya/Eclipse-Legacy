@@ -114,7 +114,7 @@ EntityEvents.spawned(event => {
     if (baseName.includes(prefix)) return;
 
     // 词条部分
-    let suffixes = getRandomItems(affixesLst, lvlc + getRandomArbitrary(1, lvlc + 2))
+    let suffixes = getRandomItems(affixesLst, lvlc + 1)
     entity.persistentData.put('affixes', suffixes)
 
     // 命运之诗

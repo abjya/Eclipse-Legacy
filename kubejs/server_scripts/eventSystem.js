@@ -30,25 +30,36 @@ PlayerEvents.loggedIn(event => {
         player.tell('§7当前世界中一片安宁。')
     }
 })
-// 随机生成时安全位置查找
+// 某个坐标是不是空气
+function isAirAt(level, x, y, z) {
+    let id = String(level.getBlock(x, y, z).id)
+    return id == 'minecraft:air' || id == 'minecraft:cave_air' || id == 'minecraft:void_air'
+}
+
+// 在 (x, z) 这一列从 startY 往下找能站人的位置：脚和头都是空气，脚下不是空气
+function findStandY(level, x, z, startY, depth) {
+    for (let dy = 0; dy < depth; dy++) {
+        let y = startY - dy
+        if (isAirAt(level, x, y, z) && isAirAt(level, x, y + 1, z) && !isAirAt(level, x, y - 1, z)) {
+            return y
+        }
+    }
+    return null
+}
+
+// 随机生成时安全位置查找（原来只检查一格空气，会落在墙里或半空）
 // 坏了，player还真不一定是player
 function findSafePosition(player) {
     let level = player.level
-    let x = player.x
-    let y = player.y + 3
-    let z = player.z
-
-    for (let i = 0; i< 100; i++) {
-        x = player.x + (Math.random() - 0.5) * 2 * getRandomArbitrary(20, 50)
-        y = player.y + getRandomArbitrary(2, 5)
-        z = player.z + (Math.random() - 0.5) * 2 * getRandomArbitrary(20, 50)
-
-        if (level.getBlock(x, y, z).id == 'minecraft:air') {
-            break;
+    for (let i = 0; i < 100; i++) {
+        let x = Math.floor(player.x + (Math.random() - 0.5) * 2 * getRandomArbitrary(20, 50))
+        let z = Math.floor(player.z + (Math.random() - 0.5) * 2 * getRandomArbitrary(20, 50))
+        let y = findStandY(level, x, z, Math.floor(player.y) + 5, 16)
+        if (y !== null) {
+            return {x: x + 0.5, y: y, z: z + 0.5}
         }
     }
-
-    return {x: x, y: y, z: z};
+    return {x: player.x, y: player.y + 2, z: player.z}
 }
 
 ServerEvents.loaded(event => {
@@ -196,12 +207,12 @@ LevelEvents.tick(event => {
                 let entities = level.getEntitiesWithin(bs.getBoundingBox().inflate(64));
 
                 // 血潮期间限制影蚀生物总量，避免大量 Geo 生物造成卡顿
-                let blightCap = 12;
-                let spawnBatch = 3;
+                let blightCap = 8;
+                let spawnBatch = 2;
                 let blightCount = 0;
 
                 entities.forEach(entity => {
-                    if (bmMobTypes.includes(entity.getEntityType().toString())) {
+                    if (entity && entity.isMonster()) {
                         blightCount ++;
                     }
                 })
@@ -241,11 +252,25 @@ LevelEvents.tick(event => {
 
             if (level.time % 100 === 0) {
                 players.forEach(player => {
-                    if (Math.random() > 0.7) return
+                    // 刷怪限流：玩家周围 48 格内的敌对生物超过 16 只就不再补
+                    let nearby = 0
+                    level.getEntitiesWithin(player.getBoundingBox().inflate(48)).forEach(e => {
+                        if (e && e.isMonster()) nearby++
+                    })
+                    if (nearby >= 16) return
+                    if (Math.random() > 0.35) return
                     let dx = getRandomArbitrary(-8, 8)
                     let dz = getRandomArbitrary(-8, 8)
+                    let sx = Math.floor(player.x + dx)
+                    let sz = Math.floor(player.z + dz)
+                    // 墙里/半空不刷：从玩家高度上下找一处能站人的位置
+                    let sy = findStandY(level, sx, sz, Math.floor(player.y) + 3, 8)
+                    if (sy === null) return
                     let d = level.createEntity('mebahelcreaturesdraugr:draugr')
-                    d.setPos(player.x + dx, player.y + 1, player.z + dz)
+                    d.setPos(sx + 0.5, sy, sz + 0.5)
+                    // 模组的 Draugr 要 finalizeSpawn 才会把 HAS_SPAWNED 置 true（否则近战 AI 不启动、也不会拿武器）
+                    d.finalizeSpawn(level, level.getCurrentDifficultyAt(d.blockPosition()),
+                        Java.loadClass('net.minecraft.world.entity.MobSpawnType').EVENT, null, null)
                     d.spawn()
                 })
             }

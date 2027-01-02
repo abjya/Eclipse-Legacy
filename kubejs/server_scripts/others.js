@@ -386,6 +386,8 @@ PlayerEvents.chestClosed(event => {
             let {x, y, z} = findSafePosition(blockEntity)
 
             entity.setPos(x, y, z)
+            entity.finalizeSpawn(level, level.getCurrentDifficultyAt(entity.blockPosition()),
+                Java.loadClass('net.minecraft.world.entity.MobSpawnType').EVENT, null, null)
             entity.spawn()
         }
     })
