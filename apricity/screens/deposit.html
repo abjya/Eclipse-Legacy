@@ -1,0 +1,192 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="aui-font-mode" content="web">
+<meta name="aui-viewport" content="mode=browser">
+<meta name="aui-mouse-events" content="intercept">
+<title>沉淀清单</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; height: 100vh; overflow: hidden;
+    font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+    color: #d7dbff; background-color: #070a19;
+    background-image: radial-gradient(circle at 80% 0%, #1c1f48 0%, #070a19 55%);
+  }
+  .app { display: flex; flex-direction: column; height: 100vh; padding: 20px 26px 16px 26px; gap: 12px; }
+  .topbar { display: flex; align-items: center; gap: 14px; flex: 0 0 auto; }
+  .title { font-size: 24px; font-weight: 700; letter-spacing: 2px; color: #f0ecff; text-shadow: 0 0 12px #5d64d9; }
+  .title small { font-size: 12px; font-weight: 400; letter-spacing: 1px; color: #8b96ce; margin-left: 10px; }
+  .summary { font-size: 13px; color: #99a3d6; }
+  .spacer { flex: 1 1 auto; }
+  .btn { padding: 7px 14px; border-radius: 9px; font-size: 13px; color: #d7dbff; background-color: #161d48; border: 1px solid #3f4c9a; cursor: pointer; }
+  .btn:hover { background-color: #25306e; border-color: #7c8cff; }
+  .btn.small { padding: 4px 10px; font-size: 12px; }
+  .search { width: 240px; padding: 8px 12px; border-radius: 10px; font-size: 13px; color: #ece9ff; background-color: #121736; border: 1px solid #35408c; outline: none; }
+  .search:focus { border-color: #9d8cff; }
+  .list { flex: 1 1 auto; min-height: 0; overflow: auto; padding-right: 4px; }
+  .row { margin-bottom: 10px; border-radius: 12px; background-color: #0d1230; border: 1px solid #27316b; overflow: hidden; }
+  .row.done { border-color: #2d6b63; }
+  .row-head { display: flex; align-items: center; gap: 12px; padding: 10px 14px; cursor: pointer; background-color: #10173a; }
+  .row-head:hover { background-color: #182148; }
+  .glyph { flex: 0 0 34px; width: 34px; height: 34px; border-radius: 9px; display: flex; align-items: center; justify-content: center; font-size: 16px; font-weight: 700; color: #0b102a; background-color: #8fa8ff; }
+  .item-name { flex: 0 0 auto; max-width: 320px; font-size: 15px; font-weight: 700; color: #eae7ff; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+  .need { flex: 0 0 auto; font-size: 13px; font-weight: 700; color: #7dd3fc; }
+  .hint { flex: 1 1 auto; min-width: 0; font-size: 12px; color: #ffa6c9; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+  .progress-wrap { flex: 0 0 160px; }
+  .progress-text { font-size: 11px; color: #99a3d6; text-align: right; margin-bottom: 3px; }
+  .progress-bar { height: 6px; border-radius: 3px; background-color: #1c2452; overflow: hidden; }
+  .progress-fill { height: 6px; border-radius: 3px; background-color: #7dd3fc; }
+  .row.done .progress-fill { background-color: #5ee6b8; }
+  .chevron { flex: 0 0 16px; font-size: 12px; color: #8b96ce; text-align: center; }
+  .row-body { padding: 12px 14px 14px 60px; border-top: 1px solid #1d2557; }
+  .row.collapsed .row-body { display: none; }
+  .mat { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; padding: 4px 10px; margin: 0 6px 6px 0; border-radius: 8px; background-color: #111739; border: 1px solid #27316b; color: #c6cbf4; }
+  .mat.ok { border-color: #2d6b63; color: #b9f5dd; }
+  .mat .cnt { font-weight: 700; color: #7dd3fc; }
+  .mat.ok .cnt { color: #5ee6b8; }
+  .no-recipe { font-size: 12px; color: #8b96ce; }
+  .empty { padding: 60px 0; text-align: center; font-size: 14px; color: #7d87bf; line-height: 2; }
+  .hidden-data { display: none; }
+  ::-webkit-scrollbar { width: 6px; }
+  ::-webkit-scrollbar-thumb { background-color: #5d64d9; border-radius: 3px; }
+</style>
+</head>
+<body>
+<div class="app">
+  <div class="topbar">
+    <div class="title">沉淀清单<small>Deposit List · AUI</small></div>
+    <div class="summary" id="summary">等待数据…</div>
+    <div class="spacer"></div>
+    <input class="search" id="search" type="text" placeholder="筛选物品 / 材料...">
+    <button class="btn small" id="expand-all" type="button">全部展开</button>
+    <button class="btn small" id="collapse-all" type="button">全部折叠</button>
+  </div>
+  <div class="list" id="list">
+    <div class="empty">正在等待游戏注入沉淀清单数据…<br><span style="font-size:12px;">（用 P 键打开的 AUI 版会带真实数据；直接预览时没有数据）</span></div>
+  </div>
+</div>
+<pre id="deposit-data" class="hidden-data"></pre>
+<script>
+var DEPOSIT = [];
+var collapsed = {};
+var filterText = "";
+var lastRaw = "";
+
+function compact(n) {
+  n = Number(n);
+  if (n >= 1000000) return (n / 1000000).toFixed(1) + "M";
+  if (n >= 1000) return (n / 1000).toFixed(1) + "k";
+  return String(n);
+}
+function esc(s) {
+  return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+}
+function entryPct(e) {
+  var total = 0, have = 0;
+  for (var i = 0; i < e.materials.length; i++) {
+    var m = e.materials[i];
+    var c = Number(m.count) || 0;
+    var h = Number(m.have) || 0;
+    total += c;
+    have += Math.min(c, h);
+  }
+  if (total <= 0) return 0;
+  return Math.floor(have * 100 / total);
+}
+function renderDeposit() {
+  var list = document.getElementById("list");
+  if (!list) return;
+  var q = filterText.trim().toLowerCase();
+  var html = "";
+  var shown = 0, doneCount = 0;
+  for (var i = 0; i < DEPOSIT.length; i++) {
+    var e = DEPOSIT[i];
+    var hay = (e.name + " " + (e.hint || "")).toLowerCase();
+    var mats = e.materials || [];
+    for (var k = 0; k < mats.length; k++) hay += " " + String(mats[k].name).toLowerCase();
+    if (q && hay.indexOf(q) < 0) continue;
+    shown++;
+    var pct = entryPct(e);
+    if (pct >= 100) doneCount++;
+    var isCollapsed = !!collapsed[i];
+    html += '<div class="row' + (pct >= 100 ? " done" : "") + (isCollapsed ? " collapsed" : "") + '" data-idx="' + i + '">';
+    html += '<div class="row-head"><div class="glyph">' + esc(String(e.name).charAt(0)) + '</div>';
+    html += '<div class="item-name">' + esc(e.name) + '</div><div class="need">x' + compact(e.required) + '</div>';
+    html += '<div class="hint">' + (e.hint ? esc(e.hint) : "") + '</div>';
+    html += '<div class="progress-wrap"><div class="progress-text">材料已备 ' + pct + '%</div><div class="progress-bar"><div class="progress-fill" style="width:' + pct + '%"></div></div></div>';
+    html += '<div class="chevron">' + (isCollapsed ? "▶" : "▼") + '</div></div>';
+    html += '<div class="row-body">';
+    if (mats.length === 0) {
+      html += '<div class="no-recipe">无配方展开数据</div>';
+    } else {
+      for (var m = 0; m < mats.length; m++) {
+        var mat = mats[m];
+        var c = Number(mat.count) || 0;
+        var h = Number(mat.have) || 0;
+        var ok = h >= c;
+        html += '<span class="mat' + (ok ? " ok" : "") + '"><span>' + (ok ? "✓ " : "") + esc(mat.name) + '</span><span class="cnt">' + (ok ? ("x" + compact(c)) : (compact(h) + "/" + compact(c))) + '</span></span>';
+      }
+    }
+    html += '</div></div>';
+  }
+  if (shown === 0) {
+    html = '<div class="empty">' + (DEPOSIT.length === 0 ? "正在等待游戏注入沉淀清单数据…<br><span style=\"font-size:12px;\">（用 P 键打开的 AUI 版会带真实数据；直接预览时没有数据）</span>" : "没有匹配的条目") + '</div>';
+  }
+  list.innerHTML = html;
+  var heads = list.querySelectorAll(".row-head");
+  for (var h = 0; h < heads.length; h++) {
+    heads[h].addEventListener("click", function () {
+      var row = this.parentNode;
+      var idx = row.getAttribute("data-idx");
+      collapsed[idx] = !collapsed[idx];
+      renderDeposit();
+    });
+  }
+  var sum = document.getElementById("summary");
+  if (sum) {
+    if (DEPOSIT.length === 0) sum.textContent = "等待数据…";
+    else sum.textContent = "共 " + DEPOSIT.length + " 条未完成任务 · 已备齐 " + doneCount + " 条 / 当前显示 " + shown + " 条";
+  }
+}
+function pollData() {
+  var el = document.getElementById("deposit-data");
+  if (!el) return;
+  var raw = el.textContent || "";
+  if (!raw || raw === lastRaw) return;
+  lastRaw = raw;
+  try {
+    var parsed = JSON.parse(raw);
+    if (Array.isArray(parsed)) {
+      DEPOSIT = parsed;
+      renderDeposit();
+    }
+  } catch (err) {
+    console.log("[deposit] bad data: " + err);
+  }
+}
+function initDeposit() {
+  DEPOSIT = [];
+  collapsed = {};
+  filterText = "";
+  lastRaw = "";
+  var search = document.getElementById("search");
+  if (search) {
+    search.addEventListener("input", function () { filterText = search.value || ""; renderDeposit(); });
+  }
+  var expand = document.getElementById("expand-all");
+  if (expand) expand.addEventListener("click", function () { collapsed = {}; renderDeposit(); });
+  var collapse = document.getElementById("collapse-all");
+  if (collapse) collapse.addEventListener("click", function () {
+    for (var i = 0; i < DEPOSIT.length; i++) collapsed[i] = true;
+    renderDeposit();
+  });
+  renderDeposit();
+  setInterval(pollData, 200);
+  pollData();
+}
+document.addEventListener("DOMContentLoaded", initDeposit);
+</script>
+</body>
+</html>

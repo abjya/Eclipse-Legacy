@@ -31,11 +31,12 @@ ItemEvents.tooltip(event => {
         Text.of('§7处于空中时，每秒恢复1%生命值。')
     ])
     event.addAdvanced('kubejs:eclipse_cata', (item, advanced, text) => {
-        if (!event.shift && !event.alt) {
+        if (!event.isShift() && !event.isAlt()) {
             text.add(1, Text.gold('七个刻蚀板合为一体后，你已触及到影蚀意志的尽头。'))
             text.add(2, Text.gold('按下 [Shift] 查看灾厄系效果，按下 [Alt] 查看影蚀系效果'))
         }
-        if (event.shift) {
+        if (event.isShift()) {
+            while (text.size() < 2) text.add(Text.of(''))
             if (text.size() > 2) text.remove(2)
 
             text.add(2, Text.of('混沌：攻击你的生物与你的生命值百分比之差的绝对值越大，你受到的伤害越低，至多降低§e60%§r。').darkPurple().bold(true).italic(true))
@@ -45,8 +46,8 @@ ItemEvents.tooltip(event => {
             text.add(6, Text.of('欲望：拾取任意物品时获得§e30§r秒黑暗之力II。').darkPurple().bold(true).italic(true))
             text.add(7, Text.of('虚无：造成的虚空伤害提高§e10%§r。').darkPurple().bold(true).italic(true))
             text.add(8, Text.of('终焉：攻击你的生物在接下来一次回复生命时会为你回复§e20%§r此回复量的生命值。').darkPurple().bold(true).italic(true))
-        }
-        if (event.alt) {
+        } else if (event.isAlt()) {
+            while (text.size() < 2) text.add(Text.of(''))
             if (text.size() > 2) text.remove(2)
             text.add(2, Text.of('侵蚀之种：拥有§e命定之触§r时，每个负面效果提高5%其伤害。').darkPurple().bold(true).italic(true))
             text.add(3, Text.of('吞噬之核：拥有§e命定之触§r时，每损失1%生命提高1%其伤害。').darkPurple().bold(true).italic(true))
@@ -364,7 +365,7 @@ ItemEvents.tooltip(event => {
     ])
     event.addAdvanced(/.*born_in_chaos_v1:nightmare_mantleofthe_night_*./, (item,advanced,text)=>{
         text.add(Text.gold("按住 [Shift] 查看额外套装效果"))
-        if (event.shift){
+        if (event.isShift()){
             text.remove(1)
             text.remove(1)
             text.add(Text.of('&u* 痛苦反哺：每次攻击敌人时，自身获得5秒力量I、缓慢I'))
@@ -389,7 +390,7 @@ ItemEvents.tooltip(event => {
     ])
     event.addAdvanced(/.*born_in_chaos_v1:dark_metal_armor_*./, (item,advanced,text)=>{
         text.add(Text.gold("按住 [Shift] 查看额外套装效果"))
-        if (event.shift){
+        if (event.isShift()){
             text.remove(1)
             text.remove(1)
             text.add(Text.of('§4* 暗影汲取：攻击的敌人身上每有一个负面效果就会使你获得一级的伤害吸收，最高五级，持续时间为30秒'))
@@ -400,7 +401,7 @@ ItemEvents.tooltip(event => {
     })
     event.addAdvanced(/.*terramity:ruby_armor_*./, (item,advanced,text)=>{
         text.add(2,Text.gold("按住 [Shift] 查看额外套装效果"))
-        if (event.shift){
+        if (event.isShift()){
             text.remove(1)
             text.remove(1)
             text.add(Text.of('§5* 汲取：命中敌人有20%概率回复相当于本次造成伤害1%的生命值'))
@@ -462,7 +463,7 @@ ItemEvents.tooltip(event => {
     ])
     event.addAdvanced(/.*hadean_breathe:enforcer_(?!treasure)(?!key)(?!altar).*/, (item,advanced,text)=>{
         text.add(Text.gold("按住 [Shift] 查看额外套装效果"))
-        if (event.shift){
+        if (event.isShift()){
             text.remove(1)
             text.remove(1)
             text.add(Text.of('§5* 死战不退：生命值小于30%时获得持续的抗性提升和治疗提升III'))

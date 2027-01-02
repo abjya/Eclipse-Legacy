@@ -131,6 +131,10 @@ ServerEvents.recipes(event => {
             Post.drop_item('minecraft:blaze_powder'),
             Post.prevent_default()
         ])
+    event.recipes.lychee.item_exploding(
+        ['celestial_artifacts:catastrophe_scroll'],
+        [Post.drop_item('celestial_artifacts:catastrophe_scroll')]
+    )
     event.recipes.lychee.lightning_channeling('minecraft:phantom_membrane')
         .contextual(Contextual.chance(0.5))
         .post([

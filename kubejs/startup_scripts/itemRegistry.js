@@ -22,6 +22,9 @@ StartupEvents.registry('block', event => {
         .blockEntity(builder => {
             builder.tick(event => {
                 let blockEntity = event.block.entity;
+                try {
+                    if (Java.loadClass('com.abjya.eclipse_legacy.testritual.TestRitualManager').isRitualActive(event.level, event.pos)) return;
+                } catch (ignore) {}
                 let x = event.x;
                 let y = event.y;
                 let z = event.z;
