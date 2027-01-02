@@ -199,7 +199,7 @@ NativeEvents.onEvent(LivingHurtEvent, event =>{
             server.scheduleInTicks(1, tick => {
                 level.createExplosion(x, y, z)
                     .strength(4)
-                    .explosionMode('tnt')
+                    .explosionMode('none')
                     .causesFire(true)
                     .explode()
             })
