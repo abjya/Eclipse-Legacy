@@ -239,6 +239,7 @@
 				title: "关于其他维度"
 				type: "checkmark"
 			}]
+			title: "关于其他维度"
 			x: -4.0d
 			y: 2.5d
 		}
@@ -279,8 +280,8 @@
 				type: "item"
 			}]
 			title: "获得一个新的不死之物槽位"
-			x: 2.5d
-			y: 4.0d
+			x: -4.0d
+			y: 5.5d
 		}
 		{
 			id: "0C3C1A87E5966778"
@@ -299,8 +300,8 @@
 				type: "item"
 			}]
 			title: "获得一个新的星月-心槽位"
-			x: 4.5d
-			y: 4.0d
+			x: -2.0d
+			y: 5.5d
 		}
 		{
 			description: ["很多人在击杀BOSS的时候都会使用堆命的方式来击杀，我们认为这种方法并不利于游戏体验，但是简单的回血可能导致难度过高，因此本包引入了特殊的“振奋因子”机制，当你被BOSS击杀时就会触发。每一个BOSS的介绍里都会说明其独有的振奋因子是什么，这不会完全禁止堆命，反而会为&8高操作玩家&r&r提供更多机会。"]
@@ -347,6 +348,28 @@
 			}]
 			title: "清除掉落物"
 			x: -4.5d
+			y: 4.0d
+		}
+		{
+			can_repeat: true
+			id: "5F1212508C140381"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				auto: "enabled"
+				command: "/gamerule keepInventory true"
+				elevate_perms: true
+				id: "7C1C9E623987CB44"
+				type: "command"
+			}]
+			subtitle: "&4不要无脑勾选哦，此任务奖励是自动领取的"
+			tasks: [{
+				id: "3F0331CC981240A7"
+				title: "戳我切换死亡掉落/不掉落"
+				type: "checkmark"
+			}]
+			title: "戳我开启死亡不掉落"
+			x: 2.5d
 			y: 4.0d
 		}
 	]

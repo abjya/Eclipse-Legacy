@@ -82,6 +82,7 @@
 	quests: [
 		{
 			dependencies: ["50ED4B4FA2A9C707"]
+			description: ["......有不熟悉的风险吗？"]
 			id: "13555DB309220177"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
